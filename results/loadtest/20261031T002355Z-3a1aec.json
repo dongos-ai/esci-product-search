@@ -1,0 +1,921 @@
+{
+  "job": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002355Z-3a1aec",
+  "identity": {
+    "bundle_id": "8f8008334982e4e30731fad1",
+    "requests": 5,
+    "qps": [
+      10.0
+    ],
+    "closed_requests": 3,
+    "server_cpus": [
+      14,
+      15
+    ],
+    "client_cpus": [
+      0,
+      1
+    ],
+    "query_sha256": "b9d27b6cfeeb717314ad112933b249a6b49ab75b7905fffbb3e3796c1772da59",
+    "loadtest_source_sha256": "0f12f905aab2f2f9fec44e29d6479bbe22354dda774ea8ea3b4559bf219ad5cf",
+    "serving_source_sha256": "7756928262dccf58c4cfefb1e26555366ca78598fdc336859499fb117a662c1a"
+  },
+  "status": "complete",
+  "scenarios": {
+    "closed-c1": {
+      "offered": 3,
+      "successes": 3,
+      "statuses": {
+        "200": 3
+      },
+      "semantic_errors": 0,
+      "empty_results": 0,
+      "fallback_requests": 0,
+      "wall_seconds": 0.4241048999992927,
+      "server_cpu_seconds": 0.234375,
+      "successful_qps": 7.073721619356445,
+      "cpu_ms_per_offered": 78.125,
+      "cpu_ms_per_success": 78.125,
+      "reserved_2cpu_ms_per_offered": 282.73659999952844,
+      "ci_method": "circular moving-block bootstrap within process-run segments; block=floor(sqrt(n)), B=99",
+      "http_success": {
+        "n": 3,
+        "p50_ms": 130.6603000011819,
+        "p95_ms": 157.6340200013874,
+        "p99_ms": 160.03168400140567,
+        "p50_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ],
+        "p95_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ],
+        "p99_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ]
+      },
+      "http_all_responses": {
+        "n": 3,
+        "p50_ms": 130.6603000011819,
+        "p95_ms": 157.6340200013874,
+        "p99_ms": 160.03168400140567,
+        "p50_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ],
+        "p95_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ],
+        "p99_ci95_ms": [
+          116.43689999982598,
+          160.63110000141023
+        ]
+      },
+      "scheduled_to_response_success": {
+        "n": 3,
+        "p50_ms": 130.6603000011819,
+        "p95_ms": 157.6340200013874,
+        "p99_ms": 160.03168400140567,
+        "p50_ci95_ms": [
+          125.0,
+          160.63110000141023
+        ],
+        "p95_ci95_ms": [
+          125.0,
+          160.63110000141023
+        ],
+        "p99_ci95_ms": [
+          125.0,
+          160.63110000141023
+        ]
+      },
+      "stage": {
+        "features": {
+          "n": 3,
+          "p50_ms": 91.50190000036673,
+          "p95_ms": 118.05127000097855,
+          "p99_ms": 120.41121400103293,
+          "p50_ci95_ms": [
+            76.5611999995599,
+            121.00120000104653
+          ],
+          "p95_ci95_ms": [
+            76.5611999995599,
+            121.00120000104653
+          ],
+          "p99_ci95_ms": [
+            76.5611999995599,
+            121.00120000104653
+          ]
+        },
+        "hydration": {
+          "n": 3,
+          "p50_ms": 0.7003999999142252,
+          "p95_ms": 0.7670900002267445,
+          "p99_ms": 0.7730180002545239,
+          "p50_ci95_ms": [
+            0.6130000001576263,
+            0.7745000002614688
+          ],
+          "p95_ci95_ms": [
+            0.6130000001576263,
+            0.7745000002614688
+          ],
+          "p99_ci95_ms": [
+            0.6130000001576263,
+            0.7745000002614688
+          ]
+        },
+        "lexical": {
+          "n": 3,
+          "p50_ms": 14.60149999911664,
+          "p95_ms": 14.813180000055581,
+          "p99_ms": 14.831996000139043,
+          "p50_ci95_ms": [
+            3.9591999993717764,
+            14.836700000159908
+          ],
+          "p95_ci95_ms": [
+            3.9591999993717764,
+            14.836700000159908
+          ],
+          "p99_ci95_ms": [
+            3.9591999993717764,
+            14.836700000159908
+          ]
+        },
+        "ltr": {
+          "n": 3,
+          "p50_ms": 4.375200000140467,
+          "p95_ms": 5.008800000177871,
+          "p99_ms": 5.065120000181196,
+          "p50_ci95_ms": [
+            3.798899999310379,
+            5.079200000182027
+          ],
+          "p95_ci95_ms": [
+            3.798899999310379,
+            5.079200000182027
+          ],
+          "p99_ci95_ms": [
+            3.798899999310379,
+            5.079200000182027
+          ]
+        },
+        "total": {
+          "n": 3,
+          "p50_ms": 100.7915000009234,
+          "p95_ms": 137.64496999956464,
+          "p99_ms": 140.92083399944386,
+          "p50_ci95_ms": [
+            96.04740000031597,
+            141.73979999941366
+          ],
+          "p95_ci95_ms": [
+            96.04740000031597,
+            141.73979999941366
+          ],
+          "p99_ci95_ms": [
+            96.04740000031597,
+            141.73979999941366
+          ]
+        }
+      },
+      "complete": true,
+      "mode": "closed",
+      "concurrency": 1,
+      "raw_path": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002355Z-3a1aec\\closed-c1.jsonl",
+      "raw_sha256": "fcf6f373dc9c2da0564567a10587973117692f2024c61639468a88026d47c8be"
+    },
+    "closed-c2": {
+      "offered": 3,
+      "successes": 1,
+      "statuses": {
+        "429": 2,
+        "200": 1
+      },
+      "semantic_errors": 0,
+      "empty_results": 0,
+      "fallback_requests": 0,
+      "wall_seconds": 0.1745042000002286,
+      "server_cpu_seconds": 0.09375,
+      "successful_qps": 5.730521099198128,
+      "cpu_ms_per_offered": 31.25,
+      "cpu_ms_per_success": 93.75,
+      "reserved_2cpu_ms_per_offered": 116.33613333348573,
+      "ci_method": "circular moving-block bootstrap within process-run segments; block=floor(sqrt(n)), B=99",
+      "http_success": {
+        "n": 1,
+        "p50_ms": 170.83430000093358,
+        "p95_ms": 170.83430000093358,
+        "p99_ms": 170.83430000093358,
+        "p50_ci95_ms": [
+          170.83430000093358,
+          170.83430000093358
+        ],
+        "p95_ci95_ms": [
+          170.83430000093358,
+          170.83430000093358
+        ],
+        "p99_ci95_ms": [
+          170.83430000093358,
+          170.83430000093358
+        ]
+      },
+      "http_all_responses": {
+        "n": 3,
+        "p50_ms": 21.082100000057835,
+        "p95_ms": 155.859080000846,
+        "p99_ms": 167.83925600091607,
+        "p50_ci95_ms": [
+          12.430499999027234,
+          170.83430000093358
+        ],
+        "p95_ci95_ms": [
+          12.430499999027234,
+          170.83430000093358
+        ],
+        "p99_ci95_ms": [
+          12.430499999027234,
+          170.83430000093358
+        ]
+      },
+      "scheduled_to_response_success": {
+        "n": 1,
+        "p50_ms": 172.0000000004802,
+        "p95_ms": 172.0000000004802,
+        "p99_ms": 172.0000000004802,
+        "p50_ci95_ms": [
+          172.0000000004802,
+          172.0000000004802
+        ],
+        "p95_ci95_ms": [
+          172.0000000004802,
+          172.0000000004802
+        ],
+        "p99_ci95_ms": [
+          172.0000000004802,
+          172.0000000004802
+        ]
+      },
+      "stage": {
+        "features": {
+          "n": 1,
+          "p50_ms": 150.0238000007812,
+          "p95_ms": 150.0238000007812,
+          "p99_ms": 150.0238000007812,
+          "p50_ci95_ms": [
+            150.0238000007812,
+            150.0238000007812
+          ],
+          "p95_ci95_ms": [
+            150.0238000007812,
+            150.0238000007812
+          ],
+          "p99_ci95_ms": [
+            150.0238000007812,
+            150.0238000007812
+          ]
+        },
+        "hydration": {
+          "n": 1,
+          "p50_ms": 2.2674999981973087,
+          "p95_ms": 2.2674999981973087,
+          "p99_ms": 2.2674999981973087,
+          "p50_ci95_ms": [
+            2.2674999981973087,
+            2.2674999981973087
+          ],
+          "p95_ci95_ms": [
+            2.2674999981973087,
+            2.2674999981973087
+          ],
+          "p99_ci95_ms": [
+            2.2674999981973087,
+            2.2674999981973087
+          ]
+        },
+        "lexical": {
+          "n": 1,
+          "p50_ms": 12.527499999123393,
+          "p95_ms": 12.527499999123393,
+          "p99_ms": 12.527499999123393,
+          "p50_ci95_ms": [
+            12.527499999123393,
+            12.527499999123393
+          ],
+          "p95_ci95_ms": [
+            12.527499999123393,
+            12.527499999123393
+          ],
+          "p99_ci95_ms": [
+            12.527499999123393,
+            12.527499999123393
+          ]
+        },
+        "ltr": {
+          "n": 1,
+          "p50_ms": 2.6593000002321787,
+          "p95_ms": 2.6593000002321787,
+          "p99_ms": 2.6593000002321787,
+          "p50_ci95_ms": [
+            2.6593000002321787,
+            2.6593000002321787
+          ],
+          "p95_ci95_ms": [
+            2.6593000002321787,
+            2.6593000002321787
+          ],
+          "p99_ci95_ms": [
+            2.6593000002321787,
+            2.6593000002321787
+          ]
+        },
+        "total": {
+          "n": 1,
+          "p50_ms": 167.77920000095037,
+          "p95_ms": 167.77920000095037,
+          "p99_ms": 167.77920000095037,
+          "p50_ci95_ms": [
+            167.77920000095037,
+            167.77920000095037
+          ],
+          "p95_ci95_ms": [
+            167.77920000095037,
+            167.77920000095037
+          ],
+          "p99_ci95_ms": [
+            167.77920000095037,
+            167.77920000095037
+          ]
+        }
+      },
+      "complete": true,
+      "mode": "closed",
+      "concurrency": 2,
+      "raw_path": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002355Z-3a1aec\\closed-c2.jsonl",
+      "raw_sha256": "a6765f4f262548cf9440ce65363542fb36808fceed1091aada9c06833fc31f24"
+    },
+    "closed-c5": {
+      "offered": 3,
+      "successes": 1,
+      "statuses": {
+        "200": 1,
+        "429": 2
+      },
+      "semantic_errors": 0,
+      "empty_results": 0,
+      "fallback_requests": 0,
+      "wall_seconds": 0.3761802999997599,
+      "server_cpu_seconds": 0.296875,
+      "successful_qps": 2.658299756793852,
+      "cpu_ms_per_offered": 98.95833333333333,
+      "cpu_ms_per_success": 296.875,
+      "reserved_2cpu_ms_per_offered": 250.7868666665066,
+      "ci_method": "circular moving-block bootstrap within process-run segments; block=floor(sqrt(n)), B=99",
+      "http_success": {
+        "n": 1,
+        "p50_ms": 354.73259999889706,
+        "p95_ms": 354.73259999889706,
+        "p99_ms": 354.73259999889706,
+        "p50_ci95_ms": [
+          354.73259999889706,
+          354.73259999889706
+        ],
+        "p95_ci95_ms": [
+          354.73259999889706,
+          354.73259999889706
+        ],
+        "p99_ci95_ms": [
+          354.73259999889706,
+          354.73259999889706
+        ]
+      },
+      "http_all_responses": {
+        "n": 3,
+        "p50_ms": 325.6335999994917,
+        "p95_ms": 351.8226999989565,
+        "p99_ms": 354.15061999890895,
+        "p50_ci95_ms": [
+          309.7092000007251,
+          354.73259999889706
+        ],
+        "p95_ci95_ms": [
+          309.7092000007251,
+          354.73259999889706
+        ],
+        "p99_ci95_ms": [
+          309.7092000007251,
+          354.73259999889706
+        ]
+      },
+      "scheduled_to_response_success": {
+        "n": 1,
+        "p50_ms": 359.00000000037835,
+        "p95_ms": 359.00000000037835,
+        "p99_ms": 359.00000000037835,
+        "p50_ci95_ms": [
+          359.00000000037835,
+          359.00000000037835
+        ],
+        "p95_ci95_ms": [
+          359.00000000037835,
+          359.00000000037835
+        ],
+        "p99_ci95_ms": [
+          359.00000000037835,
+          359.00000000037835
+        ]
+      },
+      "stage": {
+        "features": {
+          "n": 1,
+          "p50_ms": 339.7290000011708,
+          "p95_ms": 339.7290000011708,
+          "p99_ms": 339.7290000011708,
+          "p50_ci95_ms": [
+            339.7290000011708,
+            339.7290000011708
+          ],
+          "p95_ci95_ms": [
+            339.7290000011708,
+            339.7290000011708
+          ],
+          "p99_ci95_ms": [
+            339.7290000011708,
+            339.7290000011708
+          ]
+        },
+        "hydration": {
+          "n": 1,
+          "p50_ms": 1.7164000000775559,
+          "p95_ms": 1.7164000000775559,
+          "p99_ms": 1.7164000000775559,
+          "p50_ci95_ms": [
+            1.7164000000775559,
+            1.7164000000775559
+          ],
+          "p95_ci95_ms": [
+            1.7164000000775559,
+            1.7164000000775559
+          ],
+          "p99_ci95_ms": [
+            1.7164000000775559,
+            1.7164000000775559
+          ]
+        },
+        "lexical": {
+          "n": 1,
+          "p50_ms": 6.589999999050633,
+          "p95_ms": 6.589999999050633,
+          "p99_ms": 6.589999999050633,
+          "p50_ci95_ms": [
+            6.589999999050633,
+            6.589999999050633
+          ],
+          "p95_ci95_ms": [
+            6.589999999050633,
+            6.589999999050633
+          ],
+          "p99_ci95_ms": [
+            6.589999999050633,
+            6.589999999050633
+          ]
+        },
+        "ltr": {
+          "n": 1,
+          "p50_ms": 3.5441999989416217,
+          "p95_ms": 3.5441999989416217,
+          "p99_ms": 3.5441999989416217,
+          "p50_ci95_ms": [
+            3.5441999989416217,
+            3.5441999989416217
+          ],
+          "p95_ci95_ms": [
+            3.5441999989416217,
+            3.5441999989416217
+          ],
+          "p99_ci95_ms": [
+            3.5441999989416217,
+            3.5441999989416217
+          ]
+        },
+        "total": {
+          "n": 1,
+          "p50_ms": 351.84470000058354,
+          "p95_ms": 351.84470000058354,
+          "p99_ms": 351.84470000058354,
+          "p50_ci95_ms": [
+            351.84470000058354,
+            351.84470000058354
+          ],
+          "p95_ci95_ms": [
+            351.84470000058354,
+            351.84470000058354
+          ],
+          "p99_ci95_ms": [
+            351.84470000058354,
+            351.84470000058354
+          ]
+        }
+      },
+      "complete": true,
+      "mode": "closed",
+      "concurrency": 5,
+      "raw_path": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002355Z-3a1aec\\closed-c5.jsonl",
+      "raw_sha256": "0a735d9e864e0e492fff445ebca4a14916bc45aed147205525ae0532019800ef"
+    },
+    "poisson-10qps": {
+      "offered": 5,
+      "successes": 5,
+      "statuses": {
+        "200": 5
+      },
+      "semantic_errors": 0,
+      "empty_results": 0,
+      "fallback_requests": 0,
+      "wall_seconds": 0.8852444999993168,
+      "server_cpu_seconds": 0.40625,
+      "successful_qps": 5.648157091067902,
+      "cpu_ms_per_offered": 81.25,
+      "cpu_ms_per_success": 81.25,
+      "reserved_2cpu_ms_per_offered": 354.0977999997267,
+      "ci_method": "circular moving-block bootstrap within process-run segments; block=floor(sqrt(n)), B=99",
+      "http_success": {
+        "n": 5,
+        "p50_ms": 95.74180000163324,
+        "p95_ms": 137.3611200000596,
+        "p99_ms": 139.66990400011127,
+        "p50_ci95_ms": [
+          84.28988500072592,
+          140.2471000001242
+        ],
+        "p95_ci95_ms": [
+          119.80212000016763,
+          140.2471000001242
+        ],
+        "p99_ci95_ms": [
+          124.61418399987451,
+          140.2471000001242
+        ]
+      },
+      "http_all_responses": {
+        "n": 5,
+        "p50_ms": 95.74180000163324,
+        "p95_ms": 137.3611200000596,
+        "p99_ms": 139.66990400011127,
+        "p50_ci95_ms": [
+          84.28988500072592,
+          140.2471000001242
+        ],
+        "p95_ci95_ms": [
+          119.80212000016763,
+          140.2471000001242
+        ],
+        "p99_ci95_ms": [
+          124.61418399987451,
+          140.2471000001242
+        ]
+      },
+      "scheduled_to_response_success": {
+        "n": 5,
+        "p50_ms": 99.06182963095489,
+        "p95_ms": 146.9813453997631,
+        "p99_ms": 149.59457668977848,
+        "p50_ci95_ms": [
+          89.50113305445484,
+          150.24788451228233
+        ],
+        "p95_ci95_ms": [
+          126.94451708593988,
+          150.24788451228233
+        ],
+        "p99_ci95_ms": [
+          132.52105457693688,
+          150.24788451228233
+        ]
+      },
+      "stage": {
+        "features": {
+          "n": 5,
+          "p50_ms": 74.48160000058124,
+          "p95_ms": 113.13183999991452,
+          "p99_ms": 119.26916799995524,
+          "p50_ci95_ms": [
+            70.12176999951407,
+            120.80349999996542
+          ],
+          "p95_ci95_ms": [
+            74.48160000058124,
+            120.80349999996542
+          ],
+          "p99_ci95_ms": [
+            74.48160000058124,
+            120.80349999996542
+          ]
+        },
+        "hydration": {
+          "n": 5,
+          "p50_ms": 0.6786999983887654,
+          "p95_ms": 1.474199999574921,
+          "p99_ms": 1.5493999994214391,
+          "p50_ci95_ms": [
+            0.5694999999832362,
+            1.3566999998147353
+          ],
+          "p95_ci95_ms": [
+            1.0142999999516178,
+            1.5681999993830686
+          ],
+          "p99_ci95_ms": [
+            1.0814200002641883,
+            1.5681999993830686
+          ]
+        },
+        "lexical": {
+          "n": 5,
+          "p50_ms": 7.434200000716373,
+          "p95_ms": 12.743599999157595,
+          "p99_ms": 13.515759999208967,
+          "p50_ci95_ms": [
+            5.055660000653006,
+            13.70879999922181
+          ],
+          "p95_ci95_ms": [
+            5.344300001524971,
+            13.70879999922181
+          ],
+          "p99_ci95_ms": [
+            5.344300001524971,
+            13.70879999922181
+          ]
+        },
+        "ltr": {
+          "n": 5,
+          "p50_ms": 1.4682999990327517,
+          "p95_ms": 7.588960000430234,
+          "p99_ms": 7.657392000546679,
+          "p50_ci95_ms": [
+            1.3357000007090392,
+            7.67450000057579
+          ],
+          "p95_ci95_ms": [
+            1.3834360001055757,
+            7.67450000057579
+          ],
+          "p99_ci95_ms": [
+            1.392983199984883,
+            7.67450000057579
+          ]
+        },
+        "total": {
+          "n": 5,
+          "p50_ms": 90.31130000039411,
+          "p95_ms": 129.1034400001081,
+          "p99_ms": 136.25884800021595,
+          "p50_ci95_ms": [
+            82.25638000012623,
+            138.0477000002429
+          ],
+          "p95_ci95_ms": [
+            90.31130000039411,
+            138.0477000002429
+          ],
+          "p99_ci95_ms": [
+            90.31130000039411,
+            138.0477000002429
+          ]
+        }
+      },
+      "complete": true,
+      "mode": "open",
+      "target_qps": 10.0,
+      "raw_path": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002355Z-3a1aec\\poisson-10qps.jsonl",
+      "raw_sha256": "17b9d7a463a42314030616d17a52b00213a81f03fb26c8c2e236af994c6e8660"
+    }
+  },
+  "worker": {
+    "host": "DONG",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "affinity": [
+      14,
+      15
+    ],
+    "verified_smt_siblings": [
+      14,
+      15
+    ],
+    "memory_limit": {
+      "bytes": 17179869184,
+      "kind": "Windows Job process commit limit",
+      "enforced": true
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2",
+      "POLARS_MAX_THREADS": "2",
+      "NUMBA_NUM_THREADS": "2",
+      "VECLIB_MAXIMUM_THREADS": "2",
+      "TOKENIZERS_PARALLELISM": "false"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "vcomp",
+        "filepath": "C:\\Windows\\System32\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "vcomp",
+        "filepath": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "engine_load_ms": 16275.402300001588,
+    "bundle_id": "8f8008334982e4e30731fad1",
+    "serving_source_sha256": "7756928262dccf58c4cfefb1e26555366ca78598fdc336859499fb117a662c1a",
+    "torch_loaded": false,
+    "cpu_features": {
+      "MMX": true,
+      "SSE": true,
+      "SSE2": true,
+      "SSE3": true,
+      "SSSE3": true,
+      "SSE41": true,
+      "POPCNT": true,
+      "SSE42": true,
+      "X86_V2": true,
+      "AVX": true,
+      "F16C": true,
+      "XOP": false,
+      "FMA4": false,
+      "FMA3": true,
+      "AVX2": true,
+      "LAHF": true,
+      "CX16": true,
+      "MOVBE": true,
+      "BMI": true,
+      "BMI2": true,
+      "LZCNT": true,
+      "GFNI": true,
+      "VPCLMULQDQ": true,
+      "VAES": true,
+      "X86_V3": true,
+      "AVX512F": true,
+      "AVX512CD": true,
+      "AVX512ER": false,
+      "AVX512PF": false,
+      "AVX5124FMAPS": false,
+      "AVX5124VNNIW": false,
+      "AVX512VPOPCNTDQ": true,
+      "AVX512VL": true,
+      "AVX512BW": true,
+      "AVX512DQ": true,
+      "AVX512VNNI": true,
+      "AVX512IFMA": true,
+      "AVX512VBMI": true,
+      "AVX512VBMI2": true,
+      "AVX512BITALG": true,
+      "AVX512FP16": false,
+      "AVX512BF16": true,
+      "AVX512_KNL": false,
+      "AVX512_KNM": false,
+      "AVX512_SKX": true,
+      "X86_V4": true,
+      "AVX512_CLX": true,
+      "AVX512_CNL": true,
+      "AVX512_ICL": true,
+      "AVX512_SPR": false,
+      "VSX": false,
+      "VSX2": false,
+      "VSX3": false,
+      "VSX4": false,
+      "VX": false,
+      "VXE": false,
+      "VXE2": false,
+      "NEON": false,
+      "NEON_FP16": false,
+      "NEON_VFPV4": false,
+      "ASIMD": false,
+      "FPHP": false,
+      "ASIMDHP": false,
+      "ASIMDDP": false,
+      "ASIMDFHM": false,
+      "SVE": false,
+      "RVV": false,
+      "LSX": false
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "polars": "2.1.0",
+      "lightgbm": "4.7.0",
+      "bm25s": "0.3.15",
+      "fastapi": "0.162.0",
+      "uvicorn": "0.54.0"
+    }
+  },
+  "process_cold_start_ms": 18379.813800000193,
+  "first_search_http_ms": 183.36710000039602,
+  "startup_scope": "new process; OS filesystem page cache uncontrolled",
+  "http_validation": {
+    "bundle_id": "8f8008334982e4e30731fad1",
+    "checks": [
+      {
+        "case": "empty",
+        "expected": 422,
+        "actual": 422,
+        "pass": true
+      },
+      {
+        "case": "blank",
+        "expected": 400,
+        "actual": 400,
+        "pass": true
+      },
+      {
+        "case": "cleaned_empty",
+        "expected": 400,
+        "actual": 400,
+        "pass": true
+      },
+      {
+        "case": "boolean_k",
+        "expected": 422,
+        "actual": 422,
+        "pass": true
+      },
+      {
+        "case": "large_k",
+        "expected": 422,
+        "actual": 422,
+        "pass": true
+      },
+      {
+        "case": "extra",
+        "expected": 422,
+        "actual": 422,
+        "pass": true
+      },
+      {
+        "case": "wrong_type",
+        "expected": 422,
+        "actual": 422,
+        "pass": true
+      },
+      {
+        "case": "OOV_empty",
+        "pass": true
+      },
+      {
+        "case": "injected_dense_fallback",
+        "pass": true,
+        "fault_injection": true
+      },
+      {
+        "case": "scorer_fail_closed_then_recovery",
+        "pass": true,
+        "fault_injection": true
+      }
+    ],
+    "all_pass": true,
+    "fallback_scope": "synthetic component failures on loaded real bundle, not an observed outage"
+  },
+  "limitations": [
+    "Localhost desktop proxy, not a named cloud deployment or price measurement.",
+    "Affinity reserves CPU eligibility, not exclusive ownership against Windows/other processes.",
+    "Windows commit-memory cap is 16 GiB; shared filesystem cache and OS scheduling remain external.",
+    "Per-stage timings are server wall times; actual CPU is whole-process scenario delta, not per-stage CPU attribution.",
+    "Successful-response latency is reported beside rejection rates; fast429 responses never establish SLA success."
+  ]
+}

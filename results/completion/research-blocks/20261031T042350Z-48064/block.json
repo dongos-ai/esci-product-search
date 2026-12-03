@@ -1,0 +1,2368 @@
+{
+  "format": "esci-research-block-v1",
+  "status": "partial",
+  "sources": {
+    "results/retriever_prospective_selection.json": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+    "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "scripts/audit_student_tokens.py": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+    "scripts/baseline_quality.py": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+    "scripts/build_results_page.py": "6c3758cc07db53777c7cb8e9eca19b29d4235c9dc9b1679a453592e680eddba8",
+    "scripts/check_negation_fix.py": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+    "scripts/cost_attribution.py": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+    "scripts/precache_teacher_tokens.py": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+    "scripts/prepare_preregistration.py": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+    "scripts/profile_teacher_precision.py": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+    "scripts/report_campaign_status.py": "ef51f77715adbad6e1fa524f3548b9ebadc0d611653863b17f73911a6e38a5ee",
+    "scripts/run_gpu_profiles.py": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+    "scripts/run_research_block.py": "ee3865c2052b135986593865b029ed3d988d0f6b7a60893fcabd2cb3cc2f8c0d",
+    "scripts/run_student_campaign.py": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+    "scripts/run_teacher_block.py": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+    "scripts/write_random_reference.py": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+    "src/esci_search/__init__.py": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+    "src/esci_search/ablation_report.py": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+    "src/esci_search/audit.py": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+    "src/esci_search/augmented_ltr.py": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+    "src/esci_search/bm25.py": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+    "src/esci_search/catalog_rerank.py": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+    "src/esci_search/cli.py": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+    "src/esci_search/commands/__init__.py": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+    "src/esci_search/commands/ablations.py": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+    "src/esci_search/commands/anchor.py": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+    "src/esci_search/commands/anchor_read.py": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+    "src/esci_search/commands/audit.py": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+    "src/esci_search/commands/bm25.py": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+    "src/esci_search/commands/catalog_rerank.py": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+    "src/esci_search/commands/confirmatory.py": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+    "src/esci_search/commands/crossencoders.py": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+    "src/esci_search/commands/errors.py": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+    "src/esci_search/commands/evaluate.py": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+    "src/esci_search/commands/figures.py": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+    "src/esci_search/commands/funnel.py": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+    "src/esci_search/commands/fused_ltr.py": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+    "src/esci_search/commands/hybrid.py": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+    "src/esci_search/commands/l4.py": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+    "src/esci_search/commands/ladder.py": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+    "src/esci_search/commands/launch.py": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+    "src/esci_search/commands/legacy_ltr_score.py": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+    "src/esci_search/commands/lexical.py": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+    "src/esci_search/commands/loadtest.py": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+    "src/esci_search/commands/ltr.py": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+    "src/esci_search/commands/power.py": "14bed5f41a6089f17a8b2e16e039437210947ceb9592f3a9ce5b9d80c070da38",
+    "src/esci_search/commands/reproduce.py": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+    "src/esci_search/commands/retriever.py": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+    "src/esci_search/commands/retriever_eval.py": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+    "src/esci_search/commands/runs_cmd.py": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+    "src/esci_search/commands/serve.py": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+    "src/esci_search/commands/serving_runs.py": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+    "src/esci_search/commands/serving_trace_prefix.py": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+    "src/esci_search/commands/student.py": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+    "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+    "src/esci_search/commands/text_cmd.py": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+    "src/esci_search/commands/train_b_ltr.py": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+    "src/esci_search/commands/zeroshot.py": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+    "src/esci_search/config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+    "src/esci_search/confirmatory.py": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+    "src/esci_search/crossencoders.py": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+    "src/esci_search/data.py": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+    "src/esci_search/dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+    "src/esci_search/error_analysis.py": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+    "src/esci_search/evaluation.py": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+    "src/esci_search/evaluator.py": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+    "src/esci_search/figures.py": "ad52bb43be6d496e498a7a1ffea0ba88a324a6d60bbb88efd87d1afa9ad3826b",
+    "src/esci_search/finetune_l4.py": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+    "src/esci_search/funnel.py": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+    "src/esci_search/gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+    "src/esci_search/jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+    "src/esci_search/launch_design.py": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+    "src/esci_search/leakage.py": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+    "src/esci_search/legacy_ltr_score.py": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+    "src/esci_search/loadtest.py": "a6d69c650a82758ebfb13ede2522f45dd3a7c89e81db338a270dee4d6c5a7651",
+    "src/esci_search/ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "src/esci_search/pipeline.py": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+    "src/esci_search/reporting.py": "fd4db2cdb07c10a1c6272ddee2961cea33b6547a4c8635cbac9f9e3ba543d8f9",
+    "src/esci_search/retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "src/esci_search/retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+    "src/esci_search/retriever_evaluation.py": "7847c8c8abe53dd8852a3ae054e6af2ae210dccb5e05efcb2bcf1ec8cf9d6184",
+    "src/esci_search/retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+    "src/esci_search/runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+    "src/esci_search/sealing.py": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+    "src/esci_search/serving.py": "c283acea27bd128606b388842e3506c27d82b28c99e2cc0c2e522cd6d94d8f84",
+    "src/esci_search/serving_runs.py": "b3a77448580a69d2fc1380272a38188dbf19f0d82e4b264c028a82c40ae7256d",
+    "src/esci_search/serving_trace_prefix.py": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+    "src/esci_search/smoke.py": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+    "src/esci_search/stats.py": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+    "src/esci_search/student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+    "src/esci_search/text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "src/esci_search/train_b_ltr.py": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+    "src/esci_search/zeroshot.py": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea"
+  },
+  "policy_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+  "runtime_versions": {
+    "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.21.0",
+    "sentence-transformers": "6.2.0",
+    "numpy": "2.5.4",
+    "polars": "2.1.0",
+    "pyarrow": "26.0.0",
+    "filelock": "4.2.4"
+  },
+  "requested_minutes": 360.0,
+  "child_minutes": 8,
+  "completion_scope": "declared checked training/profile/embedding artifacts only; no held-label reads, evaluation, ANN or ONNX jobs; not final-project completion",
+  "cost_scope": "one mixed-operation cooperative reservation wall interval; do not add overlapping child operation durations to reservation wall cost",
+  "tasks": [
+    {
+      "stage": "retriever-profile",
+      "name": "profile-mined-s1",
+      "status": "complete"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s1-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s2-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s3-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "pool-targets",
+      "name": "cross-fit-fp32-pool-targets",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-aug",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-judged",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-judged",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-judged",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-binary-bce",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-binary-bce",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-binary-bce",
+      "status": "complete"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-gain-mse",
+      "status": "partial",
+      "attempts": 1
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-gain-mse",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-gain-mse",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-class-ce",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-class-ce",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-class-ce",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-tbcb",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-tbcb",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-tbcb",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-tbcd",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-tbcd",
+      "status": "pending"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-tbcd",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s3",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s3",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s3",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s3",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s3",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s1",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s2",
+      "status": "pending"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s3",
+      "status": "pending"
+    }
+  ],
+  "workers": [
+    {
+      "name": "profile-mined-s1",
+      "stage": "retriever-profile",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "retriever",
+        "train",
+        "--arm",
+        "mined",
+        "--seed",
+        "1",
+        "--profile-steps",
+        "10",
+        "--device",
+        "cuda",
+        "--batch-size",
+        "64",
+        "--mini-batch-size",
+        "16",
+        "--epochs",
+        "1",
+        "--learning-rate",
+        "2e-5",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T04:25:55Z",
+      "ended_utc": "2026-10-31T04:26:26Z",
+      "wall_seconds": 30.860000000000582,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0000-retriever-profile-profile-mined-s1.log",
+      "log_sha256": "8312cc307551a53d3e2d606fa1c49a76b884eea5a424622f535d336e80f283ab",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s1-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s1-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T04:26:27Z",
+      "ended_utc": "2026-10-31T04:34:28Z",
+      "wall_seconds": 481.53199999999924,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0001-label-twins-label-s1-original-hybrid-aug.log",
+      "log_sha256": "d840683b7583c58531e372b6468a3d8179509949d12f26e02079945bef147c99",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s1-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s1-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T04:34:28Z",
+      "ended_utc": "2026-10-31T04:42:22Z",
+      "wall_seconds": 473.8129999999983,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0002-label-twins-label-s1-original-hybrid-aug.log",
+      "log_sha256": "2ca3bb53aa5580eea977164093396d00bc83625ffe17fdf21450a83fe4694c76",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s2-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s2-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T04:42:29Z",
+      "ended_utc": "2026-10-31T04:50:31Z",
+      "wall_seconds": 482.0310000000027,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0003-label-twins-label-s2-original-hybrid-aug.log",
+      "log_sha256": "af12357fd52311a7361ad31a3875fffdad38d9a913380784748a340e87f7ebee",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s2-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s2-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T04:50:31Z",
+      "ended_utc": "2026-10-31T04:58:33Z",
+      "wall_seconds": 481.8899999999994,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0004-label-twins-label-s2-original-hybrid-aug.log",
+      "log_sha256": "22b8efb5b4baed653e24d789c91a457fba2e55fc3b3dc844bca106abf497e564",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s2-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s2-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T04:58:33Z",
+      "ended_utc": "2026-10-31T04:59:14Z",
+      "wall_seconds": 41.04699999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0005-label-twins-label-s2-original-hybrid-aug.log",
+      "log_sha256": "f011d991141af202dcec2f28ce9545d80ba35cb7813b8d27f2435a07cca00680",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s3-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s3-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T04:59:16Z",
+      "ended_utc": "2026-10-31T05:07:18Z",
+      "wall_seconds": 481.95400000000154,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0006-label-twins-label-s3-original-hybrid-aug.log",
+      "log_sha256": "57731f26c595c1bbff20681fb75d35e0f2740b4500e3bf7460b4b8e6e107a0b4",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s3-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s3-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:07:19Z",
+      "ended_utc": "2026-10-31T05:15:21Z",
+      "wall_seconds": 482.0149999999994,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0007-label-twins-label-s3-original-hybrid-aug.log",
+      "log_sha256": "0589439c7e4b8f5c1a33a81c39eb8bcb31df8e0a546b13e4cb1bc7c526a9ef4e",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s3-original-hybrid-aug",
+      "stage": "label-twins",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s3-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T05:15:21Z",
+      "ended_utc": "2026-10-31T05:17:16Z",
+      "wall_seconds": 115.375,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0008-label-twins-label-s3-original-hybrid-aug.log",
+      "log_sha256": "973096700f25b923f57518a1b9d0e99ef73aa33675ff49422b46dc202c590c2f",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:17:19Z",
+      "ended_utc": "2026-10-31T05:25:23Z",
+      "wall_seconds": 483.9850000000006,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0009-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "a45a40b71d5d0311f3c6dee8e3401660625b6c4c151989bbce3863d7e608a676",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:25:23Z",
+      "ended_utc": "2026-10-31T05:33:34Z",
+      "wall_seconds": 490.7029999999977,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0010-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "a129aaac019da73293c1db9e252355bdf590aa421513928660d97af05ab7b584",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:33:34Z",
+      "ended_utc": "2026-10-31T05:41:51Z",
+      "wall_seconds": 496.875,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0011-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "56a58a37a0e2cd1934df11bc9ed1b937727fb1205d72442ddeaec71cdf1edf32",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:41:51Z",
+      "ended_utc": "2026-10-31T05:49:58Z",
+      "wall_seconds": 487.0159999999996,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0012-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "04f78c9d0ca066a546e6327abef1552e0c7a7e53c1b34bbe4349a9a4e3240929",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:49:58Z",
+      "ended_utc": "2026-10-31T05:58:10Z",
+      "wall_seconds": 492.1100000000006,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0013-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "f9cd47dd390d14a36a00c1d04c12905d7ac706a7f2b7c9dc90816be6638f4bee",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T05:58:10Z",
+      "ended_utc": "2026-10-31T06:06:22Z",
+      "wall_seconds": 491.40699999999924,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0014-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "47450b9f2c2bccb7827d605a0502f024350316861ad431e59f39d688de263b52",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:06:22Z",
+      "ended_utc": "2026-10-31T06:14:34Z",
+      "wall_seconds": 492.5310000000027,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0015-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "8f1408ef3160e0cd6d356b84ddcabacc8542c61d48e405716c1e6ce5b2309616",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:14:34Z",
+      "ended_utc": "2026-10-31T06:22:44Z",
+      "wall_seconds": 489.3119999999981,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0016-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "68e78e5d94f4cbd0cda6f2621ad222f4314b899a52306624a5c88322e4cfe7ce",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:22:44Z",
+      "ended_utc": "2026-10-31T06:30:53Z",
+      "wall_seconds": 489.73399999999674,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0017-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "32e16d1fa94deda66459b0913e9772c31ed2a402be617223496dd02aefa1a58a",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:30:53Z",
+      "ended_utc": "2026-10-31T06:39:06Z",
+      "wall_seconds": 492.20300000000134,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0018-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "61d0668ef4abc0e4de4f91bc08699fb4058d7b27b09e7e6f0d29d2b734293ad9",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:39:06Z",
+      "ended_utc": "2026-10-31T06:47:13Z",
+      "wall_seconds": 487.42199999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0019-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "34c36f59dcb4cbdd628f8c9e795b252e043a9e3eff585f01ac394a58cb0f90c1",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:47:13Z",
+      "ended_utc": "2026-10-31T06:55:29Z",
+      "wall_seconds": 495.9380000000019,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0020-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "cf74be6eb47a83be3dced863450650c71b59a1c910808bcc6144da1f27478eb2",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T06:55:29Z",
+      "ended_utc": "2026-10-31T07:03:46Z",
+      "wall_seconds": 497.26600000000326,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0021-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "5b616d7cae1cf374160aad27f77afa535386e1d026cd88fbaa8258498aabb00c",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:03:47Z",
+      "ended_utc": "2026-10-31T07:12:12Z",
+      "wall_seconds": 505.625,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0022-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "64b2986988a2cc934b4774df99248a0890dd1d0d5750e78e04714ee461985847",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:12:12Z",
+      "ended_utc": "2026-10-31T07:20:31Z",
+      "wall_seconds": 498.6100000000006,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0023-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "bc3e1a9c25f70b5b0359330e1088a8c3124f9ef8fe2afacbbc95afa712b8e00e",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:20:31Z",
+      "ended_utc": "2026-10-31T07:28:37Z",
+      "wall_seconds": 486.04699999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0024-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "7db694165992e1faa3749d5ea726b0aef318a00dc741181e8f8240ed49d0e7bc",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:28:37Z",
+      "ended_utc": "2026-10-31T07:36:56Z",
+      "wall_seconds": 499.375,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0025-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "3eb5aa63ce44a381deb6c1b4216fb7a82c92c4c3e6486113b77bcb8deb359b35",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:36:56Z",
+      "ended_utc": "2026-10-31T07:45:08Z",
+      "wall_seconds": 491.17199999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0026-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "e1822d4749c53c16c6452a30f80e202748a70241e9e59545d54d6470bca22508",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:45:08Z",
+      "ended_utc": "2026-10-31T07:53:22Z",
+      "wall_seconds": 494.0619999999981,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0027-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "5291192859af9d6f46245e102206285d8e11451cf49d1bd036c8e338709baae0",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T07:53:22Z",
+      "ended_utc": "2026-10-31T08:01:41Z",
+      "wall_seconds": 498.8439999999973,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0028-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "80f4f5514ef4f6ab42a63c9eb148e12b9fe4acf92536dd7a5c17dc49e8bcf2e6",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T08:01:41Z",
+      "ended_utc": "2026-10-31T08:09:53Z",
+      "wall_seconds": 492.3440000000046,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0029-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "884e01885c4a3d5f13827452356c67aea4db22476587095434c255373517990d",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T08:09:53Z",
+      "ended_utc": "2026-10-31T08:18:15Z",
+      "wall_seconds": 501.9380000000019,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0030-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "a022ccb045b2700f75ee802e86bf6018949d8054100f62f09803a94b76f70919",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T08:18:15Z",
+      "ended_utc": "2026-10-31T08:26:26Z",
+      "wall_seconds": 491.140999999996,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0031-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "e2d5091603ff112078af2d25771b0109b161483116eff584bc3773b2c1384b4b",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "cross-fit-fp32-pool-targets",
+      "stage": "pool-targets",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "student",
+        "pool-score",
+        "--pool",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200",
+        "--device",
+        "cuda",
+        "--threads",
+        "2",
+        "--epochs",
+        "1",
+        "--shard-size",
+        "8192",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T08:26:26Z",
+      "ended_utc": "2026-10-31T08:33:00Z",
+      "wall_seconds": 393.2809999999954,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0032-pool-targets-cross-fit-fp32-pool-targets.log",
+      "log_sha256": "b4cc8a4c6dfa4a31dd11c65d18db6ae7b7095a2118e99671980faff2bf5ff1ef",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s1-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s1-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T08:33:06Z",
+      "ended_utc": "2026-10-31T08:41:08Z",
+      "wall_seconds": 481.8130000000019,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0033-student-matrix-distilled-s1-original-hybrid-aug.log",
+      "log_sha256": "4b0f0b7998e2b55d7d1c74d654dec5b7d5c6ada8096fa3c3f560dbdac6e6472d",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s1-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s1-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T08:41:08Z",
+      "ended_utc": "2026-10-31T08:48:44Z",
+      "wall_seconds": 456.0940000000046,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0034-student-matrix-distilled-s1-original-hybrid-aug.log",
+      "log_sha256": "0a6ccbe6cb5d08d255c8766784ee43112fbd171973c28a5da54ae355ccc22bd1",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s2-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s2-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T08:48:46Z",
+      "ended_utc": "2026-10-31T08:56:47Z",
+      "wall_seconds": 481.4369999999981,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0035-student-matrix-distilled-s2-original-hybrid-aug.log",
+      "log_sha256": "ea4a554fd9e5ed465e9216d94695bcb630339a76f06bdbd217ee7354dc28ba4b",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s2-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s2-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T08:56:47Z",
+      "ended_utc": "2026-10-31T09:04:08Z",
+      "wall_seconds": 440.59300000000076,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0036-student-matrix-distilled-s2-original-hybrid-aug.log",
+      "log_sha256": "fa2a2736e411404865f44c7d814a7328c9e3eaf42bfaf5609a1deb410b4dc841",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s3-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s3-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T09:04:10Z",
+      "ended_utc": "2026-10-31T09:12:11Z",
+      "wall_seconds": 481.5,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0037-student-matrix-distilled-s3-original-hybrid-aug.log",
+      "log_sha256": "6e797aff11d9c135b0fe383bf3d534383bb7e2ae89544020dca66fc9a76203a2",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s3-original-hybrid-aug",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s3-original-hybrid-aug",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T09:12:11Z",
+      "ended_utc": "2026-10-31T09:20:16Z",
+      "wall_seconds": 485.0149999999994,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0038-student-matrix-distilled-s3-original-hybrid-aug.log",
+      "log_sha256": "ce2d795c3b540b16972ad9323155003f75ad72dc75588735d6f4cb401f522fb1",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s1-original-judged",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s1-original-judged",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T09:20:18Z",
+      "ended_utc": "2026-10-31T09:26:28Z",
+      "wall_seconds": 369.4690000000046,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0039-student-matrix-distilled-s1-original-judged.log",
+      "log_sha256": "8d2c788246d439b1dd49411993e73dba23b6592b287cc8a831c4d4561781af61",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s2-original-judged",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s2-original-judged",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T09:26:30Z",
+      "ended_utc": "2026-10-31T09:32:30Z",
+      "wall_seconds": 359.875,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0040-student-matrix-distilled-s2-original-judged.log",
+      "log_sha256": "132b387a56170256dce87aec34bacf51cf50d88751d6e0bacbcd10d4e098a893",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "distilled-s3-original-judged",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "distilled-s3-original-judged",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T09:32:33Z",
+      "ended_utc": "2026-10-31T09:38:22Z",
+      "wall_seconds": 349.45300000000134,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0041-student-matrix-distilled-s3-original-judged.log",
+      "log_sha256": "9a6ab3168aa59a55fa459d22bc0cc2c15a1f4617ad4bbb6ed135cf4bd29d5d75",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s1-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s1-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T09:38:24Z",
+      "ended_utc": "2026-10-31T09:46:26Z",
+      "wall_seconds": 481.7350000000006,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0042-student-matrix-label-s1-original-hybrid-binary-bce.log",
+      "log_sha256": "f783b69f8a5265f00e9cb3884a3785c91020604c2addb815b8fa654843b5ce0f",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s1-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s1-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T09:46:26Z",
+      "ended_utc": "2026-10-31T09:54:09Z",
+      "wall_seconds": 462.5460000000021,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0043-student-matrix-label-s1-original-hybrid-binary-bce.log",
+      "log_sha256": "9e9c9f9caff8ee7b6c4b6028ddfbf81592410029040087bfde0447979fc864aa",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s2-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s2-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T09:54:10Z",
+      "ended_utc": "2026-10-31T10:02:12Z",
+      "wall_seconds": 481.54699999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0044-student-matrix-label-s2-original-hybrid-binary-bce.log",
+      "log_sha256": "a8e0ea2bfdd82dd1dfc00014b7239ba61bd4e168311107ed178c4328cc5b054b",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s2-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s2-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T10:02:12Z",
+      "ended_utc": "2026-10-31T10:09:11Z",
+      "wall_seconds": 419.35899999999674,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0045-student-matrix-label-s2-original-hybrid-binary-bce.log",
+      "log_sha256": "47d1d8d85e7e1cff907d1d47375cbe161af174fda883a4bd43e5cbe2bc79e727",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s3-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s3-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T10:09:12Z",
+      "ended_utc": "2026-10-31T10:17:14Z",
+      "wall_seconds": 481.9060000000027,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0046-student-matrix-label-s3-original-hybrid-binary-bce.log",
+      "log_sha256": "d870545a9809c14ce39d40cc7088525e39767199bfa92923fc140fd89732a53f",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s3-original-hybrid-binary-bce",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s3-original-hybrid-binary-bce",
+        "--max-minutes",
+        "8"
+      ],
+      "returncode": 0,
+      "marker": "DONE",
+      "started_utc": "2026-10-31T10:17:14Z",
+      "ended_utc": "2026-10-31T10:24:26Z",
+      "wall_seconds": 432.29699999999866,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0047-student-matrix-label-s3-original-hybrid-binary-bce.log",
+      "log_sha256": "c69aade1d3740f2e2e74fa80e44ef17b2326465817217217bce2e773ac97d1bd",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    },
+    {
+      "name": "label-s1-original-hybrid-gain-mse",
+      "stage": "student-matrix",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py",
+        "--device",
+        "cuda",
+        "--max-jobs",
+        "1",
+        "--only",
+        "label-s1-original-hybrid-gain-mse",
+        "--max-minutes",
+        "1.4648333333333237"
+      ],
+      "returncode": 1,
+      "marker": "PARTIAL",
+      "started_utc": "2026-10-31T10:24:28Z",
+      "ended_utc": "2026-10-31T10:25:57Z",
+      "wall_seconds": 89.34300000000076,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064\\0048-student-matrix-label-s1-original-hybrid-gain-mse.log",
+      "log_sha256": "a5eb5f17b5fdda62b716e5cfdce583fd1308252ad3c8c9df820a0927d327e785",
+      "runtime_versions": {
+        "python": "3.12.14 (main, Sep 29 2026, 15:00:58) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.21.0",
+        "sentence-transformers": "6.2.0",
+        "numpy": "2.5.4",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0",
+        "filelock": "4.2.4"
+      }
+    }
+  ],
+  "declared_tasks": [
+    {
+      "stage": "retriever-profile",
+      "name": "profile-mined-s1"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s1-original-hybrid-aug"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s2-original-hybrid-aug"
+    },
+    {
+      "stage": "label-twins",
+      "name": "label-s3-original-hybrid-aug"
+    },
+    {
+      "stage": "pool-targets",
+      "name": "cross-fit-fp32-pool-targets"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-aug"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-aug"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-aug"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-judged"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-judged"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-judged"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-binary-bce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-binary-bce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-binary-bce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-gain-mse"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-gain-mse"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-gain-mse"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s1-original-hybrid-class-ce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s2-original-hybrid-class-ce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "label-s3-original-hybrid-class-ce"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-tbcb"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-tbcb"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-tbcb"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s1-original-hybrid-tbcd"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s2-original-hybrid-tbcd"
+    },
+    {
+      "stage": "student-matrix",
+      "name": "distilled-s3-original-hybrid-tbcd"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s1"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s2"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "in-batch-s3"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s1"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s2"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "labeled-i-s3"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s1"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s2"
+    },
+    {
+      "stage": "retriever-fits",
+      "name": "mined-s3"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s1"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s2"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "in-batch-s3"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s1"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s2"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "labeled-i-s3"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s1"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s2"
+    },
+    {
+      "stage": "catalog-embeddings",
+      "name": "mined-s3"
+    }
+  ],
+  "reservation_work_wall_seconds": 21601.531000000003,
+  "reservation_wall_seconds": 21601.531000000003
+}

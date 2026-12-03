@@ -1,0 +1,36 @@
+{
+  "format": "esci-student-scoring-policy-v1",
+  "declared_utc": "2026-10-31T04:50:13.461511+00:00",
+  "phase": "before full original student development score runs or model-selection metrics",
+  "original_full_student_dev_runs_present": [],
+  "reason": "Measured first bounded CPU pilot is about80\u2013100pairs/s; all24 dev+test fits contain6,337,464pairs. Implement a reviewed separate CUDA FP32 scorer for bulk canonical comparisons while retaining CPU ONNX for actual deployment. Backend choice is numerical/resource based, not chosen by relevance metrics.",
+  "training_unchanged": {
+    "student_source_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "fit_count": 24,
+    "source_snapshot_commit": "21b2f29",
+    "active_controller_source_closure": "results/completion/research-blocks/20261031T042350Z-48064/queued-sources.json",
+    "new_scorer_development": "Separate managed worktree; do not add/change original src/scripts until active controller has exited and released reservation."
+  },
+  "authoritative_bulk_scoring": {
+    "candidate": "CUDA FP32, eager attention, eval and inference_mode, float32 matmul highest, TF32 disabled, no autocast/BF16/FP16",
+    "coverage": "All24 fixed recipes, both full dev and label-free test candidate lists",
+    "input_semantics": "Original product-ID order within each query, saved field template, trained cap64, longest-first truncation, per-query chunks20, original ranking_scores including4class expected gain",
+    "system_tag": "cuda-fp32 appended to existing original student prefix; keep separate from CPU/ONNX names and caches",
+    "cache": "Device/backend/source/runtime/numericalsettings-aware namespace with immutable contracts/checksums, bounded resumable whole-query outputs; no CPU cache values injected as GPU scores",
+    "metadata": "Exact trained recipe/fingerprint/weights/tokenizer provenance plus scoring source closure/backend/runtime/numericalflags; matching dev/test contract",
+    "seed_selection": "Existing original primary median-dev seed rule applied uniformly to these GPU-tagged authoritative dev runs, if parity gate passes. Same S for canonical matched label and judged-only comparisons. Do not mix backend medians across seeds."
+  },
+  "numerical_gate": {
+    "before_authoritative_full_runs": "Compare actual completed original label-s1 weights on at least64 complete dev queries with CPU and CUDA, same tokenizer/cap/chunks/order; preserve exact source and error evidence. No test labels.",
+    "tolerance": "For each scalar score abs(cuda-cpu) <= 1e-5 +1e-5*abs(cpu). Record max absolute/relative errors and every changed within-query rank/tie/top1. Distinguish small numerical rank differences from bitwise parity. No threshold relaxation after failure.",
+    "actual_4class": "Before scoring the class-ce arm, also verify actual completed class-ce model expected-gain conversion and complete-query CPU/CUDA numeric parity under same tolerance.",
+    "failure": "If scores fail fixed parity, stop authoritative GPU publication, investigate without using relevance outcomes to pick a backend, and retain the CPU path if necessary. A faster backend is not accepted solely for speed.",
+    "claim": "Passing tolerance is numeric agreement, not bit-identical scores or a relevance equivalence result."
+  },
+  "deployment": "Selected FP32/int8 pair, length/K grid, quantization gates and actual served run remain CPU ONNX. Canonical GPU FP32 model comparisons do not substitute for these operating-point measurements.",
+  "original_policies": {
+    "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "results/operating_point_prospective_policy.json": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03"
+  },
+  "held_out": "No final family read; freeze all actual tagged run hashes, backend/parity/selection evidence and descriptive references jointly before one ledgered read per family."
+}

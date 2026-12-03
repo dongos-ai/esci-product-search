@@ -1,0 +1,71 @@
+{
+  "format": "esci-grid-assembly-request-draft-v1",
+  "status": "incomplete_not_executable",
+  "generated_utc": "2026-10-31T09:16:20.227153+00:00",
+  "request": {
+    "format": "esci-grid-assembly-request-v1",
+    "runtime_repo": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search",
+    "data_root": "C:\\Users\\researcher\\esci-data",
+    "python": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+    "selection": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_checkpoint_selection.json",
+      "sha256": null
+    },
+    "parents": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\v1-pre-ce-parents.json",
+      "sha256": "74f28b392b9c8c3e59102b52a29424dda547ddf4221a354fbb9f4e5b280c8f22"
+    },
+    "prefixes": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\v1-pre-ce-prefixes.json",
+      "sha256": "40d22e9442ae08d9a60c0b90dfb3d62156bbd743370ba2ae840d7ae3123c936b"
+    },
+    "exports": {
+      "32": {
+        "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l32",
+        "manifest_sha256": null
+      },
+      "64": {
+        "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l64",
+        "manifest_sha256": null
+      },
+      "128": {
+        "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l128",
+        "manifest_sha256": null
+      }
+    },
+    "references": {
+      "teacher": {
+        "system": "L6-teacher",
+        "sha256": "432f790f21ba3ce6600673937f372fe154a287a965f02b6598c9a611165c978d",
+        "sidecar_sha256": "456a9269c61769cc7ab49969ed4c59e086e96590571a1c80918fd7b7c111ab06"
+      },
+      "l4": {
+        "system": "L4-readme-s2",
+        "sha256": "42494e6cf4c6c58007e798cf988e06496214a94067cb27e61392bc52b647ecf1",
+        "sidecar_sha256": "3fb7f18b0219c3cd9a192603316d3e67dbc861ea9329e39d279f07e5d2829889"
+      },
+      "bm25_b": {
+        "system": "B-bm25",
+        "sha256": "eeb1e3f949b70e25d2183946db175d6cee1001606bd5848c4c6b12ae50252bc4",
+        "sidecar_sha256": "36f3526c7eebbbee2f54cc2bcebb832f41b28c21e3fdfa13fed0beb0d1853cf6"
+      }
+    },
+    "bundle_output": "C:\\Users\\researcher\\esci-data\\bundles",
+    "gate_output": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates"
+  },
+  "pending_fields": [
+    "request.selection.sha256",
+    "request.exports.32.manifest_sha256",
+    "request.exports.64.manifest_sha256",
+    "request.exports.128.manifest_sha256"
+  ],
+  "prerequisites": [
+    "Reviewed code integrated after the original reservation ends",
+    "Actual canonical GPU parity and all six primary/control dev/test score pairs checked",
+    "Actual immutable selected-checkpoint receipt produced by the fixed rule",
+    "All three actual trained paired exports complete and their raw manifest hashes captured",
+    "Publish a new fully filled request; this outer draft format is rejected by the assembly helper"
+  ],
+  "scope": "Metadata and fixed dev score byte hashes only; no Parquet decoding, model inference, model choice or test-label read",
+  "preparation_source_sha256": "56c61acaf8a618b60d18e2b0ccd479cc52e835a9592023dd0a7fb723b532b522"
+}

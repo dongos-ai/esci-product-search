@@ -1,0 +1,17 @@
+{
+  "format": "esci-public-source-reproduction-receipt-v1",
+  "status": "complete",
+  "scope": "The unchanged original cached CPU reproduce command completed all 16 genuine stages in a byte-identical private source tree with physical input copies. 91 cached numeric runs match frozen inputs (90 byte-identical; one serialization change with exact scores/ranks). The original 148,400-file protected union remained unchanged. This validates cached lexical/LTR reproduction and copied NN numeric evidence; it does not establish fresh neural retraining, sealed-test analysis, final HTTP/Linux deployment or whole-project completion.",
+  "prerequisites_passed": true,
+  "source_hashes": {
+    "results/completion/recovery-20261031/private-cached-reproduction-root-acceptance-20261102T0054Z.json": "f8b86ec65fdbfee220a104f9fdf2842e91f48c4bfda61ce3f88b915b355d15ed",
+    "results/completion/recovery-20261031/private-final-acceptance-v2-accepted-result-20261102T0053Z.json": "82cffb451c678cb42204a8589e013c3c3fc449586ce904c600e330691c9a6609",
+    "results/completion/recovery-20261031/original-after-private-root-acceptance-20261102T0051Z.json": "fa51868d59bb916dd6253d288cf85e207d257d39d38204b8cb0d1dd593c717d5",
+    "results/completion/recovery-20261031/private-reproduction-initial-20261102T002714Z-attempt/result.json": "7d90a25c445d6c49f8f3a709b5c7c255ae2c7333896848710e6a510a26f80f5a"
+  },
+  "verified_utc": "2026-11-02T01:02:56.0961510Z",
+  "completed_stages": 16,
+  "numeric_runs": 91,
+  "original_protected_files": 148400,
+  "project_complete": false
+}

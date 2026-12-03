@@ -1,0 +1,22 @@
+# Local campaign completion and follow-ups
+
+The local empirical campaign completed on November 17, 2026. The four release receipts record the student, retriever, serving and cached-reproduction scopes. Preserve the closed results, negative findings and original failed attempts when updating the final report. [Campaign tracker](../results/research_campaign.json)
+
+## Completed local experiments
+
+- The full teacher and both fold teachers completed training and scoring. Excluded-fold FP32 targets cover 3,528,804 augmented pairs with checked key coverage and zero scoring/training-query overlap. All 24 student fits, 24 canonical dev/test prediction pairs and seven three-seed dev ablations passed verification. [Student receipt](../results/completion/final-receipts/student_evaluation.json)
+- All nine learned retrievers embedded 1,215,854 catalog products per fit. The CPU controller completed 60 stages and selected mined seed 2 through the frozen nine-report rule. Train-B's three-seed median rule selected ranker seed 3. The selected ONNX query encoder passed numeric parity and registered 256-query recall@500 of .9619 at the paired efSearch 500. [Retriever receipt](../results/completion/final-receipts/retriever_evaluation.json)
+- Immutable v2 bundle `8b8a2e35563449f890e547da` completed full label-free dev/test serving heads, a Windows HTTP capacity sweep and a functional Linux smoke in WSL2. The sweep records 429 responses beside successful latency. Linux checks covered normal requests, saturation, deliberate component faults and shutdown. [Serving receipt](../results/completion/final-receipts/final_serving_runs.json)
+- Both held-out families completed once from joint registration `2d1ba385…`, with 8,956 queries and 10,000 query-cluster bootstrap replicates. The FP32 student gained +.03013 full-list nDCG over tuned BM25 and reduced Irrelevant@4 by 18.1% relative. Teacher noninferiority failed. Int8/FP32 nDCG equivalence passed within the registered margin. Both Family 2 lower endpoints improved and their upper endpoints agreed in direction. [Family 1](../results/confirmatory/family1.md) · [Family 2](../results/confirmatory/family2.md)
+- Cached CPU reproduction completed 16 genuine stages in a byte-identical private source tree using physical input copies. Verification covered 91 numeric runs and the unchanged 148,400-file original protected union. The receipt records the scope of the cached lexical/LTR reproduction and copied neural evidence. [Reproduction receipt](../results/completion/final-receipts/source_reproduction.json)
+- The v1 grid completed 27 quality tasks and 36 timing cells. Its chosen K20/length-128/FP32 reference failed the quality screen. The 200-case assistant-reviewed error audit and matched three-seed negation fix remain in the evidence. The final v2 funnel supplies a separate offline stage diagnostic with parallel lexical additions and the actual engine's cross-encoder head. [Operating grid](../results/operating_point_selection.json) · [Final funnel](../results/funnel/dev.md)
+
+## Verified release
+
+The final report binds 54 source snapshots and verifies the completed campaign receipts. Desktop and 390-pixel mobile checks passed, including figure loading and keyboard-scrollable tables. The final CPU suite passed 2,286 tests with 152 data/GPU tests excluded and six expected failures. Ruff passed. The validation record checks the unchanged seven analysis sources and exactly one read per held-out family. Preserve the completed stage merge when refreshing metadata. [Final verification](../results/completion/final-verification.json)
+
+The power publication contains frozen development-pair detectability and registered margins. Keep that label alongside conditional held-out intervals and the unresolved public-checkpoint exposure to ESCI. [Power](../results/power.json) · [Model provenance](model-provenance.md)
+
+## Optional work outside the local campaign
+
+Docker image builds, paid cloud deployment and Hugging Face Hub publication remain unrun. They require separate authorization. Optional TREC and paid-judge studies remain cut from this local campaign. Independent human adjudication, catalog freshness/upserts and shopper-impact experiments are possible follow-ups. ESCI relevance grades supply offline evidence with incomplete catalog judgments. Shopper outcomes require behavioral logs and a controlled online study.

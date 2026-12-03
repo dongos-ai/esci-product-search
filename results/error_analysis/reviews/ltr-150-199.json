@@ -1,0 +1,384 @@
+[
+  {
+    "query_id": 360,
+    "cause": [
+      "negation",
+      "label_noise_suspected"
+    ],
+    "review_note": "LTR replaces an explicitly reusable rubber-ball Irrelevant at top1 with Exact .68-caliber paint pellets and raises Umarex paintballs from16 to2, matching 'not reusable'. Several demoted rubber reusable products are nevertheless labeled Exact, so the supplied labels appear inconsistent with the exclusion; this is suspected noise, not a relabeling."
+  },
+  {
+    "query_id": 432,
+    "cause": [
+      "negation",
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "The small gain is deep in the list: an Exact-labeled spin-down prefilter moves37 to25 and a 1/4-HP utility pump39 to31; both top1 items remain Irrelevant filters. A prefilter labeled Exact conflicts with 'without pre-filter', and the displayed pump is not0.35HP, so the observed gain does not demonstrate that the query constraints were solved."
+  },
+  {
+    "query_id": 1200,
+    "cause": [
+      "number_unit_quantity",
+      "other"
+    ],
+    "review_note": "LTR promotes the 10-gallon Carlisle container from7 to1; its bullets explicitly say NSF-certified food contact. BM25 instead leads with Substitute5-gallon bucket liners, an accessory with the wrong capacity. The evidence supports better capacity and container-versus-liner discrimination, rather than just repeated 'food grade' text."
+  },
+  {
+    "query_id": 2207,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Both top1 choices are Exact15-gallon water barrels. The displayed movements exchange several Exact barrels, including one falling1 to4 while other Exact barrels rise2 to1 and3 to2. The small full-list nDCG win is real under the labels, but these examples do not isolate a clear semantic error or feature-level cause."
+  },
+  {
+    "query_id": 2759,
+    "cause": [
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "Two Exact20-A Leviton switches rise5 to1 and4 to2, above a Substitute40-A WiFi switch, indicating a benefit from the requested amperage. However, the promoted Leviton text does not establish smart control, and a15-A smart switch is also labeled Exact; the smart/amperage tradeoff and inconsistent Exact labels make this a qualified win."
+  },
+  {
+    "query_id": 3737,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The win largely promotes an Exact-labeled NRG steering-wheel hub from2 to1 above an Irrelevant rear wheel-bearing/hub assembly. Both mention350Z compatibility, while the demoted Substitute products are road-wheel rims. '350z wheels' does not disambiguate steering versus road wheels, so the label-based gain does not establish which product subtype the shopper intended."
+  },
+  {
+    "query_id": 5477,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "Both systems already place the Exact Onkyo9.2-channel receiver first. LTR raises the explicitly9.2-channel Marantz7 to2 and Denon13 to4, while a generic Onkyo4K/Atmos receiver with no9.2-channel statement in the displayed title falls3 to10. The additional requested channel specification, beyond the shared4K/Atmos wording, is the clearest evidence for this deeper-list win."
+  },
+  {
+    "query_id": 6006,
+    "cause": [
+      "other"
+    ],
+    "review_note": "LTR raises a Sony a7RIV camera bundle above a Complement SmallRig cage, and moves the Exact Sony camera body8 to5. This is a product-versus-compatible-accessory distinction: repeated A7RIV mentions in a cage listing should not make the cage the camera sought. The new top1 remains a Substitute bundle, so exact-body retrieval is still imperfect."
+  },
+  {
+    "query_id": 8588,
+    "cause": [
+      "empty_html_field",
+      "uncertain"
+    ],
+    "review_note": "Both top1 results are the same Exact Hauppauge myTV app. The reported gain includes promoting Exact-labeled 'Reset'13 to6 and 'The White Elephant'14 to7, whose displayed brand/bullets are empty, while Roku and Showtime apps fall. The navigational-looking query and missing metadata do not support a confident semantic explanation of those label-based improvements."
+  },
+  {
+    "query_id": 13014,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "LTR raises the Exact Golden GateGB-1 bridge3 to1 and Grover5/8-inch bridge6 to2 over a generic Substitute bridge whose displayed text omits height. The promoted GB-1 bullets explicitly confirm five strings and5/8-inch height. The GB-2 Substitute also lists those dimensions, so height evidence explains only part of the observed grade ordering."
+  },
+  {
+    "query_id": 15701,
+    "cause": [
+      "other",
+      "empty_html_field"
+    ],
+    "review_note": "Both top1 results remain the Roosevelt Sykes collection labeled Substitute, despite the requested Big Syke artist name. Deeper Exact Big Syke releases trade positions, including Vol.1 rising5 to4 and Hittin Cornaz13 to10. Most music records have no brand/bullets, limiting verification of artist and CD format; this is a small deeper-list gain with the artist-confusion top error still present."
+  },
+  {
+    "query_id": 24182,
+    "cause": [
+      "brand",
+      "label_noise_suspected"
+    ],
+    "review_note": "The top KidKraft Lewiston playset is unchanged. A Cedar Summit Ainsley listing rises5 to4 while a Creative Playthings listing falls33 to40, consistent with some preference for the requested brand/family. The requested Hilltop model is not established, and other-brand Skyfort/Northbridge products are labeled Exact, so the small gain should not be treated as verified exact-model identification."
+  },
+  {
+    "query_id": 26179,
+    "cause": [
+      "label_noise_suspected"
+    ],
+    "review_note": "The largest gain swaps an Exact50-pack Stack Man disposable adult chux listing above an almost identically worded150-pack A WORLD OF DEALS listing graded Substitute; the query specifies no pack count or brand. An Exact example is explicitly washable/reusable despite 'disposable'. These grade distinctions look inconsistent with the visible constraints, so the metric gain is not clear evidence of a resolved product requirement."
+  },
+  {
+    "query_id": 26464,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Both leaders are Exact cactus/palm/citrus mixes; one title says citrus directly while the other's bullets supply the same citrus use. Moving them2 to1 and1 to2 cancels their displayed DCG changes. The remaining win includes an Exact multi-bag mix6 to3 and another Exact soil7 to11, so the shown evidence does not isolate a distinct semantic failure corrected by LTR."
+  },
+  {
+    "query_id": 26786,
+    "cause": [
+      "size_color"
+    ],
+    "review_note": "LTR promotes the Yellow MATEPROX case6 to1 and a Yellow GOODON case9 to3 over a Substitute Diamond Clear TORRAS case. The reference emphasizes anti-yellowing, which is not the requested yellow color. Explicit yellow color fields and clear/XR compatibility support this win, although an Exact clear-white case is still present in the graded pool."
+  },
+  {
+    "query_id": 32121,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The Exact SkinPro deep-wrinkle filler serum remains first. LTR raises the Exact RoC Deep Wrinkle Facial Filler4 to2 above the Substitute Eve Hansen general hyaluronic serum, and raises another wrinkle-filler Substitute12 to5. The visible distinction is specific deep-wrinkle/filler positioning versus a broad multiuse serum; these are catalog descriptions, not validation of treatment claims."
+  },
+  {
+    "query_id": 32576,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Both leaders are Exact Michael Kors men's watches, and swapping their first two ranks contributes equal opposite DCG changes. Other shown movements trade an Exact Michael Kors watch9 to6 against an Exact Armani watch8 to11. Both brands fit the broad designer-watch request, so these examples do not establish an intent-specific reason for the small full-list gain."
+  },
+  {
+    "query_id": 33143,
+    "cause": [
+      "empty_html_field",
+      "uncertain"
+    ],
+    "review_note": "Both systems retain the Exact Die Without You title first. The gain involves moving other graded-Exact/Substitute romance titles, including Sweet Obsessions14 to10 and The Twisted King3 to16. The displayed records have no author/brand/bullets to verify Christine Gray; 'without' is part of a book title, not a product exclusion, and the deeper semantic explanation remains uncertain."
+  },
+  {
+    "query_id": 37167,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The Irrelevant armrest-organizer bag remains top1, so the knee-rest-versus-other-accessory error is not solved. The gain raises an Exact-labeled stair-climbing wheelchair5 to2 and a Medline chair10 to7; the latter describes foot-powered movement rather than electric operation. Full chairs with no explicit knee-rest evidence and inconsistent electric/manual grades qualify the label-based win."
+  },
+  {
+    "query_id": 39252,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The 3-hole Rothco facemask (E) rises from rank 3 to 1 above a bandana neck gaiter (S) whose listed hole is an ear loop, a plausible improvement for the requested mask with holes. A straw-hole mask (E) also rises from 11 to 4. Another ski mask (E) falls from 8 to 12, so the change does not uniformly favor this mask type. The query does not specify whether the intended holes are for eyes, mouth, drinking, or ears; the exact hole interpretation remains uncertain."
+  },
+  {
+    "query_id": 41152,
+    "cause": [
+      "brand"
+    ],
+    "review_note": "The same Exact Fla-Vor-Ice200-count pops remain first. The clearest gain raises another Fla-Vor-Ice jumbo-pop listing6 to5 above Substitute Wyler's Italian ices, favoring the apparent brand request over a related frozen treat. The other displayed Substitute swaps largely cancel and do not establish a separate product improvement."
+  },
+  {
+    "query_id": 44184,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "LTR moves a Fort cupcake-ring listing3 to1 above gamer wrappers and toothpick toppers, which better matches the requested ring form. However, all those leaders are graded Substitute, a non-gamer elephant ring rises5 to2, and the shown Exact is a similar Fort25-piece ring set. The tiny net win therefore mixes a plausible form correction with unresolved theme/grade distinctions."
+  },
+  {
+    "query_id": 46903,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The Gothic/Celtic dragon wall sculpture remains top1. LTR raises a Greenman sculpture14 to8 and a Bride of Frankenstein print10 to7 while lowering other Exact dragon/poster art. All are plausibly within the broad style category, and without the artwork images these movements do not isolate a defensible stylistic relevance correction."
+  },
+  {
+    "query_id": 47056,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Both systems retain the same Substitute patriotic mug titled 'Patriotic Gif' first, with no visible grandpa-specific text. Opposing moves between two Exact Opa mugs cancel, while a grandpa-themed toddler dress rises4 to3. The query may mean a gift or a GIF; the provided text does not settle that ambiguity or show the top false match was fixed."
+  },
+  {
+    "query_id": 51368,
+    "cause": [
+      "other"
+    ],
+    "review_note": "LTR replaces an Irrelevant Honeywell barcode scanner, where 'host' is a USB interface and 'stand' a scanner support, with an Exact restaurant hostess stand. A second suitable podium rises3 to2. This is a clear phrase/product-category disambiguation, despite some other Exact podiums moving down deeper in the list."
+  },
+  {
+    "query_id": 52890,
+    "cause": [
+      "brand",
+      "label_noise_suspected"
+    ],
+    "review_note": "The actual Imperatorworks chair remains Exact top1. The small gain partly promotes an Elgato Stream Deck graded Exact from23 to9, although its displayed product type and brand are not the requested Imperatorworks workstation; an AutoFull chair also rises37 to7. This is weak evidence of a brand-intent improvement and suggests overly broad or inconsistent labels in the deeper pool."
+  },
+  {
+    "query_id": 53105,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "LTR replaces a Substitute indoor/outdoor TACKLIFE wet/dry vacuum with an Exact indoor/outdoor Shop-Vac sweeper, but also demotes Exact household APOSEN/Eureka vacuums and raises another upright cleaner. All displayed products support indoor cleaning, and the query specifies no dry-only or industrial requirement, so the grade-based win lacks a clear constraint-level explanation."
+  },
+  {
+    "query_id": 55541,
+    "cause": [
+      "other"
+    ],
+    "review_note": "LTR replaces Irrelevant Jason Winters tea bags with an Exact Jason Voorhees drawstring bag, and raises a Friday the13th backpack5 to3. The improvement disambiguates a character-themed carrying bag from 'Jason' as a tea brand and 'bag' as tea packaging. One other relevant backpack moves down, but the top product-category correction is clear."
+  },
+  {
+    "query_id": 56051,
+    "cause": [
+      "brand",
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "LTR ranks an Exact-labeled HEATWAVE whole sauna with chromotherapy lighting over an Irrelevant JNH whole sauna whose text does not mention that feature. This rewards feature wording but still does not return the requested JNH light component. Generic color bulbs are also graded Exact without displayed sauna/JNH compatibility, so the label-based gain should not be presented as verified component fit."
+  },
+  {
+    "query_id": 56876,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Both systems retain the same Exact Kalashnikov airsoft model first. The win exchanges licensed Kalashnikov variants and other AK-style products deeper down: one licensed variant4 to2 and a Game Face model21 to12 improve while another licensed variant3 to4 falls. The broad query does not distinguish these variants or settle whether brand licensing versus AK-style similarity drives relevance."
+  },
+  {
+    "query_id": 63586,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The first two items are both Exact long-sleeve merino baby garments, so their swap cancels the displayed DCG contribution. The small remaining gain includes promoting an organic cotton/bamboo sleeper12 to9, even though wool is requested. Exact grades on explicitly cotton garments suggest a material-constraint inconsistency rather than clear evidence that LTR better identified wool."
+  },
+  {
+    "query_id": 70101,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The same Exact silicone bangle keyring stays first. Other moves trade several Exact leather/tassel wristlet keyrings: AnnabelZ3 to2, a black single ring5 to4, and a four-pack4 to7. The broad 'modern chic' wording supplies no color, count or material requirement to distinguish them, so the full-list gain has no clear visible constraint-level cause."
+  },
+  {
+    "query_id": 70971,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "Top1 changes from a Complement APX speaker microphone to a Complement carry holder, while an Exact APX microphone4 to2 and battery13 to6 account for the gain. All shown items are APX accessories rather than the radio family itself, and closely related microphones receive both Complement and Exact labels. The label-based win does not resolve the underspecified radio-versus-accessory intent."
+  },
+  {
+    "query_id": 71207,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Both systems correctly retain Mpow T5 first. LTR demotes a T6 Plus Substitute2 to10 while promoting an M10 Substitute7 to3 and an MDots Exact9 to8. This exchanges other models within one brand; the displayed MDots metadata does not establish a T5 alias. The small gain is therefore qualified, even though the top exact-model match is sound."
+  },
+  {
+    "query_id": 72238,
+    "cause": [
+      "empty_html_field",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The explicit Naruto rug remains first, but another Naruto-titled Exact rug falls2 to17 while a generic 'Anime' rug with empty bullets rises13 to2. Without images the promoted rug's Naruto design cannot be verified. A plain-black HOMORE rug is also labeled Exact despite no displayed Naruto reference, so some grade distinctions may be noisy and the deeper-list win is not a verified theme correction."
+  },
+  {
+    "query_id": 77731,
+    "cause": [
+      "negation",
+      "label_noise_suspected"
+    ],
+    "review_note": "Both leaders already explicitly say 'without wastebasket', so their swap is not a newly solved exclusion. LTR demotes a Bonsaii shredder explicitly containing a7.9-gallon wastebasket7 to16, but the pool grades it and a Fellowes9-gallon-bin shredder Exact. The gain also raises another bin-described shredder13 to5; the Exact labels are inconsistent enough that this is a qualified negation win."
+  },
+  {
+    "query_id": 78280,
+    "cause": [
+      "other"
+    ],
+    "review_note": "LTR promotes The Great American Read companion book5 to1 above an Irrelevant PBS documentary, matching the requested program/title phrase rather than merely the PBS brand and American wording. This is a clear title/entity disambiguation. Some other Exact-labeled books/videos move down, but the largest visible improvement is the correct named work reaching top1."
+  },
+  {
+    "query_id": 83570,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The gain swaps two Exact grooming devices, favoring a 'Professional' hair-clipper listing4 to1 over a beard-trimmer listing1 to3; the displayed evidence does not prove better beard-specific suitability. A separate Exact 'Hair Trimmer' app-like record with screen-shake/vibration options rises6 to4, suggesting a software-versus-physical-tool label inconsistency. This limits any semantic success claim."
+  },
+  {
+    "query_id": 87828,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "LTR replaces a Substitute multi-size acrylic riser set with an Exact cylinder listing explicitly2 inches high and5 inches deep, and lowers a5x5x5-inch cube4 to8. Matching the requested2-versus5 dimensions is a plausible real improvement, though the cylinder's shape/third dimension are not fully specified by the query and a much larger12x12x16 Substitute still rises deeper down."
+  },
+  {
+    "query_id": 88299,
+    "cause": [
+      "other",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The top Substitute lint roller is unchanged. LTR raises an Exact rubber application roller4 to2 and another Exact lint roller6 to3 while lowering Exact adhesive-tape dispensers. The query can denote several different product types, and similar lint rollers receive different grades, so the tiny gain does not establish which intent was correctly resolved."
+  },
+  {
+    "query_id": 92559,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The same Substitute Shimano105 crankset stays first, but explicit105 chainsets rise13 to6 and11 to9 while Ultegra and Tourney substitutes fall4 to13 and5 to10. The visible gain improves product-line/model matching within Shimano rather than simple manufacturer matching. The top1 Substitute grade remains unresolved."
+  },
+  {
+    "query_id": 97820,
+    "cause": [
+      "brand",
+      "uncertain"
+    ],
+    "review_note": "The Exact bamboo suction plate remains first. LTR raises the Munchkin Stay Put divided plates7 to5 and Stay Put bowls12 to9 while lowering another Exact suction plate and a Substitute suction plate. 'Stay Put' may refer to a Munchkin product line or a general suction property; the query does not settle this, so the deeper gain cannot be confidently attributed to better functionality."
+  },
+  {
+    "query_id": 98415,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The Exact Stranger Things item stays first. LTR raises a franchise card game6 to3 and graphic novel13 to6 while lowering an Exact Dustin planter and licensed lip gloss. All visibly match the franchise, and the query specifies no medium or merchandise type, so this small gain is not evidence of a uniquely correct product-type preference."
+  },
+  {
+    "query_id": 100332,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Both systems already lead with the Exact Tactical Baby Gear carrier, whose text explicitly describes the tactical design. The small gain rearranges ordinary carriers: an Infantino model12 to8, another Infantino8 to5, while a Bable model and camouflage Boppy move down. The displayed alternatives do not establish why those grade distinctions better satisfy 'tactical'."
+  },
+  {
+    "query_id": 108175,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Both the new snack machine and prior capsule machine are Exact vending machines, and their first-two-rank swap cancels the displayed DCG changes. The shown candy-machine exchange also has equal opposite contributions. The residual full-list win comes from other unshown ordering, with no requested product type, capacity or color to justify a semantic preference here."
+  },
+  {
+    "query_id": 108606,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The Exact Drake Views album remains first. LTR raises two Views [Explicit] listings6 to2 and7 to3 while lowering A Room with a View, favoring the exact title over a partial-word match. These near-duplicate title versions can also increase judged-list gain without improving result diversity; the broad one-word query does not independently establish every media preference."
+  },
+  {
+    "query_id": 112327,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Despite the aggregate win, LTR changes top1 from a WixGear magnetic CD-slot mount to generic DSTELIN metal plates, which are only components for a mount. Deeper Exact WixGear vent mounts rise8 to2 and13 to3 while Exact dashboard mounts fall. The query does not prefer vent over dashboard, so the net gain coexists with a visible top1 product-versus-accessory regression."
+  },
+  {
+    "query_id": 113489,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "All three leading products are Exact wood-burning kits and explicitly include stencils; their top-three permutation has offsetting displayed DCG changes. A further Exact Zega kit rises6 to4. With no requested brand, stencil count or other differentiating specification, the shown evidence does not explain a distinct semantic failure corrected by the full-list win."
+  },
+  {
+    "query_id": 113967,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "LTR promotes a WowWee Robosapien Blue robot3 to1 above a Mini Robosapien, both Exact products from the requested brand and suitable for children according to their text. A coding robot rises4 to3 while another WowWee robot falls5 to7. The broad query supplies no feature or age preference that clearly makes this ordering better beyond the supplied grades."
+  },
+  {
+    "query_id": 114975,
+    "cause": [
+      "negation",
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "LTR makes a clear semantic correction by promoting a YETI tumbler two-pack explicitly stating 'LIDS NOT INCLUDED'8 to1 and demoting a lid-only accessory1 to8 plus a with-lid tumbler4 to13. Yet all those products are graded Exact, so major exclusion/component improvements mostly cancel in the metric and yield only a small nDCG gain. The labels appear inconsistent with 'without lid'."
+  }
+]

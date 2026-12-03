@@ -1,0 +1,14 @@
+{
+  "format": "esci-public-final-serving-receipt-v1",
+  "status": "complete",
+  "scope": "Full label-free DEV and TEST heads for immutable learned v2, completed Windows loopback capacity and Linux functional smoke.",
+  "prerequisites_passed": true,
+  "source_hashes": {
+    "results/completion/final-serving-heads-v2-8b8a2e35563449f890e547da.json": "b2e1de00ad9c170719b0cd585dd9b83557ee2a9ade265339897f029b184b4a40",
+    "results/loadtest/20261117T163737Z-348f71.json": "e88e43e2f4114a82187273468e2ccfeffc1345966dce56af20f4cbe357a0721d",
+    "results/completion/final-linux-smoke-v2-8b8a2e35563449f890e547da.json": "69c4a5520b6fd9f06dbc673c3adf744d5011d5e3bfccd58ab21b0efd6e78876c",
+    "results/completion/recovery-20261031/final-deployment-v2-8b8a2e35563449f890e547da/monotonic-contract-verification.json": "ad9cf7afa306f771407c0ed2b335a4e2bcef7de1fe393e13255d90a0be1299fc"
+  },
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "verified_utc": "2026-11-17T17:17:58.718888+00:00"
+}

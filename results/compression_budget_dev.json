@@ -1,0 +1,18 @@
+{
+  "phase": "development_budget_preparation",
+  "joint_registration_frozen": false,
+  "teacher": "L6-teacher",
+  "teacher_run_sha256": "432f790f21ba3ce6600673937f372fe154a287a965f02b6598c9a611165c978d",
+  "bm25": "L1-bm25-tuned",
+  "bm25_run_sha256": "18cb10f8f30b3b6f3c0f299fcf200b3a02cd34ef131dc5d1703a8ccd87fc8126",
+  "teacher_dev_ndcg": 0.8806821793354972,
+  "bm25_dev_ndcg": 0.8318378806113873,
+  "gain": 0.04884429872410989,
+  "delta_total": 0.00488442987241099,
+  "delta_distill": 0.0036633224043082424,
+  "delta_int8": 0.0012211074681027475,
+  "units": "Protocol A full-list nDCG",
+  "rule": "delta_total = 0.1*(teacher - tuned BM25)_dev; 75% distillation,25% quantization",
+  "test_labels_read": false,
+  "baseline_diagnostics": "Earlier pretrained-baseline margins remain descriptive historical analyses; do not relabel them as this budget."
+}

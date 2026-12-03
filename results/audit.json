@@ -1,0 +1,1102 @@
+{
+  "splits": {
+    "train": {
+      "queries": 16820,
+      "pairs": 337293
+    },
+    "dev": {
+      "queries": 4068,
+      "pairs": 82360
+    },
+    "test": {
+      "queries": 8956,
+      "pairs": 181701
+    }
+  },
+  "label_mix": {
+    "paper_task1_all_locales": {
+      "E": 0.4372,
+      "S": 0.3433,
+      "C": 0.0513,
+      "I": 0.1682
+    },
+    "train": {
+      "pairs": 337293,
+      "counts": {
+        "E": 146200,
+        "S": 118476,
+        "C": 15424,
+        "I": 57193
+      },
+      "shares": {
+        "E": 0.4334510351534126,
+        "S": 0.35125543666782294,
+        "C": 0.04572878773054881,
+        "I": 0.16956474044821565
+      }
+    },
+    "dev": {
+      "pairs": 82360,
+      "counts": {
+        "E": 35619,
+        "S": 29152,
+        "C": 3666,
+        "I": 13923
+      },
+      "shares": {
+        "E": 0.43247935891209327,
+        "S": 0.3539582321515299,
+        "C": 0.04451189898008742,
+        "I": 0.16905050995628945
+      }
+    },
+    "train_dev": {
+      "pairs": 419653,
+      "counts": {
+        "E": 181819,
+        "S": 147628,
+        "C": 19090,
+        "I": 71116
+      },
+      "shares": {
+        "E": 0.43326033651612167,
+        "S": 0.35178588023915,
+        "C": 0.04548996432767072,
+        "I": 0.16946381891705767
+      }
+    }
+  },
+  "exact_share": {
+    "train": {
+      "n_queries": 16820,
+      "mean": 0.43054373166843585,
+      "quantiles": {
+        "p0": 0.024390243902439025,
+        "p10": 0.125,
+        "p25": 0.22580645161290322,
+        "p50": 0.4,
+        "p75": 0.625,
+        "p90": 0.8,
+        "p100": 0.975
+      },
+      "queries_without_exact": 0,
+      "queries_all_exact": 0,
+      "candidates_per_query": {
+        "p0": 8.0,
+        "p10": 16.0,
+        "p25": 16.0,
+        "p50": 16.0,
+        "p75": 16.0,
+        "p90": 40.0,
+        "p100": 136.0
+      },
+      "histogram": {
+        "0": 0,
+        "(0, 0.1]": 1322,
+        "(0.1, 0.2]": 2719,
+        "(0.2, 0.3]": 1738,
+        "(0.3, 0.4]": 2648,
+        "(0.4, 0.5]": 2317,
+        "(0.5, 0.6]": 1425,
+        "(0.6, 0.7]": 1967,
+        "(0.7, 0.8]": 1071,
+        "(0.8, 0.9]": 1218,
+        "(0.9, 1)": 395,
+        "1": 0
+      }
+    },
+    "dev": {
+      "n_queries": 4068,
+      "mean": 0.42794481769737697,
+      "quantiles": {
+        "p0": 0.025,
+        "p10": 0.125,
+        "p25": 0.20512820512820512,
+        "p50": 0.4166666666666667,
+        "p75": 0.625,
+        "p90": 0.75,
+        "p100": 0.975
+      },
+      "queries_without_exact": 0,
+      "queries_all_exact": 0,
+      "candidates_per_query": {
+        "p0": 8.0,
+        "p10": 16.0,
+        "p25": 16.0,
+        "p50": 16.0,
+        "p75": 16.0,
+        "p90": 40.0,
+        "p100": 188.0
+      },
+      "histogram": {
+        "0": 0,
+        "(0, 0.1]": 329,
+        "(0.1, 0.2]": 687,
+        "(0.2, 0.3]": 394,
+        "(0.3, 0.4]": 616,
+        "(0.4, 0.5]": 575,
+        "(0.5, 0.6]": 348,
+        "(0.6, 0.7]": 493,
+        "(0.7, 0.8]": 267,
+        "(0.8, 0.9]": 278,
+        "(0.9, 1)": 81,
+        "1": 0
+      }
+    },
+    "train_dev": {
+      "n_queries": 20888,
+      "mean": 0.43003758545844606,
+      "quantiles": {
+        "p0": 0.024390243902439025,
+        "p10": 0.125,
+        "p25": 0.225,
+        "p50": 0.4,
+        "p75": 0.625,
+        "p90": 0.7857142857142857,
+        "p100": 0.975
+      },
+      "queries_without_exact": 0,
+      "queries_all_exact": 0,
+      "candidates_per_query": {
+        "p0": 8.0,
+        "p10": 16.0,
+        "p25": 16.0,
+        "p50": 16.0,
+        "p75": 16.0,
+        "p90": 40.0,
+        "p100": 188.0
+      },
+      "histogram": {
+        "0": 0,
+        "(0, 0.1]": 1651,
+        "(0.1, 0.2]": 3406,
+        "(0.2, 0.3]": 2132,
+        "(0.3, 0.4]": 3264,
+        "(0.4, 0.5]": 2892,
+        "(0.5, 0.6]": 1773,
+        "(0.6, 0.7]": 2460,
+        "(0.7, 0.8]": 1338,
+        "(0.8, 0.9]": 1496,
+        "(0.9, 1)": 476,
+        "1": 0
+      }
+    }
+  },
+  "random_ndcg": {
+    "status": "ok",
+    "gain_table": "linear_corrected",
+    "train": {
+      "status": "ok",
+      "gain_table": "linear_corrected",
+      "n_queries": 16820,
+      "mean": 0.7444866580202658,
+      "quantiles": {
+        "p0": 0.279599494343965,
+        "p10": 0.5686815371659232,
+        "p25": 0.6434120254891549,
+        "p50": 0.7451949096170191,
+        "p75": 0.8570634608773462,
+        "p90": 0.926379561279487,
+        "p100": 0.9925331204313579
+      },
+      "queries_with_zero_idcg": 0
+    },
+    "dev": {
+      "status": "ok",
+      "gain_table": "linear_corrected",
+      "n_queries": 4068,
+      "mean": 0.7431793123738349,
+      "quantiles": {
+        "p0": 0.2881740074211574,
+        "p10": 0.5628490131407906,
+        "p25": 0.6410107222292168,
+        "p50": 0.7471691791489296,
+        "p75": 0.8574310362984118,
+        "p90": 0.9139557074051617,
+        "p100": 0.9916892658083032
+      },
+      "queries_with_zero_idcg": 0
+    },
+    "train_dev": {
+      "status": "ok",
+      "gain_table": "linear_corrected",
+      "n_queries": 20888,
+      "mean": 0.7442320485751451,
+      "quantiles": {
+        "p0": 0.279599494343965,
+        "p10": 0.5686703107238791,
+        "p25": 0.6434120254891549,
+        "p50": 0.7451949096170191,
+        "p75": 0.8570634608773462,
+        "p90": 0.9255109926061399,
+        "p100": 0.9925331204313579
+      },
+      "queries_with_zero_idcg": 0
+    }
+  },
+  "query_overlap": {
+    "normalization": "data.normalize_query: Unicode NFKC, lowercase, single spaces",
+    "test_vs_train_dev": {
+      "test_queries": 8956,
+      "shared_queries": 0,
+      "share": 0.0,
+      "test_distinct_strings": 8956,
+      "shared_distinct_strings": 0,
+      "share_distinct": 0.0,
+      "empty_keys": 0,
+      "novel_rule_threshold": 0.01,
+      "novel_rule_triggers": false,
+      "examples": []
+    },
+    "test_vs_train_dev_raw": {
+      "test_queries": 8956,
+      "shared_queries": 0,
+      "share": 0.0,
+      "test_distinct_strings": 8956,
+      "shared_distinct_strings": 0,
+      "share_distinct": 0.0,
+      "empty_keys": 0,
+      "novel_rule_threshold": 0.01,
+      "novel_rule_triggers": false
+    },
+    "test_vs_train_dev_token_set": {
+      "test_queries": 8956,
+      "shared_queries": 22,
+      "share": 0.0024564537740062527,
+      "test_distinct_strings": 8952,
+      "shared_distinct_strings": 22,
+      "share_distinct": 0.0024575513851653264,
+      "empty_keys": 0,
+      "novel_rule_threshold": 0.01,
+      "novel_rule_triggers": false,
+      "examples": [
+        "-1 3/4'' center pop up drain without overflow",
+        "1 1/4” sink drain without overflow",
+        "1-1/4” vessel sink drain without overflow",
+        "11x14 frame without mat",
+        "2.5\" hdd",
+        "4k gaming monitor",
+        "apple earbuds",
+        "aquarium all in one",
+        "carhartt beanie womens",
+        "cbd oil not hemp oil"
+      ]
+    },
+    "dev_vs_train": {
+      "test_queries": 4068,
+      "shared_queries": 0,
+      "share": 0.0,
+      "test_distinct_strings": 4068,
+      "shared_distinct_strings": 0,
+      "share_distinct": 0.0,
+      "empty_keys": 0,
+      "novel_rule_threshold": 0.01,
+      "novel_rule_triggers": false
+    },
+    "dev_vs_train_token_set": {
+      "test_queries": 4068,
+      "shared_queries": 5,
+      "share": 0.0012291052114060963,
+      "test_distinct_strings": 4065,
+      "shared_distinct_strings": 5,
+      "share_distinct": 0.0012300123001230013,
+      "empty_keys": 0,
+      "novel_rule_threshold": 0.01,
+      "novel_rule_triggers": false
+    }
+  },
+  "source_mix": {
+    "train": {
+      "queries": 16820,
+      "counts": {
+        "other": 13608,
+        "parse_pattern": 1427,
+        "negations": 1295,
+        "behavioral": 435,
+        "nlqec": 55
+      },
+      "shares": {
+        "other": 0.8090368608799049,
+        "parse_pattern": 0.08483947681331748,
+        "negations": 0.07699167657550535,
+        "behavioral": 0.02586206896551724,
+        "nlqec": 0.0032699167657550534
+      }
+    },
+    "dev": {
+      "queries": 4068,
+      "counts": {
+        "other": 3266,
+        "parse_pattern": 350,
+        "negations": 334,
+        "behavioral": 104,
+        "nlqec": 14
+      },
+      "shares": {
+        "other": 0.8028515240904621,
+        "parse_pattern": 0.08603736479842675,
+        "negations": 0.08210422812192723,
+        "behavioral": 0.025565388397246803,
+        "nlqec": 0.00344149459193707
+      }
+    },
+    "test": {
+      "queries": 8956,
+      "counts": {
+        "other": 7233,
+        "parse_pattern": 781,
+        "negations": 689,
+        "behavioral": 223,
+        "nlqec": 30
+      },
+      "shares": {
+        "other": 0.8076150066994194,
+        "parse_pattern": 0.08720410897722197,
+        "negations": 0.07693166592228673,
+        "behavioral": 0.024899508709245198,
+        "nlqec": 0.0033497096918267085
+      }
+    }
+  },
+  "missingness": {
+    "all": {
+      "n": 1215854,
+      "fields": {
+        "product_title": {
+          "nan": 0,
+          "empty": 0,
+          "placeholder": 4,
+          "nan_share": 0.0,
+          "empty_share": 0.0,
+          "missing_share": 0.0,
+          "placeholder_share": 3.2898686848914424e-06
+        },
+        "product_brand": {
+          "nan": 72335,
+          "empty": 0,
+          "placeholder": 30,
+          "nan_share": 0.05949316283040562,
+          "empty_share": 0.0,
+          "missing_share": 0.05949316283040562,
+          "placeholder_share": 2.467401513668582e-05
+        },
+        "product_color": {
+          "nan": 406104,
+          "empty": 0,
+          "placeholder": 360,
+          "nan_share": 0.3340072081022886,
+          "empty_share": 0.0,
+          "missing_share": 0.3340072081022886,
+          "placeholder_share": 0.00029608818164022984
+        },
+        "product_bullet_point": {
+          "nan": 178776,
+          "empty": 0,
+          "placeholder": 8,
+          "nan_share": 0.14703739100253813,
+          "empty_share": 0.0,
+          "missing_share": 0.14703739100253813,
+          "placeholder_share": 6.579737369782885e-06
+        },
+        "product_description": {
+          "nan": 569792,
+          "empty": 3,
+          "placeholder": 43,
+          "nan_share": 0.4686352144254162,
+          "empty_share": 2.467401513668582e-06,
+          "missing_share": 0.4686376818269299,
+          "placeholder_share": 3.5366088362583004e-05
+        }
+      }
+    },
+    "judged": {
+      "n": 482105,
+      "fields": {
+        "product_title": {
+          "nan": 0,
+          "empty": 0,
+          "placeholder": 4,
+          "nan_share": 0.0,
+          "empty_share": 0.0,
+          "missing_share": 0.0,
+          "placeholder_share": 8.296947760342664e-06,
+          "empty_after_cleaning": 0,
+          "empty_after_cleaning_share": 0.0,
+          "emptied_by_cleaning": 0
+        },
+        "product_brand": {
+          "nan": 27191,
+          "empty": 0,
+          "placeholder": 8,
+          "nan_share": 0.05640057663786934,
+          "empty_share": 0.0,
+          "missing_share": 0.05640057663786934,
+          "placeholder_share": 1.659389552068533e-05,
+          "empty_after_cleaning": 27191,
+          "empty_after_cleaning_share": 0.05640057663786934,
+          "emptied_by_cleaning": 0
+        },
+        "product_color": {
+          "nan": 155144,
+          "empty": 0,
+          "placeholder": 186,
+          "nan_share": 0.32180541583265054,
+          "empty_share": 0.0,
+          "missing_share": 0.32180541583265054,
+          "placeholder_share": 0.0003858080708559339,
+          "empty_after_cleaning": 155144,
+          "empty_after_cleaning_share": 0.32180541583265054,
+          "emptied_by_cleaning": 0
+        },
+        "product_bullet_point": {
+          "nan": 63627,
+          "empty": 0,
+          "placeholder": 3,
+          "nan_share": 0.13197747378683067,
+          "empty_share": 0.0,
+          "missing_share": 0.13197747378683067,
+          "placeholder_share": 6.222710820256998e-06,
+          "empty_after_cleaning": 63627,
+          "empty_after_cleaning_share": 0.13197747378683067,
+          "emptied_by_cleaning": 0
+        },
+        "product_description": {
+          "nan": 230346,
+          "empty": 1,
+          "placeholder": 16,
+          "nan_share": 0.4777921822009728,
+          "empty_share": 2.074236940085666e-06,
+          "missing_share": 0.4777942564379129,
+          "placeholder_share": 3.318779104137066e-05,
+          "empty_after_cleaning": 230384,
+          "empty_after_cleaning_share": 0.47787100320469605,
+          "emptied_by_cleaning": 37
+        }
+      }
+    },
+    "test": {
+      "n": 164900,
+      "fields": {
+        "product_title": {
+          "nan": 0,
+          "empty": 0,
+          "placeholder": 2,
+          "nan_share": 0.0,
+          "empty_share": 0.0,
+          "missing_share": 0.0,
+          "placeholder_share": 1.212856276531231e-05,
+          "empty_after_cleaning": 0,
+          "empty_after_cleaning_share": 0.0,
+          "emptied_by_cleaning": 0
+        },
+        "product_brand": {
+          "nan": 8863,
+          "empty": 0,
+          "placeholder": 1,
+          "nan_share": 0.053747725894481506,
+          "empty_share": 0.0,
+          "missing_share": 0.053747725894481506,
+          "placeholder_share": 6.064281382656155e-06,
+          "empty_after_cleaning": 8863,
+          "empty_after_cleaning_share": 0.053747725894481506,
+          "emptied_by_cleaning": 0
+        },
+        "product_color": {
+          "nan": 51699,
+          "empty": 0,
+          "placeholder": 72,
+          "nan_share": 0.31351728320194056,
+          "empty_share": 0.0,
+          "missing_share": 0.31351728320194056,
+          "placeholder_share": 0.0004366282595512432,
+          "empty_after_cleaning": 51699,
+          "empty_after_cleaning_share": 0.31351728320194056,
+          "emptied_by_cleaning": 0
+        },
+        "product_bullet_point": {
+          "nan": 20651,
+          "empty": 0,
+          "placeholder": 0,
+          "nan_share": 0.12523347483323227,
+          "empty_share": 0.0,
+          "missing_share": 0.12523347483323227,
+          "placeholder_share": 0.0,
+          "empty_after_cleaning": 20651,
+          "empty_after_cleaning_share": 0.12523347483323227,
+          "emptied_by_cleaning": 0
+        },
+        "product_description": {
+          "nan": 80700,
+          "empty": 1,
+          "placeholder": 1,
+          "nan_share": 0.4893875075803517,
+          "empty_share": 6.064281382656155e-06,
+          "missing_share": 0.4893935718617344,
+          "placeholder_share": 6.064281382656155e-06,
+          "empty_after_cleaning": 80711,
+          "empty_after_cleaning_share": 0.48945421467556094,
+          "emptied_by_cleaning": 10
+        }
+      }
+    },
+    "published_nan_share_all_locales": {
+      "product_title": 0.0,
+      "product_brand": 0.079,
+      "product_color": 0.381,
+      "product_bullet_point": 0.168,
+      "product_description": 0.484
+    },
+    "placeholders": [
+      "nan",
+      "none",
+      "null",
+      "n/a",
+      "na",
+      "-",
+      "."
+    ]
+  },
+  "duplicates": {
+    "definition": "identical title, brand, color, bullet points and description after whitespace normalization (runs of whitespace, as Python's str.split() reads it, become one space; ends stripped); NaN counts as empty; case and HTML are kept",
+    "summary": {
+      "products": 1215854,
+      "clusters": 1206320,
+      "nonsingleton_clusters": 6315,
+      "products_in_nonsingleton_clusters": 15849,
+      "products_removed_by_dedup": 9534,
+      "title_only_clusters": 3163,
+      "products_in_title_only_clusters": 8325,
+      "largest_cluster": 152,
+      "size_histogram": {
+        "2": 4809,
+        "3-5": 1353,
+        "6-10": 131,
+        "11+": 22
+      }
+    },
+    "split_span": {
+      "train_dev_products": 351961,
+      "test_products": 164900,
+      "nonsingleton_clusters_with_judged_products": 3690,
+      "spanning_clusters": 770,
+      "spanning_clusters_across_ids": 655,
+      "test_products_also_judged_in_train_dev": 34756,
+      "test_products_with_other_id_twin_in_train_dev": 836
+    },
+    "within_query": {
+      "train": {
+        "queries": 16820,
+        "pairs": 337293,
+        "duplicate_groups": 395,
+        "duplicate_groups_title_only": 262,
+        "queries_with_duplicates": 324,
+        "queries_with_duplicates_share": 0.019262782401902497,
+        "excess_pairs": 573
+      },
+      "dev": {
+        "queries": 4068,
+        "pairs": 82360,
+        "duplicate_groups": 105,
+        "duplicate_groups_title_only": 62,
+        "queries_with_duplicates": 84,
+        "queries_with_duplicates_share": 0.02064896755162242,
+        "excess_pairs": 149
+      },
+      "test": {
+        "queries": 8956,
+        "pairs": 181701,
+        "duplicate_groups": 238,
+        "duplicate_groups_title_only": 164,
+        "queries_with_duplicates": 190,
+        "queries_with_duplicates_share": 0.02121482804823582,
+        "excess_pairs": 318
+      }
+    },
+    "conflicts": {
+      "train": {
+        "queries": 16820,
+        "duplicate_groups": 395,
+        "conflicting_groups": 102,
+        "conflicting_groups_title_only": 77,
+        "queries_with_conflict": 92,
+        "queries_with_conflict_share": 0.005469678953626635,
+        "pairs_in_conflicting_groups": 311,
+        "label_sets": {
+          "E/S": 53,
+          "E/I": 24,
+          "S/I": 14,
+          "E/S/I": 5,
+          "E/C": 3,
+          "C/I": 2,
+          "S/C": 1
+        }
+      },
+      "dev": {
+        "queries": 4068,
+        "duplicate_groups": 105,
+        "conflicting_groups": 25,
+        "conflicting_groups_title_only": 14,
+        "queries_with_conflict": 24,
+        "queries_with_conflict_share": 0.0058997050147492625,
+        "pairs_in_conflicting_groups": 65,
+        "label_sets": {
+          "E/S": 15,
+          "E/I": 6,
+          "S/I": 2,
+          "E/C": 1,
+          "E/S/I": 1
+        }
+      },
+      "train_dev": {
+        "queries": 20888,
+        "duplicate_groups": 500,
+        "conflicting_groups": 127,
+        "conflicting_groups_title_only": 91,
+        "queries_with_conflict": 116,
+        "queries_with_conflict_share": 0.005553427805438529,
+        "pairs_in_conflicting_groups": 376,
+        "label_sets": {
+          "E/S": 68,
+          "E/I": 30,
+          "S/I": 16,
+          "E/S/I": 6,
+          "E/C": 4,
+          "C/I": 2,
+          "S/C": 1
+        }
+      }
+    },
+    "largest": [
+      {
+        "cluster_id": "B000RYPGBC",
+        "size": 152,
+        "title_only": true,
+        "title": "Episode 1"
+      },
+      {
+        "cluster_id": "B000HVKO4O",
+        "size": 134,
+        "title_only": true,
+        "title": "Pilot"
+      },
+      {
+        "cluster_id": "B0042TT26I",
+        "size": 38,
+        "title_only": true,
+        "title": "Episode 2"
+      },
+      {
+        "cluster_id": "B00X8UIUEW",
+        "size": 35,
+        "title_only": true,
+        "title": "Episode 3"
+      },
+      {
+        "cluster_id": "B0040I6CPU",
+        "size": 31,
+        "title_only": true,
+        "title": "Episode 4"
+      }
+    ],
+    "artifact": {
+      "path": "ESCI_DATA/artifacts/catalog/dup_clusters.parquet",
+      "rows": 1215854,
+      "columns": [
+        "product_id",
+        "cluster_id",
+        "cluster_size",
+        "title_only_cluster"
+      ],
+      "cluster_id": "smallest product_id in the cluster",
+      "title_only_cluster": "a cluster of 2+ whose members have no text but the title"
+    }
+  },
+  "tokens": {
+    "tokenizer": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "tokenizer_sha256": "9114256b104cca80e04367526f03f46aa3c443c2ed174904142a73bbf13b9fbb",
+    "cleaning": {
+      "functions": "text.clean_field; text.clean_bullets for bullet points",
+      "clean_version": "3",
+      "fingerprint": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3"
+    },
+    "counting": "fields: no special tokens, non-empty values only, on the cleaned text the models read (fields_raw: the parquet value as stored); pairs: [CLS] query [SEP] document [SEP]; nothing truncated; quantiles are inverted-CDF",
+    "sample": {
+      "size": 200000,
+      "seed": 0,
+      "of": 1215854
+    },
+    "fields": {
+      "sample": {
+        "product_title": {
+          "n": 200000,
+          "mean": 25.76823,
+          "p50": 24.0,
+          "p90": 43.0,
+          "p99": 59.0,
+          "max": 170
+        },
+        "product_brand": {
+          "n": 188048,
+          "mean": 2.8373659916617036,
+          "p50": 3.0,
+          "p90": 4.0,
+          "p99": 7.0,
+          "max": 37
+        },
+        "product_color": {
+          "n": 133221,
+          "mean": 2.2976482686663515,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p99": 11.0,
+          "max": 41
+        },
+        "product_bullet_point": {
+          "n": 170442,
+          "mean": 151.6381877706199,
+          "p50": 130.0,
+          "p90": 302.0,
+          "p99": 465.0,
+          "max": 1506
+        },
+        "product_description": {
+          "n": 106166,
+          "mean": 181.35923930448544,
+          "p50": 159.0,
+          "p90": 369.0,
+          "p99": 507.0,
+          "max": 1262
+        }
+      },
+      "judged": {
+        "product_title": {
+          "n": 482105,
+          "mean": 26.00949170823783,
+          "p50": 24.0,
+          "p90": 44.0,
+          "p99": 59.0,
+          "max": 233
+        },
+        "product_brand": {
+          "n": 454914,
+          "mean": 2.8045212941347155,
+          "p50": 3.0,
+          "p90": 4.0,
+          "p99": 7.0,
+          "max": 38
+        },
+        "product_color": {
+          "n": 326961,
+          "mean": 2.276094090732534,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p99": 11.0,
+          "max": 48
+        },
+        "product_bullet_point": {
+          "n": 418478,
+          "mean": 154.67726140920192,
+          "p50": 134.0,
+          "p90": 306.0,
+          "p99": 470.0,
+          "max": 1506
+        },
+        "product_description": {
+          "n": 251721,
+          "mean": 184.71289642103758,
+          "p50": 163.0,
+          "p90": 372.0,
+          "p99": 510.0,
+          "max": 2066
+        }
+      },
+      "test": {
+        "product_title": {
+          "n": 164900,
+          "mean": 26.178502122498482,
+          "p50": 24.0,
+          "p90": 44.0,
+          "p99": 59.0,
+          "max": 233
+        },
+        "product_brand": {
+          "n": 156037,
+          "mean": 2.790165153136756,
+          "p50": 3.0,
+          "p90": 4.0,
+          "p99": 7.0,
+          "max": 38
+        },
+        "product_color": {
+          "n": 113201,
+          "mean": 2.2551744242542027,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p99": 10.0,
+          "max": 37
+        },
+        "product_bullet_point": {
+          "n": 144249,
+          "mean": 156.43960790022808,
+          "p50": 136.0,
+          "p90": 308.0,
+          "p99": 469.0,
+          "max": 1145
+        },
+        "product_description": {
+          "n": 84189,
+          "mean": 185.59250020786564,
+          "p50": 164.0,
+          "p90": 372.0,
+          "p99": 506.0,
+          "max": 2066
+        }
+      }
+    },
+    "fields_raw": {
+      "judged": {
+        "product_title": {
+          "n": 482105,
+          "mean": 26.002117795915826,
+          "p50": 24.0,
+          "p90": 44.0,
+          "p99": 59.0,
+          "max": 233
+        },
+        "product_brand": {
+          "n": 454914,
+          "mean": 2.8046334032366556,
+          "p50": 3.0,
+          "p90": 4.0,
+          "p99": 7.0,
+          "max": 38
+        },
+        "product_color": {
+          "n": 326961,
+          "mean": 2.2763234758885615,
+          "p50": 1.0,
+          "p90": 5.0,
+          "p99": 11.0,
+          "max": 48
+        },
+        "product_bullet_point": {
+          "n": 418478,
+          "mean": 152.32357017573204,
+          "p50": 131.0,
+          "p90": 305.0,
+          "p99": 469.0,
+          "max": 1501
+        },
+        "product_description": {
+          "n": 251758,
+          "mean": 234.04256468513412,
+          "p50": 203.0,
+          "p90": 485.0,
+          "p99": 686.0,
+          "max": 2062
+        }
+      }
+    },
+    "sample_vs_judged": {
+      "max_abs_diff": 5.0,
+      "field": "product_bullet_point",
+      "quantile": "p99"
+    },
+    "pair_templates": {
+      "title": {
+        "source": "raw",
+        "fields": [
+          "product_title"
+        ]
+      },
+      "title_brand_color": {
+        "source": "text",
+        "template": "tbc",
+        "labels": true,
+        "fields": [
+          "title",
+          "brand",
+          "color"
+        ]
+      }
+    },
+    "pairs": {
+      "train_dev": {
+        "title": {
+          "n": 419653,
+          "mean": 34.78845855981013,
+          "p50": 33.0,
+          "p90": 53.0,
+          "p99": 69.0,
+          "max": 192,
+          "over_max_len": {
+            "32": 0.5173131134532578,
+            "48": 0.16569165477191872,
+            "64": 0.018508148398796147,
+            "96": 0.0005671352283910754,
+            "128": 3.097797466001673e-05,
+            "256": 0.0,
+            "512": 0.0
+          },
+          "per_query_max": {
+            "n": 20888,
+            "mean": 52.11011106855611,
+            "p50": 53.0,
+            "p90": 67.0,
+            "p99": 90.0,
+            "max": 192
+          }
+        },
+        "title_brand_color": {
+          "n": 419653,
+          "mean": 44.89049524249797,
+          "p50": 44.0,
+          "p90": 64.0,
+          "p99": 81.0,
+          "max": 206,
+          "over_max_len": {
+            "32": 0.8096236652663034,
+            "48": 0.3865812945457318,
+            "64": 0.09159472230628639,
+            "96": 0.0017323836598332433,
+            "128": 6.433887044772705e-05,
+            "256": 0.0,
+            "512": 0.0
+          },
+          "per_query_max": {
+            "n": 20888,
+            "mean": 63.620643431635386,
+            "p50": 64.0,
+            "p90": 79.0,
+            "p99": 102.0,
+            "max": 206
+          }
+        },
+        "query": {
+          "n": 20888,
+          "mean": 5.091200689391038,
+          "p50": 5.0,
+          "p90": 8.0,
+          "p99": 13.0,
+          "max": 36
+        }
+      },
+      "test": {
+        "title": {
+          "n": 181701,
+          "mean": 34.64146592478853,
+          "p50": 33.0,
+          "p90": 53.0,
+          "p99": 69.0,
+          "max": 241,
+          "over_max_len": {
+            "32": 0.510542044347582,
+            "48": 0.16433591449689325,
+            "64": 0.018013109449039905,
+            "96": 0.0005668653447146686,
+            "128": 2.2014188144258975e-05,
+            "256": 0.0,
+            "512": 0.0
+          },
+          "per_query_max": {
+            "n": 8956,
+            "mean": 51.98492630638678,
+            "p50": 53.0,
+            "p90": 67.0,
+            "p99": 90.0,
+            "max": 241
+          }
+        },
+        "title_brand_color": {
+          "n": 181701,
+          "mean": 44.73584625291,
+          "p50": 44.0,
+          "p90": 64.0,
+          "p99": 80.0,
+          "max": 248,
+          "over_max_len": {
+            "32": 0.8064842791178914,
+            "48": 0.380570277543877,
+            "64": 0.09069845515434698,
+            "96": 0.0017556315045046532,
+            "128": 7.154611146884167e-05,
+            "256": 0.0,
+            "512": 0.0
+          },
+          "per_query_max": {
+            "n": 8956,
+            "mean": 63.44138008039303,
+            "p50": 64.0,
+            "p90": 79.0,
+            "p99": 101.0,
+            "max": 248
+          }
+        },
+        "query": {
+          "n": 8956,
+          "mean": 5.0798347476552035,
+          "p50": 5.0,
+          "p90": 8.0,
+          "p99": 12.0,
+          "max": 34
+        }
+      }
+    }
+  },
+  "test_labels": {
+    "status": "not_read",
+    "note": "run `esci audit --include-test` (one ledgered read, purpose stats:test-label-mix)"
+  },
+  "meta": {
+    "generated_utc": "2026-10-28T22:33:42Z",
+    "provenance": "agent-written",
+    "inputs": {
+      "us_train_dev.parquet": {
+        "bytes": 3183202,
+        "sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569"
+      },
+      "us_test_candidates.parquet": {
+        "bytes": 1353274,
+        "sha256": "5f6e46c4105c8f9a9028d6e86e78d6ff32ee91c4d28dbb157600f645be3078d3"
+      },
+      "us_products.parquet": {
+        "bytes": 466421547,
+        "sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+      }
+    },
+    "versions": {
+      "polars": "2.1.0",
+      "numpy": "2.5.4",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.3.0"
+    },
+    "stages": {
+      "pairs": {
+        "seconds": 0.57,
+        "peak_mb": 606
+      },
+      "labels": {
+        "seconds": 0.46,
+        "peak_mb": 651
+      },
+      "queries": {
+        "seconds": 0.27,
+        "peak_mb": 778
+      },
+      "missingness": {
+        "seconds": 13.41,
+        "peak_mb": 1492
+      },
+      "duplicates": {
+        "seconds": 2.75,
+        "peak_mb": 2340
+      },
+      "tokens": {
+        "seconds": 121.13,
+        "peak_mb": 2498
+      }
+    },
+    "runtime_s": 138.7,
+    "peak_memory_mb": 2497.89453125
+  }
+}

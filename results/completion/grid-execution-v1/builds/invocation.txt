@@ -1,0 +1,75 @@
+$ErrorActionPreference = 'Stop'
+$canonicalPlan = 'C:/Users/researcher/esci-data/artifacts/operating-grid/v1/assembly-v1/plan.json'
+$expectedPlanSHA = 'db803a85d9f3edc545a9aa2fe9d9970f66f9b723c037784d3711ee064b3b5383'
+$buildPlan = Get-Content -LiteralPath $canonicalPlan -Raw | ConvertFrom-Json
+$buildLogs = Join-Path (Get-Location) 'results/completion/grid-execution-v1/builds'
+$resourceLog = Join-Path (Split-Path $buildLogs) 'resources/build-readiness.jsonl'
+$buildProgress = Join-Path $buildLogs 'progress.json'
+$buildRows = @((Get-Content -LiteralPath $buildProgress -Raw | ConvertFrom-Json).records)
+$buildEncoding = New-Object System.Text.UTF8Encoding($false)
+$memoryProbe = @'
+import ctypes,json,time
+class M(ctypes.Structure):
+ _fields_=[('length',ctypes.c_ulong),('load',ctypes.c_ulong)]+[(n,ctypes.c_ulonglong) for n in ('total','free','page_total','page_free','virtual_total','virtual_free','extended')]
+m=M();m.length=ctypes.sizeof(m)
+if not ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)):raise ctypes.WinError()
+print(json.dumps({'checked_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'physical_free_bytes':m.free,'physical_free_gib':m.free/1024**3,'required_free_gib':14,'ready':m.free>=14*1024**3}))
+'@
+$completedBuilds = @{}
+foreach ($buildTask in $buildPlan.tasks) {
+  $attempt = @($buildRows | Where-Object { $_.task_id -eq $buildTask.task_id }).Count
+  while ($true) {
+    if ((Get-FileHash -LiteralPath $canonicalPlan -Algorithm SHA256).Hash.ToLowerInvariant() -ne $expectedPlanSHA) { throw 'Canonical plan drift' }
+    $memoryText = $memoryProbe | & ./.venv/Scripts/python.exe -
+    if ($LASTEXITCODE -ne 0) { throw 'Host RAM probe failed' }
+    [System.IO.File]::AppendAllText($resourceLog, ($memoryText + [Environment]::NewLine), $buildEncoding)
+    $memory = $memoryText | ConvertFrom-Json
+    if (-not $memory.ready) {
+      Write-Output ('WAIT_RAM ' + $buildTask.task_id + ' freeGiB=' + $memory.physical_free_gib)
+      Start-Sleep -Seconds 30
+      continue
+    }
+    $attempt += 1
+    $buildLog = Join-Path $buildLogs ($buildTask.task_id + '.attempt-' + $attempt.ToString('000') + '.log')
+    $buildStart = [DateTime]::UtcNow
+    $buildState = @{format='esci-grid-build-execution-v1';plan=$canonicalPlan;plan_sha256=$expectedPlanSHA;plan_identity=$buildPlan.identity;status='running';active_task=$buildTask.task_id;completed_count=$completedBuilds.Count;records=$buildRows}
+    [System.IO.File]::WriteAllText($buildProgress, ($buildState | ConvertTo-Json -Depth 20), $buildEncoding)
+    Write-Output ('START ' + $buildTask.task_id + ' attempt=' + $attempt + ' ' + $buildStart.ToString('o'))
+    $buildExe = $buildTask.argv[0]
+    $buildArgs = @($buildTask.argv | Select-Object -Skip 1)
+    $buildLines = @(& $buildExe @buildArgs 2>&1 | Tee-Object -FilePath $buildLog)
+    $buildExit = $LASTEXITCODE
+    $buildEnd = [DateTime]::UtcNow
+    $buildReceiptPath = Join-Path (Split-Path $canonicalPlan) ('receipts/' + $buildTask.task_id + '.json')
+    $buildReceiptSHA = $null
+    if (Test-Path -LiteralPath $buildReceiptPath) { $buildReceiptSHA = (Get-FileHash -LiteralPath $buildReceiptPath -Algorithm SHA256).Hash.ToLowerInvariant() }
+    $buildRows += @{task_id=$buildTask.task_id;attempt=$attempt;argv=$buildTask.argv;started_utc=$buildStart.ToString('o');ended_utc=$buildEnd.ToString('o');process_wall_seconds=($buildEnd-$buildStart).TotalSeconds;exit_code=$buildExit;log=$buildLog;log_sha256=(Get-FileHash -LiteralPath $buildLog -Algorithm SHA256).Hash.ToLowerInvariant();receipt=$buildReceiptPath;receipt_sha256=$buildReceiptSHA;prelaunch_resource=$memory}
+    $status = $null
+    if ($buildLines.Count -gt 0) {
+      try { $status = ($buildLines[-1].ToString() | ConvertFrom-Json).status } catch { $status = $null }
+    }
+    $buildState.records=$buildRows
+    if ($buildExit -eq 3 -and $status -eq 'waiting_memory' -and -not $buildReceiptSHA) {
+      $buildState.status='waiting_memory'
+      [System.IO.File]::WriteAllText($buildProgress, ($buildState | ConvertTo-Json -Depth 20), $buildEncoding)
+      Write-Output ('CLEAN_WAITING_MEMORY ' + $buildTask.task_id)
+      Start-Sleep -Seconds 30
+      continue
+    }
+    if ($buildExit -ne 0 -or -not $buildReceiptSHA) {
+      $buildState.status='stopped';$buildState.active_task=$null
+      [System.IO.File]::WriteAllText($buildProgress, ($buildState | ConvertTo-Json -Depth 20), $buildEncoding)
+      throw ('Unexpected build refusal/error ' + $buildTask.task_id + ' exit=' + $buildExit + ' status=' + $status)
+    }
+    $buildReceipt = Get-Content -LiteralPath $buildReceiptPath -Raw | ConvertFrom-Json
+    if ($buildReceipt.status -ne 'complete' -or $buildReceipt.task_id -ne $buildTask.task_id -or $buildReceipt.plan_identity -ne $buildPlan.identity) { throw 'Produced receipt contract differs' }
+    $completedBuilds[$buildTask.task_id]=$buildReceiptSHA
+    $buildState.completed_count=$completedBuilds.Count
+    [System.IO.File]::WriteAllText($buildProgress, ($buildState | ConvertTo-Json -Depth 20), $buildEncoding)
+    Write-Output ('COMPLETE ' + $buildTask.task_id + ' wall_s=' + ($buildEnd-$buildStart).TotalSeconds)
+    break
+  }
+}
+$buildState.status='complete';$buildState.active_task=$null;$buildState.records=$buildRows;$buildState.completed_count=$completedBuilds.Count
+[System.IO.File]::WriteAllText($buildProgress, ($buildState | ConvertTo-Json -Depth 20), $buildEncoding)
+Write-Output 'ALL 36 BUILD PROCESSES COMPLETE'

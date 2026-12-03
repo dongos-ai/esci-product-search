@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "n_pairs": 82360,
+    "n_queries": 4068,
+    "max_length": 320,
+    "fraction_truncated": 0.19968431277319088,
+    "tokenizer_sha256": "476908c7164174954d1840a69437d009989ac8261d07deff9880792bf091de9b",
+    "texts_sha256": "97fdd859147361f419b0aca289c2bfab02d0b638d7c47c9331ef03816c357c1e",
+    "seconds_including_input_hydration": 20.57790820000082,
+    "test_labels_read": false
+  },
+  "test": {
+    "n_pairs": 181701,
+    "n_queries": 8956,
+    "max_length": 320,
+    "fraction_truncated": 0.19494664311148535,
+    "tokenizer_sha256": "476908c7164174954d1840a69437d009989ac8261d07deff9880792bf091de9b",
+    "texts_sha256": "389ef6c21b2920dbcfbe087035473c89ee1cfec71aaf116bb5b7affd34d158f6",
+    "seconds_including_input_hydration": 54.51430750000145,
+    "test_labels_read": false
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "complete",
+  "source_identity": "366ff89890e3760a354f3a45e7e680388fd253ecf55034f042d751b4891c1f72",
+  "children": [
+    {
+      "status": "complete",
+      "task": "mined-s2:retrieve-test",
+      "source_identity": "366ff89890e3760a354f3a45e7e680388fd253ecf55034f042d751b4891c1f72",
+      "elapsed_seconds": 104.0309999999954,
+      "resources": {
+        "memory_gib": 8,
+        "free_gib": 10,
+        "affinity": [
+          6,
+          7
+        ],
+        "numeric_threads": 2,
+        "offline_threads": 2
+      },
+      "native_memory_cap": {
+        "bytes": 8589934592,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "actual_affinity": [
+        6,
+        7
+      ],
+      "memory": {
+        "working_set_bytes": 1817214976,
+        "peak_working_set_bytes": 4618604544,
+        "private_commit_bytes": 2469863424,
+        "peak_commit_bytes": 5383307264
+      },
+      "global_commit_admission": {
+        "utc": "2026-11-17T15:07:53.534472+00:00",
+        "minimum_bytes": 8589934592,
+        "available_bytes": 20590022656
+      },
+      "window_admission": {
+        "checked_utc": "2026-11-17T15:07:53.534973+00:00",
+        "until_utc": "2026-11-17T15:34:00+00:00",
+        "available_seconds": 1566.465027,
+        "required_seconds": 600.0
+      },
+      "worker_launched": true
+    },
+    {
+      "status": "complete",
+      "task": "mined-s2:fuse-test",
+      "source_identity": "366ff89890e3760a354f3a45e7e680388fd253ecf55034f042d751b4891c1f72",
+      "elapsed_seconds": 21.79699999999866,
+      "resources": {
+        "memory_gib": 8,
+        "free_gib": 10,
+        "affinity": [
+          6,
+          7
+        ],
+        "numeric_threads": 2,
+        "offline_threads": 2
+      },
+      "native_memory_cap": {
+        "bytes": 8589934592,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "actual_affinity": [
+        6,
+        7
+      ],
+      "memory": {
+        "working_set_bytes": 1200906240,
+        "peak_working_set_bytes": 1392844800,
+        "private_commit_bytes": 1301716992,
+        "peak_commit_bytes": 1609039872
+      },
+      "global_commit_admission": {
+        "utc": "2026-11-17T15:12:27.280823+00:00",
+        "minimum_bytes": 8589934592,
+        "available_bytes": 23010914304
+      },
+      "window_admission": {
+        "checked_utc": "2026-11-17T15:12:27.280823+00:00",
+        "until_utc": "2026-11-17T15:34:00+00:00",
+        "available_seconds": 1292.719177,
+        "required_seconds": 600.0
+      },
+      "worker_launched": true
+    },
+    {
+      "status": "complete",
+      "task": "mined-s2:package",
+      "source_identity": "366ff89890e3760a354f3a45e7e680388fd253ecf55034f042d751b4891c1f72",
+      "elapsed_seconds": 11.43699999999808,
+      "resources": {
+        "memory_gib": 8,
+        "free_gib": 10,
+        "affinity": [
+          6,
+          7
+        ],
+        "numeric_threads": 2,
+        "offline_threads": 2
+      },
+      "native_memory_cap": {
+        "bytes": 8589934592,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "actual_affinity": [
+        6,
+        7
+      ],
+      "memory": {
+        "working_set_bytes": 100159488,
+        "peak_working_set_bytes": 218251264,
+        "private_commit_bytes": 126058496,
+        "peak_commit_bytes": 247349248
+      },
+      "global_commit_admission": {
+        "utc": "2026-11-17T15:15:38.837875+00:00",
+        "minimum_bytes": 8589934592,
+        "available_bytes": 22950432768
+      },
+      "window_admission": {
+        "checked_utc": "2026-11-17T15:15:38.837875+00:00",
+        "until_utc": "2026-11-17T15:34:00+00:00",
+        "available_seconds": 1101.162125,
+        "required_seconds": 600.0
+      },
+      "worker_launched": true
+    }
+  ],
+  "scope": "registered learned retrieval CPU follow-up only"
+}

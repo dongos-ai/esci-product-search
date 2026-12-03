@@ -1,0 +1,248 @@
+{
+  "format": "esci-all9-retriever-GPU-completion-v1",
+  "status": "complete",
+  "checked_utc": "2026-11-01T22:19:55.6712994Z",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "full_fit_count": 9,
+  "catalog_embedding_count": 9,
+  "GPU_subset_original19_complete": true,
+  "actual_resume_result": {
+    "path": "results/completion/recovery-20261031/retriever19-native6-resume-attempt-20261101T214747Z-f219066b/result.json",
+    "sha256": "3dbb86679740e80618661f137ef7a74cbb449e608944f7dff136cb8803ac93ec"
+  },
+  "actual_parent_OS_exit": 0,
+  "source105_unchanged": true,
+  "all_owned_same_birth_processes_absent": true,
+  "canonical_hold_released": true,
+  "entries": [
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s1-0483ec954c04439b\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "8181a0b4ca906e86aa30901e1185b48fb4fecc1e2eb24f859904f2a1ba0c502d"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s1-0483ec954c04439b\\embeddings.json",
+        "sha256": "cb2ee13822a418d4848babb4a40f37fc752502f51cd65378e9c18857cd691765"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-0483ec954c04439b",
+      "seed": 1,
+      "arm": "in-batch",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "6ef720a31d7b2eec253b10fe82cee0c2b1047bfe77b1d1df8fa77e923436667d",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/in-batch-s1/training.json",
+        "sha256": "e5886bb271b711f78b8b43bee78df0cb58ef0842558100143ac65b7489fda25d"
+      },
+      "checkpoint_identity": "0483ec954c04439b65e45d92432f27333f6988ac2ae93852094a2fa1ff8455ec"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s2-ddd7e5c4352e29bc\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "a93b017f96365899e2c93b4750c7d98872eab4185a11cc9289a0cc571fbe0c76"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s2-ddd7e5c4352e29bc\\embeddings.json",
+        "sha256": "5117b6f62b4b9b876ce5c4df860e0bfefd9393e79d297659bb5ccfba39fde4d2"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-ddd7e5c4352e29bc",
+      "seed": 2,
+      "arm": "in-batch",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "375e20d95d2ae378f0089c0d46d0965964e7f533c3a183487af97309fc014412",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/in-batch-s2/training.json",
+        "sha256": "1542dcd8568c3cf6da3dabb005e3a9f1461621c06f7462ff2b3bfcbdbfbd837a"
+      },
+      "checkpoint_identity": "ddd7e5c4352e29bc81ba1c237814d15bf1d146a095e5353523b65f4dd0616a86"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s3-77b953e178808cfb\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "64af16379589ee0f5cf5178ab38479affb1bb0208ad9e0f440fa301d81ab47b5"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-in-batch-s3-77b953e178808cfb\\embeddings.json",
+        "sha256": "c08b0c95fb3240a726fd70ba04f4c29580b6856c67480a878ed75c38cba22bc3"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-77b953e178808cfb",
+      "seed": 3,
+      "arm": "in-batch",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "1bf325973dc41626bfe0f9fc0307d421baca19bbc04fa9991a7965c004d9d8be",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/in-batch-s3/training.json",
+        "sha256": "3c089eca29fcfc48a7f6b235c58158e0305fa8e8153d70a820603f54a91c4e34"
+      },
+      "checkpoint_identity": "77b953e178808cfb02a677f48098869e010e68239fea76d60186fb77718ee6b0"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s1-05664f8ba9a67a0e\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "9a1f2f546f9f747e102d0ba5f445be5859798d49a4ac081f92e2c3a617796f66"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s1-05664f8ba9a67a0e\\embeddings.json",
+        "sha256": "91c9286e8bb8a6abdc019a4fac2ce15672000b916d7061a41fad063e1c479ca0"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-05664f8ba9a67a0e",
+      "seed": 1,
+      "arm": "labeled-i",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "9fe5bcf1ca1d48f99ffb7bcd7f043ad4b2bfa00789ced7c2dc508e6355385457",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/labeled-i-s1/training.json",
+        "sha256": "ac139aa09eb533ebe260c4288593e309e473f28969a52c0a96144f9581eb61d6"
+      },
+      "checkpoint_identity": "05664f8ba9a67a0ebb63cb25f8df8ae6c15f75fcb1911e70b4a04680f4eb34ba"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s2-2a2fdd07c85469e6\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "9cb8e5c7c4e110c147bd10dcea9ea476dbc953f58e3832812761d5ae88bfe565"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s2-2a2fdd07c85469e6\\embeddings.json",
+        "sha256": "25f14e8a831448fd4210bbb4d751bf002371e5daee18c4a507ff5184aa46b93d"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-2a2fdd07c85469e6",
+      "seed": 2,
+      "arm": "labeled-i",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "2dea9724361210732dc9c5d6652e86969985b16a41f6f2c2ac5a95076b07095a",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/labeled-i-s2/training.json",
+        "sha256": "b921ea7ceee2474083c2aca9baa8267d5eb8c372e1017fe3a9ad6ec4dce21afe"
+      },
+      "checkpoint_identity": "2a2fdd07c85469e63a2b1c037178a3fad8090df760c26d90e843ab424749822c"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s3-c62f429e06df1de1\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "dbf698948d2af052612afece0f88378f5f7645f84d8b5fb2f51e364ac7bfc608"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-labeled-i-s3-c62f429e06df1de1\\embeddings.json",
+        "sha256": "3e860264c61548ec3eac1fe81ceefd331a16406642059df0ebd0e1cab5d3a7c4"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-c62f429e06df1de1",
+      "seed": 3,
+      "arm": "labeled-i",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "c5b6ef392f389edb976249f6cf10cfe1fa4444173926fced137b22b6f89a0845",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/labeled-i-s3/training.json",
+        "sha256": "53648a8d956565a3971a23171a0fc01116f8b4e9043ad119d432a0ca8a063aed"
+      },
+      "checkpoint_identity": "c62f429e06df1de1630518cbea7747a945bb05d9c443d3cd8d78f9409f7cf4d6"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s1-182ce824c7ed1ccc\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "6738acf50aaddc7e2e39ad890be240699eda0e72437340602695ca0a1fb8d815"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s1-182ce824c7ed1ccc\\embeddings.json",
+        "sha256": "1a6c28674080ec3bacea6d77ed762c2350ca0d357a9a0b83d43409f66ee0cf4a"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-182ce824c7ed1ccc",
+      "seed": 1,
+      "arm": "mined",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "7af745326d0ce6e7ca17cc533b73f927ea3b7d9fede4419cb9a9884f5e5f2970",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/mined-s1/training.json",
+        "sha256": "36296a211c5360dc4a53bb87725ae2db866bef5c7019850002beb305ee430961"
+      },
+      "checkpoint_identity": "182ce824c7ed1cccdd44318ee13882cedbde9af986054d6cbd7dce2a18e33107"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s2-22d20f3e7faad9bf\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "ee03f05e28164a8d8052713671a84460fb3b7d5c2ac841871893d2fcea384e7f"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s2-22d20f3e7faad9bf\\embeddings.json",
+        "sha256": "9abc56022e628f1cbd490ce6d6552878473dc91e3dd34933f604c6a0e12be021"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-22d20f3e7faad9bf",
+      "seed": 2,
+      "arm": "mined",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "bda698f2d2fdf8c90946d943f4fae3287c6eb32dbdc4e606459ce806125f009f",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/mined-s2/training.json",
+        "sha256": "da189b1e2dfece60f5498cb7a4842266b45c47a98704761841315ba1c7e855c5"
+      },
+      "checkpoint_identity": "22d20f3e7faad9bfcbbb8738f549fde2c4bc505eb548b5c77f120f85ad88a131"
+    },
+    {
+      "all_registered_shards_raw_rechecked": true,
+      "encoder_source": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s3-85b8776a427b05bf\\encoder-source.json",
+        "scope": "Pre-index snapshot; original index stage will append index_id and must record its own before/after proof",
+        "sha256": "33aea3ed7efd5dcfa48bc19e1fdd004a00a622195ee2a16d1b584ec252695c66"
+      },
+      "embeddings_manifest": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s3-85b8776a427b05bf\\embeddings.json",
+        "sha256": "b6a6734e06cecf67b8462bff5960db9df86440a2ab756f0ca92b5a7c3eadb568"
+      },
+      "product_ids_sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc",
+      "directory": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-85b8776a427b05bf",
+      "seed": 3,
+      "arm": "mined",
+      "registered_shards": 149,
+      "registered_rows": 1215854,
+      "fingerprint": "f8b6a89a35726d57a57e1a6edfb8ef6863bec6629fbb3d4252e87d941e7936d4",
+      "training_metadata": {
+        "path": "C:/Users/researcher/esci-data/models/retriever-finetuned/mined-s3/training.json",
+        "sha256": "e3f0e0d4b957c06542c3ace34266d6d309b8fa71e3bbd9e0963b45ebfc932810"
+      },
+      "checkpoint_identity": "85b8776a427b05bfe63985d07be2a11eb155f0cec64246923db8d3b96f4a81f7"
+    }
+  ],
+  "registered_shards_raw_rechecked": 1341,
+  "registered_embedding_bytes_raw_rechecked": 16808137344,
+  "scientific_numerics_validation": "Original producers and checked readiness validate finite/L2/dimension/identity contracts; root independently rechecked exact current declared raw bytes and complete populations, no encoder replay",
+  "preserved_failed_block": {
+    "failure_not_relabelled": true,
+    "result_sha256": "168e80f3f29f8eb40ed852e297438e518de1d00a1d7745d6072e4f6832a55a3f",
+    "diagnosis_sha256": "51e35033d43753d6a75871dbb5d0a0f16688840a503e2c8e7c044be9d43e4076"
+  },
+  "CUDA_allocator_warnings_preserved": true,
+  "no_code_recipe_or_threshold_change": true,
+  "CPU_followup_complete": false,
+  "new_test_relevance_read": false,
+  "project_complete": false
+}

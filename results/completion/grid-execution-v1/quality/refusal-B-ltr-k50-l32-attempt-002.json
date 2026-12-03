@@ -1,0 +1,162 @@
+{
+  "student_source_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+  "observed_utc": "2026-10-31T15:14:47.7338082Z",
+  "source_and_cache_changes_made": false,
+  "format": "esci-grid-operational-refusal-investigation-v1",
+  "resume_semantics": "Frozen cached_scores checks tracked shards and recomputes the unregistered score shard; cache.json.part is not promoted or trusted manually.",
+  "acl": {
+    "owner": "DONG\\researcher",
+    "access": "NT AUTHORITY\\SYSTEM Allow  FullControl\nBUILTIN\\Administrators Allow  FullControl\nDONG\\researcher Allow  FullControl"
+  },
+  "finding": "Atomic manifest replacement was denied; no persistent read-only ACL/path-length/exclusive-open cause found at observation. Exact external locker or cause is not identified.",
+  "attempt": {
+    "lane": "B-ltr",
+    "job_id": "B-ltr-k50-l32",
+    "attempt": 2,
+    "argv": [
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+      "-c",
+      "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+      "trace-prefix",
+      "gate",
+      "--trace",
+      "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+      "--export-dir",
+      "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+      "--out",
+      "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+      "--raw-dcg-margin",
+      "0.0021558448029132538",
+      "--proxy-ndcg-margin",
+      "0.0006301695671486765",
+      "--B",
+      "10000",
+      "--threads",
+      "2",
+      "--max-minutes",
+      "8"
+    ],
+    "original_generated_argv": [
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+      "-m",
+      "esci_search.cli",
+      "trace-prefix",
+      "gate",
+      "--trace",
+      "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+      "--export-dir",
+      "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+      "--out",
+      "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+      "--raw-dcg-margin",
+      "0.0021558448029132538",
+      "--proxy-ndcg-margin",
+      "0.0006301695671486765",
+      "--B",
+      "10000",
+      "--threads",
+      "2",
+      "--max-minutes",
+      "8"
+    ],
+    "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+    "cpus": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "native_gib": 4,
+    "pid": 57384,
+    "started_utc": "2026-10-31T11:08:45.181746-04:00",
+    "ended_utc": "2026-10-31T11:11:08.323833-04:00",
+    "process_wall_seconds": 143.15600000000268,
+    "exit_code": 2,
+    "marker": null,
+    "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k50-l32.attempt-002.log",
+    "log_sha256": "839fd00b5aeef3d7d73a7ffb820575990e62d6ed35f9dab5de4828cfc7b69f79",
+    "prelaunch_physical_free_bytes": 13094912000,
+    "admission_required_free_gib": 12,
+    "resource_outputs": [
+      {
+        "requested_native_gib": 4,
+        "requested_cpus": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "numeric_threads": 2,
+        "cuda_visible_devices": "",
+        "cap_applier": "execution wrapper",
+        "cap": {
+          "bytes": 4294967296,
+          "kind": "Windows Job process commit limit",
+          "enforced": true
+        },
+        "affinity": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "memory": {
+          "working_set_bytes": 276226048,
+          "peak_working_set_bytes": 616235008,
+          "private_commit_bytes": 332677120,
+          "peak_commit_bytes": 710348800
+        },
+        "affinity": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "cuda_visible_devices": ""
+      }
+    ]
+  },
+  "retry_launched": false,
+  "cache_directory": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\quantization-cache\\a3c9c66ebeee4b551fcc\\83587-int8",
+  "files": [
+    {
+      "sha256": "4813c33d0888fbc54409df4135b45f92699db0c1ce6f286f728c1c3eb75f35ee",
+      "exclusive_readwrite_open_without_writing": true,
+      "json": {
+        "identity": "a3c9c66ebeee4b551fcca74d506c1c1b7549494892a59578e4acf198571bc4a1",
+        "n_rows": 50,
+        "shard_size": 50,
+        "shards": {}
+      },
+      "name": "cache.json",
+      "attributes": "Archive",
+      "length": 141,
+      "path_length": 183
+    },
+    {
+      "sha256": "6cd305f8ff9a8a1882f77210d38b2964a960971cb63a30b3ad97441337e34ffc",
+      "exclusive_readwrite_open_without_writing": true,
+      "json": {
+        "identity": "a3c9c66ebeee4b551fcca74d506c1c1b7549494892a59578e4acf198571bc4a1",
+        "n_rows": 50,
+        "shard_size": 50,
+        "shards": {
+          "00000000.npy": "78361db2265daebb19db30afd7a1978fdcb7ec124f877a58a8c1abdf02603819"
+        }
+      },
+      "name": "cache.json.part",
+      "attributes": "Archive",
+      "length": 233,
+      "path_length": 188
+    },
+    {
+      "name": "00000000.npy",
+      "attributes": "Archive",
+      "path_length": 185,
+      "sha256": "78361db2265daebb19db30afd7a1978fdcb7ec124f877a58a8c1abdf02603819",
+      "length": 528
+    }
+  ]
+}

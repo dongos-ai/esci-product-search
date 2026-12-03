@@ -1,0 +1,8 @@
+{
+  "n_test": 8956,
+  "normalized_overlap_queries": 0,
+  "overlap_share": 0.0,
+  "novel_queries": 8956,
+  "primary_population": "all",
+  "rule": "original plan: novel primary if official-train/test normalized-query overlap exceeds 1 percent; no labels read"
+}

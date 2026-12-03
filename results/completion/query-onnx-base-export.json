@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-10-31T06:01:12.092951+00:00",
+  "scope": "actual baseBGE local CPU export; noCUDA/relevance/testlabel reads",
+  "source": "C:/Users/researcher/esci-data/models/query-encoder/bge-small-v1.5-local-fp32",
+  "output": "C:/Users/researcher/esci-data/models/query-encoder/bge-small-v1.5-onnx-fp32-v1",
+  "runtime_source_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+  "cap": {
+    "bytes": 6442450944,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "status": "complete",
+  "package_identity": "558ef82c2982b028ed5e2a9145832d95d73373ec4b643e94251ee486cd7db118",
+  "source_identity": "20a7b633b071f69d406d1682b1800cdb80e8809f81a0df36005789a802d5021f",
+  "source_package_identity": "46a43d59da260007b8d597c261461a1362507343a32b13ad3a0cf7c8f1a6b577",
+  "parity": {
+    "passed": true,
+    "atol": 1e-05,
+    "rtol": 1e-05,
+    "vectors": 7,
+    "dimension": 384,
+    "max_absolute_error": 2.60770320892334e-07,
+    "minimum_cosine": 0.9999999499957462,
+    "claim": "numerical agreement at fixed tolerance, not bitwise identity or relevance equivalence"
+  },
+  "wall_seconds": 10.6378532000017,
+  "memory": {
+    "working_set_bytes": 966983680,
+    "peak_working_set_bytes": 2234859520,
+    "private_commit_bytes": 1467072512,
+    "peak_commit_bytes": 2860564480
+  },
+  "ended_utc": "2026-10-31T06:01:22.732854+00:00"
+}

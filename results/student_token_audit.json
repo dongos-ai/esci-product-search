@@ -1,0 +1,1049 @@
+{
+  "format": "esci-student-token-audit-verified-v1",
+  "status": "complete",
+  "complete": true,
+  "verified_utc": "2026-10-31T05:51:18.027523+00:00",
+  "scope": "Unpadded query-document input IDs with special tokens; max64 longest_first. Document lengths exclude special/query tokens. Train pool only, labels excluded. MiniLM tokenizer evidence only; not teacher ModernBERT tokens, model efficacy, or measured training memory.",
+  "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+  "recipe": {
+    "format": "esci-student-token-audit-v1",
+    "sources": {
+      "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+      "pool_manifest_sha256": "02fb303e47c99690d0d19c11d52152d18056d2a687e1a194836e8d9e973172e4",
+      "pool_identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+      "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+      "tokenizer_files": {
+        "config.json": {
+          "sha256": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+          "bytes": 794
+        },
+        "tokenizer.json": {
+          "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "bytes": 711396
+        },
+        "tokenizer_config.json": {
+          "sha256": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+          "bytes": 1330
+        },
+        "special_tokens_map.json": {
+          "sha256": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+          "bytes": 132
+        },
+        "vocab.txt": {
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "bytes": 231508
+        }
+      },
+      "source_sha256": {
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\audit_student_tokens.py": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280"
+      },
+      "versions": {
+        "transformers": "5.21.0",
+        "tokenizers": "0.23.3",
+        "polars": "2.1.0",
+        "pyarrow": "26.0.0"
+      }
+    },
+    "batch_size": 2048,
+    "max_length": 64,
+    "truncation": "longest_first",
+    "pair_special_tokens": true,
+    "padding": false,
+    "templates": [
+      "tbc",
+      "tbcb",
+      "tbcd"
+    ],
+    "tokenizer_model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "tokenizer_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+  "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+  "summary_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64\\summary.json",
+  "summary_sha256": "8c10e808049d3643d5a59416d2640a175c549c32d4a1af19dc1b60a3eb291b22",
+  "rows_per_template": 3528804,
+  "metrics": {
+    "tbc": {
+      "rows": 3528804,
+      "untruncated_pair_mean_tokens": 45.72235919025256,
+      "untruncated_pair_max_tokens": 249,
+      "untruncated_document_mean_tokens": 37.63851916966768,
+      "untruncated_document_max_tokens": 240,
+      "truncated_rows": 345043,
+      "truncated_fraction": 0.097779020880729,
+      "capped_input_ids_differ_from_tbc_rows": 0,
+      "capped_input_ids_differ_from_tbc_fraction": 0.0
+    },
+    "tbcb": {
+      "rows": 3528804,
+      "untruncated_pair_mean_tokens": 192.68258140718498,
+      "untruncated_pair_max_tokens": 1623,
+      "untruncated_document_mean_tokens": 184.5987413866001,
+      "untruncated_document_max_tokens": 1610,
+      "truncated_rows": 2896271,
+      "truncated_fraction": 0.8207514500663681,
+      "capped_input_ids_differ_from_tbc_rows": 2724391,
+      "capped_input_ids_differ_from_tbc_fraction": 0.7720437292635125
+    },
+    "tbcd": {
+      "rows": 3528804,
+      "untruncated_pair_mean_tokens": 152.55634458587102,
+      "untruncated_pair_max_tokens": 2109,
+      "untruncated_document_mean_tokens": 144.47250456528613,
+      "untruncated_document_max_tokens": 2090,
+      "truncated_rows": 1926990,
+      "truncated_fraction": 0.5460745340347608,
+      "capped_input_ids_differ_from_tbc_rows": 1680645,
+      "capped_input_ids_differ_from_tbc_fraction": 0.4762647627921528
+    }
+  },
+  "checkpoint_validation": {
+    "tbc": {
+      "batches": 1724,
+      "rows": 3528804,
+      "counters": {
+        "rows": 3528804,
+        "pair_tokens": 161345244,
+        "pair_max": 249,
+        "document_tokens": 132818957,
+        "document_max": 240,
+        "truncated_rows": 345043,
+        "different_rows": 0
+      },
+      "key_order_matches_tbc": true
+    },
+    "tbcb": {
+      "batches": 1724,
+      "rows": 3528804,
+      "counters": {
+        "rows": 3528804,
+        "pair_tokens": 679939064,
+        "pair_max": 1623,
+        "document_tokens": 651412777,
+        "document_max": 1610,
+        "truncated_rows": 2896271,
+        "different_rows": 2724391
+      },
+      "key_order_matches_tbc": true
+    },
+    "tbcd": {
+      "batches": 1724,
+      "rows": 3528804,
+      "counters": {
+        "rows": 3528804,
+        "pair_tokens": 538341439,
+        "pair_max": 2109,
+        "document_tokens": 509815152,
+        "document_max": 2090,
+        "truncated_rows": 1926990,
+        "different_rows": 1680645
+      },
+      "key_order_matches_tbc": true
+    }
+  },
+  "checkpoint_manifest": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-checkpoints-final.json",
+    "sha256": "07885f19f6773b094f3a7ee393eb4285c7d3411224672eb33d8d520c388527df",
+    "files": 5172
+  },
+  "historical_blocks": [
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-first-block.log",
+      "sha256": "30645860353ee7c359acd81c3d78d4f2217a98e17d8340ad85658ffae3f1249f",
+      "reported_invocation_wall_seconds": 25.291427200001635,
+      "memory": {
+        "working_set_bytes": 1114001408,
+        "peak_working_set_bytes": 1226838016,
+        "private_commit_bytes": 1739169792,
+        "peak_commit_bytes": 1812942848
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-02.log",
+      "sha256": "ed300ec0474c2ccec97352552589106fa9fea383c6c360946cf24610645dbcac",
+      "reported_invocation_wall_seconds": 476.0435778000028,
+      "memory": {
+        "working_set_bytes": 1964912640,
+        "peak_working_set_bytes": 2371649536,
+        "private_commit_bytes": 2627166208,
+        "peak_commit_bytes": 3032858624
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-03.log",
+      "sha256": "0c9aed68e3d014313210b2e59a3e9537924c7b165551e73eb8d15a2bb04f0d6a",
+      "reported_invocation_wall_seconds": 474.8396778999995,
+      "memory": {
+        "working_set_bytes": 1971990528,
+        "peak_working_set_bytes": 2326855680,
+        "private_commit_bytes": 2727477248,
+        "peak_commit_bytes": 3004624896
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-04.log",
+      "sha256": "ba06fd7312f5cda425bd9b8fc18a583b4406ffd187a90595c4aaaf85c15d49be",
+      "reported_invocation_wall_seconds": 113.6769673000017,
+      "memory": {
+        "working_set_bytes": 1990979584,
+        "peak_working_set_bytes": 2339938304,
+        "private_commit_bytes": 2718527488,
+        "peak_commit_bytes": 2994188288
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-05.log",
+      "sha256": "6e5ab97744f625cb2baffc374cd6cec264e28fcabcc036060c2ca1598465bc19",
+      "reported_invocation_wall_seconds": 114.43413929999952,
+      "memory": {
+        "working_set_bytes": 2055344128,
+        "peak_working_set_bytes": 2278797312,
+        "private_commit_bytes": 2770665472,
+        "peak_commit_bytes": 2939338752
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-06.log",
+      "sha256": "281bf6d0dd356fd722f051e99037e760a4082a12072b874b67e123a2cd31b222",
+      "reported_invocation_wall_seconds": 115.6694877000009,
+      "memory": {
+        "working_set_bytes": 2072444928,
+        "peak_working_set_bytes": 2343587840,
+        "private_commit_bytes": 2778570752,
+        "peak_commit_bytes": 2996449280
+      },
+      "complete": false,
+      "preflight_available_host_gib": 13.9505882263184
+    }
+  ],
+  "owned_blocks": [
+    {
+      "block": 7,
+      "started_utc": "2026-10-31T04:59:09.856587+00:00",
+      "preflight_available_physical_bytes": 8454639616,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 2252800,
+        "tbcd": 0
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-07.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 2512896,
+        "tbcd": 0
+      },
+      "reported_invocation_wall_seconds": 116.58630289999928,
+      "summary_sha256": "2aa30b63fa1f0ba72ce24a2f9c8a9eb5d3620fabcc1b876cb125d9968122aef6",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:01:11.593365+00:00",
+      "wrapper_wall_seconds": 121.73655750000034,
+      "cpu_seconds": 183.796875,
+      "memory": {
+        "working_set_bytes": 2063863808,
+        "peak_working_set_bytes": 2259787776,
+        "private_commit_bytes": 2776981504,
+        "peak_commit_bytes": 2934927360
+      },
+      "log_sha256": "f0e1ae2e054a3a734114b72034ea13beafbaae21a28cfee420f4d08b43a5c730"
+    },
+    {
+      "block": 8,
+      "started_utc": "2026-10-31T05:02:40.015965+00:00",
+      "preflight_available_physical_bytes": 6782599168,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 2512896,
+        "tbcd": 0
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-08.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 2811904,
+        "tbcd": 0
+      },
+      "reported_invocation_wall_seconds": 115.64331469999888,
+      "summary_sha256": "da7bfafcd5bcffe2366b7d2a5d829bdd3fdc6dba1afca259717a8bbdcfaedd72",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:04:41.487210+00:00",
+      "wrapper_wall_seconds": 121.47137379999913,
+      "cpu_seconds": 208.40625,
+      "memory": {
+        "working_set_bytes": 2015531008,
+        "peak_working_set_bytes": 2280267776,
+        "private_commit_bytes": 2730876928,
+        "peak_commit_bytes": 2962554880
+      },
+      "log_sha256": "b0b9c9ebc7f23800b5914b8286afe4a5ec245696d780de26c6c08e9886f1061b"
+    },
+    {
+      "block": 9,
+      "started_utc": "2026-10-31T05:06:40.384997+00:00",
+      "preflight_available_physical_bytes": 6530584576,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 2811904,
+        "tbcd": 0
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-09.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3092480,
+        "tbcd": 0
+      },
+      "reported_invocation_wall_seconds": 114.22675309999977,
+      "summary_sha256": "2094e157925e965c95ff9ada3dd909f4047c2f4baeabd72615c0d4351fc1744e",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:08:41.670252+00:00",
+      "wrapper_wall_seconds": 121.28474639999695,
+      "cpu_seconds": 204.34375,
+      "memory": {
+        "working_set_bytes": 2057723904,
+        "peak_working_set_bytes": 2277122048,
+        "private_commit_bytes": 2751868928,
+        "peak_commit_bytes": 2971709440
+      },
+      "log_sha256": "66f6df61e8ea02966dea34c58fb7072a45b031ff53d3f04c8888510c47e98c1d"
+    },
+    {
+      "block": 10,
+      "started_utc": "2026-10-31T05:11:47.977208+00:00",
+      "preflight_available_physical_bytes": 6028378112,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3092480,
+        "tbcd": 0
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-10.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3342336,
+        "tbcd": 0
+      },
+      "reported_invocation_wall_seconds": 114.61778880000202,
+      "summary_sha256": "76e902f6c9c9953482ad3d93afd99727a5844289bfff45a54b7d7f7b41b114e7",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:13:49.474049+00:00",
+      "wrapper_wall_seconds": 121.49683160000131,
+      "cpu_seconds": 189.03125,
+      "memory": {
+        "working_set_bytes": 2043543552,
+        "peak_working_set_bytes": 2315333632,
+        "private_commit_bytes": 2813845504,
+        "peak_commit_bytes": 2983976960
+      },
+      "log_sha256": "4b68d9e4b216e43de2d42a09ff680e60c710c1d9fa6544653fd89eb35a383d30"
+    },
+    {
+      "block": 11,
+      "started_utc": "2026-10-31T05:22:00.180730+00:00",
+      "preflight_available_physical_bytes": 6931767296,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3342336,
+        "tbcd": 0
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-11.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 61440
+      },
+      "reported_invocation_wall_seconds": 115.77055850000033,
+      "summary_sha256": "3f57f26d8d354f212c5be7d96b54fe237df40e71ef329fb2fd84cfc72dbaf37e",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:24:01.418770+00:00",
+      "wrapper_wall_seconds": 121.23758169999928,
+      "cpu_seconds": 179.984375,
+      "memory": {
+        "working_set_bytes": 1700585472,
+        "peak_working_set_bytes": 2464903168,
+        "private_commit_bytes": 2383712256,
+        "peak_commit_bytes": 3220819968
+      },
+      "log_sha256": "067ee98ec099d0eeb520df2980b09bba3a5b65025b16670bb3d73c7adf8fa3be"
+    },
+    {
+      "block": 12,
+      "started_utc": "2026-10-31T05:24:38.025505+00:00",
+      "preflight_available_physical_bytes": 13884878848,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 61440
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-12.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 413696
+      },
+      "reported_invocation_wall_seconds": 116.01379459999953,
+      "summary_sha256": "3c5215251c9cbf6a2ff71aeb39871809d2c928c6d4c3a163e19c2362a3126b84",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:26:39.537509+00:00",
+      "wrapper_wall_seconds": 121.51216159999967,
+      "cpu_seconds": 206.609375,
+      "memory": {
+        "working_set_bytes": 1818836992,
+        "peak_working_set_bytes": 2289459200,
+        "private_commit_bytes": 2478784512,
+        "peak_commit_bytes": 2976440320
+      },
+      "log_sha256": "a69a5f0c618871e9f8845e5a2e735ef2a0191b1c1589b753bbb9d9ad2e935e3d"
+    },
+    {
+      "block": 13,
+      "started_utc": "2026-10-31T05:27:06.486151+00:00",
+      "preflight_available_physical_bytes": 9914613760,
+      "memory_limit": {
+        "bytes": 3221225472,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 413696
+      },
+      "argv": [
+        "scripts\\audit_student_tokens.py",
+        "--max-minutes",
+        "2"
+      ],
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-13.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 780288
+      },
+      "reported_invocation_wall_seconds": 116.54128530000162,
+      "summary_sha256": "547d898de67cbdcdf5d4532e538d45f0643c9b8e0a9629a295d6b502cc1c9d8a",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "ended_utc": "2026-10-31T05:29:07.743640+00:00",
+      "wrapper_wall_seconds": 121.25756360000014,
+      "cpu_seconds": 208.875,
+      "memory": {
+        "working_set_bytes": 1805086720,
+        "peak_working_set_bytes": 2313420800,
+        "private_commit_bytes": 2437496832,
+        "peak_commit_bytes": 2950017024
+      },
+      "log_sha256": "bf02c0b4ea71719db8e0b59cfb95c142e4871e6cca672e307d86f188a3a0a5b4"
+    },
+    {
+      "block": 14,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:30:19.611029+00:00",
+      "preflight_available_physical_bytes": 15902760960,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 780288
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-14.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1157120
+      },
+      "reported_invocation_wall_seconds": 115.4854935000003,
+      "summary_sha256": "18e1a914a89dfa2f99ce9592549ff234f96c641be0ba5d279d3dbd5c76f7560e",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:32:20.937960+00:00",
+      "wrapper_wall_seconds": 121.32653670000218,
+      "cpu_seconds": 208.421875,
+      "memory": {
+        "working_set_bytes": 1844027392,
+        "peak_working_set_bytes": 2256052224,
+        "private_commit_bytes": 2426388480,
+        "peak_commit_bytes": 2907688960
+      },
+      "log_sha256": "8f636943b5952ce3c5e84d0639cd83cca69d7d1d1c0c50daaf42e1502c909d2d",
+      "worker_active": false
+    },
+    {
+      "block": 15,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:32:51.793199+00:00",
+      "preflight_available_physical_bytes": 17916530688,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1157120
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-15.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1533952
+      },
+      "reported_invocation_wall_seconds": 116.53025329999946,
+      "summary_sha256": "129736b041b89c6f79d67f48600a050ec234785d996e838fa28637ea4b81e97c",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:34:52.930310+00:00",
+      "wrapper_wall_seconds": 121.13672959999894,
+      "cpu_seconds": 212.015625,
+      "memory": {
+        "working_set_bytes": 1826054144,
+        "peak_working_set_bytes": 2337153024,
+        "private_commit_bytes": 2456092672,
+        "peak_commit_bytes": 3041275904
+      },
+      "log_sha256": "2b485dd1f23a32cb54f9a5c0e0cc84978ce0b12e521cf7fa37fbefa4f29ef4f6",
+      "worker_active": false
+    },
+    {
+      "block": 16,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:35:52.834992+00:00",
+      "preflight_available_physical_bytes": 18009649152,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1533952
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-16.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1914880
+      },
+      "reported_invocation_wall_seconds": 116.95405899999969,
+      "summary_sha256": "3fc721950b2c19e75d86ec9e4dcef611dda76ae4b980c5f0fc2d025693463d19",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:37:54.382184+00:00",
+      "wrapper_wall_seconds": 121.54621190000034,
+      "cpu_seconds": 212.203125,
+      "memory": {
+        "working_set_bytes": 1883287552,
+        "peak_working_set_bytes": 2220265472,
+        "private_commit_bytes": 2505969664,
+        "peak_commit_bytes": 2905395200
+      },
+      "log_sha256": "62292a467be826989354c884e432733629f5eff56ee70b07ba1b0302c5bfda9e",
+      "worker_active": false
+    },
+    {
+      "block": 17,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:38:27.293144+00:00",
+      "preflight_available_physical_bytes": 17488306176,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 1914880
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-17.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 2312192
+      },
+      "reported_invocation_wall_seconds": 117.01331449999998,
+      "summary_sha256": "8285dceb1ecc87069b86ead6d9a9284ad7e007cf29d8ec02201191eb5c2da138",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:40:28.843049+00:00",
+      "wrapper_wall_seconds": 121.54962189999787,
+      "cpu_seconds": 211.84375,
+      "memory": {
+        "working_set_bytes": 1901264896,
+        "peak_working_set_bytes": 2252783616,
+        "private_commit_bytes": 2497818624,
+        "peak_commit_bytes": 2925965312
+      },
+      "log_sha256": "2ecb95725c2b9ee0bf82152bd18811e4e0764391839bf7a7ae1ee5a1f839490a",
+      "worker_active": false
+    },
+    {
+      "block": 18,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:40:38.068216+00:00",
+      "preflight_available_physical_bytes": 17250267136,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 2312192
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-18.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 2691072
+      },
+      "reported_invocation_wall_seconds": 116.53182820000075,
+      "summary_sha256": "ec7e30de7121f1b33728e8fe4f92ad7af3458644d4dc4307acac86551eca08ea",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:42:39.266977+00:00",
+      "wrapper_wall_seconds": 121.19859330000327,
+      "cpu_seconds": 210.984375,
+      "memory": {
+        "working_set_bytes": 2023907328,
+        "peak_working_set_bytes": 2258391040,
+        "private_commit_bytes": 2638532608,
+        "peak_commit_bytes": 2932707328
+      },
+      "log_sha256": "7d149b824c22c12a24e9af71f99632feef0e4ba3fff3ff6c64cd235f59fe1cf9",
+      "worker_active": false
+    },
+    {
+      "block": 19,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:44:26.092245+00:00",
+      "preflight_available_physical_bytes": 16151298048,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 2691072
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-19.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 3053568
+      },
+      "reported_invocation_wall_seconds": 116.4561558000023,
+      "summary_sha256": "d07f942f850fc19e7c71d04aed8c06fc786475bac5aa86c3da2b5ae5e3a683af",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:46:27.245301+00:00",
+      "wrapper_wall_seconds": 121.15282839999782,
+      "cpu_seconds": 209.59375,
+      "memory": {
+        "working_set_bytes": 1960562688,
+        "peak_working_set_bytes": 2249478144,
+        "private_commit_bytes": 2590326784,
+        "peak_commit_bytes": 2923237376
+      },
+      "log_sha256": "65a8b585895f96ab409f734415dd4042afe01beeac6b122c5cd0a92ac5910d3b",
+      "worker_active": false
+    },
+    {
+      "block": 20,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:47:17.524719+00:00",
+      "preflight_available_physical_bytes": 15587979264,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 3053568
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-20.log",
+      "status": "partial",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 3436544
+      },
+      "reported_invocation_wall_seconds": 116.57099459999881,
+      "summary_sha256": "83670cef7bc0f674972424a447f2cfb9f91bff3eba779932790dff204c7168d1",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:49:18.786519+00:00",
+      "wrapper_wall_seconds": 121.26165890000266,
+      "cpu_seconds": 210.65625,
+      "memory": {
+        "working_set_bytes": 1934020608,
+        "peak_working_set_bytes": 2260115456,
+        "private_commit_bytes": 2578587648,
+        "peak_commit_bytes": 2952617984
+      },
+      "log_sha256": "09df31f536417929fe013069af51820823a1a204d93e7240a9e52e04e01a516f",
+      "worker_active": false
+    },
+    {
+      "block": 21,
+      "entry_point": "unchanged frozen public audit() API",
+      "started_utc": "2026-10-31T05:49:32.730911+00:00",
+      "preflight_available_physical_bytes": 10642640896,
+      "required_free_physical_bytes": 7516192768,
+      "memory_limit": {
+        "bytes": 4294967296,
+        "kind": "Windows Job process commit limit",
+        "enforced": true
+      },
+      "affinity": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "rows_before": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 3436544
+      },
+      "operational_cap_change": {
+        "previous_bytes": 3221225472,
+        "new_bytes": 4294967296,
+        "reason": "explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged"
+      },
+      "public_api": {
+        "pool": "C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet",
+        "catalog": "C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet",
+        "output": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+        "batch_size": 2048,
+        "max_length": 64,
+        "budget_minutes": 2
+      },
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-21.log",
+      "status": "complete",
+      "rows_after": {
+        "tbc": 3528804,
+        "tbcb": 3528804,
+        "tbcd": 3528804
+      },
+      "reported_invocation_wall_seconds": 37.945010399998864,
+      "summary_sha256": "8c10e808049d3643d5a59416d2640a175c549c32d4a1af19dc1b60a3eb291b22",
+      "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+      "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+      "ended_utc": "2026-10-31T05:50:15.204880+00:00",
+      "wrapper_wall_seconds": 42.47387549999985,
+      "cpu_seconds": 66.390625,
+      "memory": {
+        "working_set_bytes": 1985028096,
+        "peak_working_set_bytes": 2277720064,
+        "private_commit_bytes": 2606534656,
+        "peak_commit_bytes": 2961887232
+      },
+      "log_sha256": "db8fbcb36bb252eff24d183f6707f4a93ea445c7dc026baf605b456d829a5448",
+      "worker_active": false
+    }
+  ],
+  "compute": {
+    "reported_audit_wall_seconds_sum": 2982.8421844000077,
+    "owned_wrapper_wall_seconds_sum": 1741.6428723999998,
+    "owned_process_cpu_seconds_sum": 2923.15625,
+    "scope": "Reported audit durations exclude some startup and overlap wrapper durations; do not add the two. Historical wrapper/CPU totals were not recorded. Resource waits excluded; concurrent GPU work is separate."
+  },
+  "peak_commit_bytes": 3220819968,
+  "peak_working_set_bytes": 2464903168,
+  "operational_cap_change": {
+    "initial_bytes": 3221225472,
+    "authorized_bytes_from_block14": 4294967296,
+    "minimum_free_physical_bytes_from_block14": 7516192768,
+    "reason": "Observed description-phase peak3220819968 bytes was405504 bytes below old3GiB cap; root authorized bounded4GiB without changing scientific recipe."
+  },
+  "limits": [
+    "All statistics are candidate-pair weighted over the train pool, not unique products or equal-weight queries.",
+    "No percentiles or cap32/cap128 truncation rates were recorded by the frozen audit.",
+    "Unpadded input-ID/tokenizer evidence only; not model efficacy, teacher ModernBERT tokens, GPU work, measured training memory or test-label access."
+  ],
+  "identity": "1810363036ab467b79ab99a14e1dc46ea6905f092f8138f46656ae97651621fd"
+}

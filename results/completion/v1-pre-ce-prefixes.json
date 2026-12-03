@@ -1,0 +1,88 @@
+{
+  "format": "esci-v1-pre-ce-prefix-readiness-v1",
+  "status": "complete",
+  "scope": "six exact full-dev preCE prefixes only; no student scores, quality or latency measured",
+  "parents_sha256": "74f28b392b9c8c3e59102b52a29424dda547ddf4221a354fbb9f4e5b280c8f22",
+  "prefix_source_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+  "wrapper_sha256": "5b8921ebceacec7c3f82ed55772b1aecb2a2c527b6022257e62f83af506899f3",
+  "cap": {
+    "bytes": 3221225472,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "prefixes": [
+    {
+      "upstream": "ltr",
+      "k": 10,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+      "identity": "94cfcf33a610369519d1092b4ed8d05c71fd801aa7614d86c99a7fdf5af1f0e6",
+      "pairs_sha256": "fc0c77da309cabad32c962c3106b8d71ba8c741230cce0f4f02ea2a307ba9132",
+      "manifest_sha256": "e62fb61cd7c67b6503f33b4de806f068c26804635331299b2854453ceb4b8d4c",
+      "n_pairs": 40680,
+      "n_queries": 4068
+    },
+    {
+      "upstream": "ltr",
+      "k": 20,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+      "identity": "502d4da8a2246a556e02e494dc404000624e1b7e4164d78fb6dd79399f71e381",
+      "pairs_sha256": "bcbe642cf03de80abfe6e1e8180be4664a7eb040b77b7021839398ef59d8fe2e",
+      "manifest_sha256": "a258a38ad8ff05769132b9b3d4eff52f4cc2d12d95c32631927dc5dac58a2f96",
+      "n_pairs": 81360,
+      "n_queries": 4068
+    },
+    {
+      "upstream": "ltr",
+      "k": 50,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+      "identity": "9f9387cdc3c436e2c95847dbbc31f5dcf600b98e9d9944a537d067541d4e175c",
+      "pairs_sha256": "fd9f24d8bff6ee479819edb9892c57819463c866b11d50cfcd5b7beabbecafda",
+      "manifest_sha256": "43c45e7bb4e6678ca3dc93f1d0da9509ccfd2f941cb32176225ea08faabca1a5",
+      "n_pairs": 203400,
+      "n_queries": 4068
+    },
+    {
+      "upstream": "no_ltr",
+      "k": 10,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+      "identity": "650457cbb5da134e88f1cd98c68595606dfc5cd2662f5b988c06d6d3839aed19",
+      "pairs_sha256": "d1afaf57b163dd4e9428c2c17baed50cf9c74e383f010e178c38b439987c59cd",
+      "manifest_sha256": "2e50941f3f5739fb8a1437335fb2c9f72930a273d85c4fa7f45ede9bff8c221f",
+      "n_pairs": 40680,
+      "n_queries": 4068
+    },
+    {
+      "upstream": "no_ltr",
+      "k": 20,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+      "identity": "1abac01b70d266b3ae47c109ae235cc891bebca069eeb8c75824d2a0b4d6551a",
+      "pairs_sha256": "4e33a45b519ec039ec03b4aab6ef16f334560cfe9f07aab698434c489a13ac70",
+      "manifest_sha256": "b11554530d6e834c16edc85d4ccd9bfb3bb5c4f93cf464e932dd34b4ea1f474b",
+      "n_pairs": 81360,
+      "n_queries": 4068
+    },
+    {
+      "upstream": "no_ltr",
+      "k": 50,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+      "identity": "28a649504838bd65960b6c1ed1d1b22bd4271c855952e73d1b67b64573fa2adf",
+      "pairs_sha256": "faa2f133c1b1c5eae3b1f041b82fdc0b5c4ae3cb9dc8dcfe1b58d76aa04fd2ea",
+      "manifest_sha256": "d3e66e90d54ba1f32272d8dd9201141869c5f853361e635feb9af8ae390a9d2d",
+      "n_pairs": 203400,
+      "n_queries": 4068
+    }
+  ],
+  "wall_seconds": 9.785378699998546,
+  "memory": {
+    "working_set_bytes": 508907520,
+    "peak_working_set_bytes": 533164032,
+    "private_commit_bytes": 592109568,
+    "peak_commit_bytes": 619122688
+  }
+}

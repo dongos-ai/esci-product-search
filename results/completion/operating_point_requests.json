@@ -1,0 +1,1034 @@
+{
+  "format": "esci-operating-point-request-sample-v1",
+  "split": "dev",
+  "population_queries": 4068,
+  "selection": "numpy.default_rng(0).permutation of ascending query_id unique dev queries; first256, without replacement; generated before canonical augmented student dev scores",
+  "warmup": 10,
+  "repeats": 1,
+  "requests": [
+    {
+      "query_id": 108069,
+      "query": "vegan satchel jorunal"
+    },
+    {
+      "query_id": 56010,
+      "query": "jim shore christmas"
+    },
+    {
+      "query_id": 47370,
+      "query": "green stretch cord"
+    },
+    {
+      "query_id": 114725,
+      "query": "yamaha vstar 650 rear fender"
+    },
+    {
+      "query_id": 68378,
+      "query": "metal disc"
+    },
+    {
+      "query_id": 78070,
+      "query": "pathfinder figures"
+    },
+    {
+      "query_id": 91146,
+      "query": "screen protector 7"
+    },
+    {
+      "query_id": 101102,
+      "query": "teapot with tray"
+    },
+    {
+      "query_id": 70101,
+      "query": "moderm chic key chain ring"
+    },
+    {
+      "query_id": 41458,
+      "query": "floral table linens 34\""
+    },
+    {
+      "query_id": 66947,
+      "query": "megaesophagus dog"
+    },
+    {
+      "query_id": 70837,
+      "query": "motionwear leotard girls"
+    },
+    {
+      "query_id": 24480,
+      "query": "cervical peanut"
+    },
+    {
+      "query_id": 94640,
+      "query": "small ceiling spotlightwith plug"
+    },
+    {
+      "query_id": 94341,
+      "query": "sleeve case for children kindle fire"
+    },
+    {
+      "query_id": 62980,
+      "query": "little nightmares t shirt"
+    },
+    {
+      "query_id": 80269,
+      "query": "pink mossy oak seat covers"
+    },
+    {
+      "query_id": 77271,
+      "query": "paintrate"
+    },
+    {
+      "query_id": 20455,
+      "query": "bulgari blue perfumes for women"
+    },
+    {
+      "query_id": 109154,
+      "query": "vomit and diarrhea clean up kit"
+    },
+    {
+      "query_id": 97597,
+      "query": "star jeans"
+    },
+    {
+      "query_id": 93284,
+      "query": "silicone measuring cups for epoxy resin"
+    },
+    {
+      "query_id": 522,
+      "query": "05 colorado seats not covers"
+    },
+    {
+      "query_id": 49413,
+      "query": "hash browns frozen patties"
+    },
+    {
+      "query_id": 59811,
+      "query": "landwave ramp"
+    },
+    {
+      "query_id": 115552,
+      "query": "zebco bite alert"
+    },
+    {
+      "query_id": 73110,
+      "query": "new balance women w880wt9"
+    },
+    {
+      "query_id": 91037,
+      "query": "scooter for kids ages 6-12"
+    },
+    {
+      "query_id": 50909,
+      "query": "hollywood sweetheart gelish nail polish"
+    },
+    {
+      "query_id": 35658,
+      "query": "drum cases for roland td 50"
+    },
+    {
+      "query_id": 91270,
+      "query": "sds max rotary hammer"
+    },
+    {
+      "query_id": 3713,
+      "query": "33 in refrigerator"
+    },
+    {
+      "query_id": 26835,
+      "query": "clever yoga mats"
+    },
+    {
+      "query_id": 19608,
+      "query": "breakfast at tiffanys party supplies"
+    },
+    {
+      "query_id": 48159,
+      "query": "gypsy costume women"
+    },
+    {
+      "query_id": 79795,
+      "query": "picture frames simple 4x6 to design yourself solid wood"
+    },
+    {
+      "query_id": 24724,
+      "query": "champion sweater short for men"
+    },
+    {
+      "query_id": 54239,
+      "query": "iphone 7 headphones"
+    },
+    {
+      "query_id": 109661,
+      "query": "waltons complete series"
+    },
+    {
+      "query_id": 63063,
+      "query": "liverpool fc"
+    },
+    {
+      "query_id": 7220,
+      "query": "aieyezo blue light glasses flexible"
+    },
+    {
+      "query_id": 48448,
+      "query": "hairobics"
+    },
+    {
+      "query_id": 1001,
+      "query": "1.5 quart stainless steel pot without rivets"
+    },
+    {
+      "query_id": 37051,
+      "query": "electric fence"
+    },
+    {
+      "query_id": 50124,
+      "query": "hello charlie book"
+    },
+    {
+      "query_id": 83557,
+      "query": "producer desk"
+    },
+    {
+      "query_id": 8800,
+      "query": "american girl doll matching outfit"
+    },
+    {
+      "query_id": 93142,
+      "query": "sierra circular skill"
+    },
+    {
+      "query_id": 25148,
+      "query": "checker flag face mask"
+    },
+    {
+      "query_id": 100006,
+      "query": "systane balance eye drops for dry eyes"
+    },
+    {
+      "query_id": 57868,
+      "query": "kids ipad mini 1st gen"
+    },
+    {
+      "query_id": 110828,
+      "query": "wheels for 15 chevy cruz"
+    },
+    {
+      "query_id": 50544,
+      "query": "high temperature porcelain repair"
+    },
+    {
+      "query_id": 56057,
+      "query": "jo koy signed book"
+    },
+    {
+      "query_id": 77387,
+      "query": "pampers swaddlers overnight diapers"
+    },
+    {
+      "query_id": 45279,
+      "query": "gifts for phd graduate"
+    },
+    {
+      "query_id": 76743,
+      "query": "outlander accessories"
+    },
+    {
+      "query_id": 91356,
+      "query": "sear burner"
+    },
+    {
+      "query_id": 20791,
+      "query": "business shoes for women"
+    },
+    {
+      "query_id": 88990,
+      "query": "rubbermaid storage containers without lids"
+    },
+    {
+      "query_id": 4795,
+      "query": "5v white led"
+    },
+    {
+      "query_id": 63285,
+      "query": "logitech 703 wireless mouse"
+    },
+    {
+      "query_id": 3525,
+      "query": "3/32 stainless steel wire rope"
+    },
+    {
+      "query_id": 47577,
+      "query": "grilling utensils"
+    },
+    {
+      "query_id": 112361,
+      "query": "wolf jacket hoodie"
+    },
+    {
+      "query_id": 75468,
+      "query": "olixar ultra-thin iphone xr case"
+    },
+    {
+      "query_id": 68600,
+      "query": "mi projector"
+    },
+    {
+      "query_id": 84234,
+      "query": "puma high tops"
+    },
+    {
+      "query_id": 105123,
+      "query": "treat basket halloween ballet"
+    },
+    {
+      "query_id": 360,
+      "query": ".68 paintballs not reusable"
+    },
+    {
+      "query_id": 33856,
+      "query": "disneyparks"
+    },
+    {
+      "query_id": 103499,
+      "query": "toad"
+    },
+    {
+      "query_id": 50888,
+      "query": "holley dominator"
+    },
+    {
+      "query_id": 72878,
+      "query": "nerf guns good and small"
+    },
+    {
+      "query_id": 101883,
+      "query": "the brother's war"
+    },
+    {
+      "query_id": 12018,
+      "query": "baby heartbeat monitor pregnancy"
+    },
+    {
+      "query_id": 97438,
+      "query": "stainless steel kerigue coffee maker"
+    },
+    {
+      "query_id": 88053,
+      "query": "rock graphic tee"
+    },
+    {
+      "query_id": 59458,
+      "query": "lace front t"
+    },
+    {
+      "query_id": 95789,
+      "query": "softpick"
+    },
+    {
+      "query_id": 52654,
+      "query": "icebreaker sprite sports bra"
+    },
+    {
+      "query_id": 105779,
+      "query": "turmeric without curcumin"
+    },
+    {
+      "query_id": 32039,
+      "query": "decorative books under $15"
+    },
+    {
+      "query_id": 47740,
+      "query": "gstring for women"
+    },
+    {
+      "query_id": 114758,
+      "query": "yankees shorts"
+    },
+    {
+      "query_id": 108533,
+      "query": "victoria secret lunch bag"
+    },
+    {
+      "query_id": 36533,
+      "query": "eaton type ch 50 amp breaker"
+    },
+    {
+      "query_id": 71312,
+      "query": "msi meg x570 godlike"
+    },
+    {
+      "query_id": 57113,
+      "query": "kbar bk7"
+    },
+    {
+      "query_id": 19314,
+      "query": "boys wallets for teens"
+    },
+    {
+      "query_id": 51212,
+      "query": "hoodie hat"
+    },
+    {
+      "query_id": 12224,
+      "query": "baby swimmies"
+    },
+    {
+      "query_id": 46,
+      "query": "#9x5\" wood screws"
+    },
+    {
+      "query_id": 67625,
+      "query": "mens goggles"
+    },
+    {
+      "query_id": 33508,
+      "query": "disc printer inkjet"
+    },
+    {
+      "query_id": 84479,
+      "query": "purell hand sanitizer travel size"
+    },
+    {
+      "query_id": 73291,
+      "query": "nfl costu"
+    },
+    {
+      "query_id": 41680,
+      "query": "fnaf 1lego"
+    },
+    {
+      "query_id": 109174,
+      "query": "vortex funnel"
+    },
+    {
+      "query_id": 102694,
+      "query": "thin cervical neck brace"
+    },
+    {
+      "query_id": 50698,
+      "query": "hippie gifts"
+    },
+    {
+      "query_id": 26723,
+      "query": "clear green cup"
+    },
+    {
+      "query_id": 111727,
+      "query": "willow tree birthday boy"
+    },
+    {
+      "query_id": 112798,
+      "query": "womens 1/4 zip pullover"
+    },
+    {
+      "query_id": 13917,
+      "query": "battery holder"
+    },
+    {
+      "query_id": 94808,
+      "query": "small mini rope basket hanging plants"
+    },
+    {
+      "query_id": 100346,
+      "query": "tactical kids jacket"
+    },
+    {
+      "query_id": 24950,
+      "query": "charge car battery from the inside of car"
+    },
+    {
+      "query_id": 58892,
+      "query": "knit women white socks"
+    },
+    {
+      "query_id": 18510,
+      "query": "boot swimsuit"
+    },
+    {
+      "query_id": 58752,
+      "query": "klein allen wrench set"
+    },
+    {
+      "query_id": 101819,
+      "query": "the atomic bear"
+    },
+    {
+      "query_id": 83491,
+      "query": "pro armor bluetooth speaker"
+    },
+    {
+      "query_id": 717,
+      "query": "1 day shipping fidgets not from china"
+    },
+    {
+      "query_id": 54222,
+      "query": "iphone 7 case lv"
+    },
+    {
+      "query_id": 74875,
+      "query": "ny sweatshirt women"
+    },
+    {
+      "query_id": 60003,
+      "query": "large bobbie pins"
+    },
+    {
+      "query_id": 14149,
+      "query": "beach buggy"
+    },
+    {
+      "query_id": 249,
+      "query": ", rotating extended fans not a ceiling fan"
+    },
+    {
+      "query_id": 14849,
+      "query": "bellzi shark"
+    },
+    {
+      "query_id": 32869,
+      "query": "dewrinkler spray"
+    },
+    {
+      "query_id": 38571,
+      "query": "ewheels 3 wheel scooter"
+    },
+    {
+      "query_id": 17457,
+      "query": "blue rubber boots"
+    },
+    {
+      "query_id": 11425,
+      "query": "avenger costumes for women"
+    },
+    {
+      "query_id": 114738,
+      "query": "yandere uniform halloween"
+    },
+    {
+      "query_id": 834,
+      "query": "1 mtb stem"
+    },
+    {
+      "query_id": 29857,
+      "query": "cranberry gummies"
+    },
+    {
+      "query_id": 3808,
+      "query": "36x72 shower glass panel"
+    },
+    {
+      "query_id": 65353,
+      "query": "man from high castle"
+    },
+    {
+      "query_id": 80610,
+      "query": "pixel 3 case design silicone"
+    },
+    {
+      "query_id": 99990,
+      "query": "synthroid"
+    },
+    {
+      "query_id": 72528,
+      "query": "navy color king coverlets and quilts"
+    },
+    {
+      "query_id": 33714,
+      "query": "dishwasher machine"
+    },
+    {
+      "query_id": 7884,
+      "query": "alexa devices"
+    },
+    {
+      "query_id": 3075,
+      "query": "25 gage needles pack 15"
+    },
+    {
+      "query_id": 114831,
+      "query": "yellow butterfly car charm"
+    },
+    {
+      "query_id": 14843,
+      "query": "belly sling for back pain"
+    },
+    {
+      "query_id": 98,
+      "query": "$40 bean bag chair for adults with bean not included"
+    },
+    {
+      "query_id": 2934,
+      "query": "220v gfci plug"
+    },
+    {
+      "query_id": 112397,
+      "query": "woman plus size cut up shirts"
+    },
+    {
+      "query_id": 107751,
+      "query": "valentus slim roast weight loss coffee optimum"
+    },
+    {
+      "query_id": 77789,
+      "query": "parachute pants for women"
+    },
+    {
+      "query_id": 42420,
+      "query": "frankie and grace season 2"
+    },
+    {
+      "query_id": 29672,
+      "query": "cow boy is not a cowboy"
+    },
+    {
+      "query_id": 55889,
+      "query": "jet ski"
+    },
+    {
+      "query_id": 82865,
+      "query": "power ranger gun"
+    },
+    {
+      "query_id": 3022,
+      "query": "24 volt solar panels"
+    },
+    {
+      "query_id": 104746,
+      "query": "traffic cones 12 inch"
+    },
+    {
+      "query_id": 53727,
+      "query": "iohone x case with card slot and q charge"
+    },
+    {
+      "query_id": 75552,
+      "query": "omg lol dolls"
+    },
+    {
+      "query_id": 35138,
+      "query": "dr brown glass bottles"
+    },
+    {
+      "query_id": 14649,
+      "query": "beef chili without beans"
+    },
+    {
+      "query_id": 13889,
+      "query": "batteries for xbox one controller"
+    },
+    {
+      "query_id": 81860,
+      "query": "polarized sunglasses for men"
+    },
+    {
+      "query_id": 27146,
+      "query": "co2 gun"
+    },
+    {
+      "query_id": 80792,
+      "query": "plain"
+    },
+    {
+      "query_id": 5296,
+      "query": "8 speed hand blender"
+    },
+    {
+      "query_id": 61479,
+      "query": "lennox mini split"
+    },
+    {
+      "query_id": 8584,
+      "query": "amazon music app for pc windows 10"
+    },
+    {
+      "query_id": 56973,
+      "query": "karen russell books"
+    },
+    {
+      "query_id": 36198,
+      "query": "dysney doodle cotton"
+    },
+    {
+      "query_id": 26599,
+      "query": "classroom desks for preschool"
+    },
+    {
+      "query_id": 87057,
+      "query": "ren leather whip"
+    },
+    {
+      "query_id": 110287,
+      "query": "wd nas 2 bay"
+    },
+    {
+      "query_id": 106611,
+      "query": "under armour exercise short for boys"
+    },
+    {
+      "query_id": 48400,
+      "query": "hair scissors"
+    },
+    {
+      "query_id": 36378,
+      "query": "earbuds apple"
+    },
+    {
+      "query_id": 59329,
+      "query": "la dolce vita classic italian biscotti"
+    },
+    {
+      "query_id": 68684,
+      "query": "michael-scott earle"
+    },
+    {
+      "query_id": 3918,
+      "query": "3lb dumbellsweights"
+    },
+    {
+      "query_id": 102663,
+      "query": "thick sterling silver hoop earrings"
+    },
+    {
+      "query_id": 72739,
+      "query": "nefore and afyer tarot"
+    },
+    {
+      "query_id": 30942,
+      "query": "custom wine and beer glass"
+    },
+    {
+      "query_id": 93529,
+      "query": "silver knit pointed tie"
+    },
+    {
+      "query_id": 58633,
+      "query": "kitchen soap dispenser with sponge holder"
+    },
+    {
+      "query_id": 106752,
+      "query": "underwwear for girls"
+    },
+    {
+      "query_id": 10687,
+      "query": "asics women running shorts purple"
+    },
+    {
+      "query_id": 85808,
+      "query": "razer speakers"
+    },
+    {
+      "query_id": 11034,
+      "query": "atv"
+    },
+    {
+      "query_id": 63793,
+      "query": "loui vuitton"
+    },
+    {
+      "query_id": 76880,
+      "query": "overhead headphone wired"
+    },
+    {
+      "query_id": 10565,
+      "query": "artificial plants indoor large"
+    },
+    {
+      "query_id": 20031,
+      "query": "brown bathroom set"
+    },
+    {
+      "query_id": 97820,
+      "query": "stay put toddler plate"
+    },
+    {
+      "query_id": 92817,
+      "query": "short curtain rod"
+    },
+    {
+      "query_id": 85330,
+      "query": "rahua shampoo and conditioner"
+    },
+    {
+      "query_id": 69079,
+      "query": "military back packs field line"
+    },
+    {
+      "query_id": 86718,
+      "query": "refurbished iphone x"
+    },
+    {
+      "query_id": 13611,
+      "query": "bath drops for toddlers non toxic"
+    },
+    {
+      "query_id": 22557,
+      "query": "canvas wall art sayings for kids"
+    },
+    {
+      "query_id": 71283,
+      "query": "msa large hard hat liner"
+    },
+    {
+      "query_id": 102462,
+      "query": "the unfinished swan"
+    },
+    {
+      "query_id": 31103,
+      "query": "cute womens underwear"
+    },
+    {
+      "query_id": 96358,
+      "query": "south shore espresso changing table"
+    },
+    {
+      "query_id": 91699,
+      "query": "send gift card by mail"
+    },
+    {
+      "query_id": 89140,
+      "query": "runner"
+    },
+    {
+      "query_id": 3620,
+      "query": "300 win mag muzzle brake"
+    },
+    {
+      "query_id": 4897,
+      "query": "6 pin mini din plug"
+    },
+    {
+      "query_id": 1979,
+      "query": "12v c7 led light string"
+    },
+    {
+      "query_id": 114994,
+      "query": "yintatech"
+    },
+    {
+      "query_id": 113482,
+      "query": "wood bed rails for queen bed with hooks"
+    },
+    {
+      "query_id": 74639,
+      "query": "nudred sponges"
+    },
+    {
+      "query_id": 88023,
+      "query": "robots for boys 6-12"
+    },
+    {
+      "query_id": 71582,
+      "query": "multivitamin without vitamin k"
+    },
+    {
+      "query_id": 98229,
+      "query": "stocking stuffers for women"
+    },
+    {
+      "query_id": 7529,
+      "query": "airpod without charging case"
+    },
+    {
+      "query_id": 13965,
+      "query": "battery terminals toyota"
+    },
+    {
+      "query_id": 88995,
+      "query": "rubble lunch box"
+    },
+    {
+      "query_id": 58027,
+      "query": "kids swany gloves"
+    },
+    {
+      "query_id": 55397,
+      "query": "jambu woman blossoms encore flat woman sandals"
+    },
+    {
+      "query_id": 70781,
+      "query": "mother and baby products"
+    },
+    {
+      "query_id": 52567,
+      "query": "ibuki mioda wig without horns"
+    },
+    {
+      "query_id": 9700,
+      "query": "apple headphones"
+    },
+    {
+      "query_id": 99620,
+      "query": "swaggear"
+    },
+    {
+      "query_id": 89259,
+      "query": "rustic picture frames 12x16"
+    },
+    {
+      "query_id": 83556,
+      "query": "produce scale decore"
+    },
+    {
+      "query_id": 18998,
+      "query": "bowling pins regulation"
+    },
+    {
+      "query_id": 15950,
+      "query": "bio wipes for camping"
+    },
+    {
+      "query_id": 90877,
+      "query": "scentsy warmer"
+    },
+    {
+      "query_id": 1761,
+      "query": "116pc stoneware dinnerware set without cups"
+    },
+    {
+      "query_id": 57513,
+      "query": "keyless deadbolt"
+    },
+    {
+      "query_id": 100002,
+      "query": "syrinx high waisted leggings"
+    },
+    {
+      "query_id": 36237,
+      "query": "dyson slimhepa filter"
+    },
+    {
+      "query_id": 114875,
+      "query": "yellow light for new born"
+    },
+    {
+      "query_id": 25110,
+      "query": "cheap sexy lingerie for women under 5 dollars"
+    },
+    {
+      "query_id": 104026,
+      "query": "toms clemente slip on women"
+    },
+    {
+      "query_id": 93294,
+      "query": "silicone number molds"
+    },
+    {
+      "query_id": 73122,
+      "query": "new crocs"
+    },
+    {
+      "query_id": 103840,
+      "query": "toffee nut syrup"
+    },
+    {
+      "query_id": 66182,
+      "query": "mason jar sealer"
+    },
+    {
+      "query_id": 21605,
+      "query": "calimag"
+    },
+    {
+      "query_id": 79316,
+      "query": "petite hats for women"
+    },
+    {
+      "query_id": 69189,
+      "query": "milwaukee m18 angle grinder"
+    },
+    {
+      "query_id": 68744,
+      "query": "mickey rapkin"
+    },
+    {
+      "query_id": 106563,
+      "query": "unbroken by laura hillenbrand"
+    },
+    {
+      "query_id": 36101,
+      "query": "dvd player without hdmi"
+    },
+    {
+      "query_id": 19760,
+      "query": "bridal shower food decorations"
+    },
+    {
+      "query_id": 101826,
+      "query": "the balm cosmetic"
+    },
+    {
+      "query_id": 391,
+      "query": "/ wash cold with like do not dry remove prom"
+    },
+    {
+      "query_id": 75756,
+      "query": "onn tablet 7 inch case"
+    },
+    {
+      "query_id": 625,
+      "query": "1 1/2 year old girl toys"
+    },
+    {
+      "query_id": 113841,
+      "query": "work without walls"
+    },
+    {
+      "query_id": 105871,
+      "query": "tv 100 inch"
+    },
+    {
+      "query_id": 68479,
+      "query": "metallica black album box set"
+    },
+    {
+      "query_id": 108982,
+      "query": "vitamins without zinc"
+    },
+    {
+      "query_id": 87657,
+      "query": "right air pos"
+    },
+    {
+      "query_id": 38828,
+      "query": "extra large work bags for women"
+    },
+    {
+      "query_id": 6063,
+      "query": "abdl school girl"
+    },
+    {
+      "query_id": 79341,
+      "query": "petsability joint"
+    },
+    {
+      "query_id": 41125,
+      "query": "flat screen tv"
+    },
+    {
+      "query_id": 81675,
+      "query": "pocket squares for men"
+    },
+    {
+      "query_id": 77629,
+      "query": "paparika"
+    },
+    {
+      "query_id": 26169,
+      "query": "chuck"
+    },
+    {
+      "query_id": 40075,
+      "query": "fgci deep pour epoxy resin"
+    },
+    {
+      "query_id": 70525,
+      "query": "montana canvas tent"
+    },
+    {
+      "query_id": 74016,
+      "query": "nk pure lip oil"
+    }
+  ]
+}

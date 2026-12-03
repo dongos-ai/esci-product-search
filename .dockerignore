@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!uv.lock
+!src/
+!src/**
+!deploy/
+!deploy/requirements-cpu.txt
+!deploy/runtime-lock.json
+!deploy/base-image.json
+!deploy/runtime.py
+!deploy/healthcheck.py
+**/__pycache__/
+**/*.pyc
+**/*.pyo

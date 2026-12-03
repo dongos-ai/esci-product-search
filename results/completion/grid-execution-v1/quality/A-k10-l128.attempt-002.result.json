@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+  "proof_sha256": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+  "score_tag": "operating-grid-x7b47b796c60af9e0eb18",
+  "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f",
+  "runs": {
+    "fp32": {
+      "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b10-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "sha256": "f5e1d5b423e5b3a3c05b34d56f7cb17c05d00182f93821bebdb351261b3bcbcc",
+      "sidecar_sha256": "757995121281bd8b8eaf4693a441a74c1c54d817d5f38f8bb60b7c15ed4be857",
+      "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+      "proof_sha256": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+      "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+    },
+    "int8": {
+      "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b10-int8-operating-grid-x7b47b796c60af9e0eb18",
+      "sha256": "4c741b3390952598b40e5e23423c4283140894accf05e0f27d7b4c2c276c0e35",
+      "sidecar_sha256": "5403e347a59c2ab49c89b8033115ff189950b0fcc116185b10189a64c4ea3abb",
+      "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+      "proof_sha256": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+      "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+    }
+  }
+}

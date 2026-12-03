@@ -1,0 +1,65 @@
+{
+  "format": "esci-public-retriever-evaluation-receipt-v1",
+  "status": "complete",
+  "scope": "Nine registered retrievers and full-catalog embeddings completed. The original CPU controller verified all 60 follow-up stages, including selection of mined seed 2, dense and hybrid train/dev/test predictions, and the selected local encoder package. The selected ONNX encoder passed numeric parity and the registered ANN gate at efSearch 500. Train-B chose seed 3 by the fixed A/dev median rule, and the serving fusion receipt binds the selected index, query package, and ranker.",
+  "prerequisites_passed": true,
+  "source_hashes": {
+    "results/completion/recovery-20261031/all9-retriever-GPU-completion-20261101T2218Z.json": "b43e0d029667468a5acd61c2dd9a5803e9b38f274bfa6bffb2d42ebebbfd4821",
+    "results/completion/recovery-20261031/learned-cpu-original-20261117T150629Z/controller-progress.json": "23bd09918c8c1538acc1f610bcad5490bd3469a809eb2dfe3bb61deadddb55ef",
+    "results/completion/recovery-20261031/learned-cpu-original-20261117T150629Z/terminal.json": "f96811395639e244a1932e00b01b237a72bf051224bd88aa34eade9a4fac879d",
+    "results/completion/retriever-cpu-20261116/source-closure.json": "2a53fc0d1d94d206c6fac59f20098af201b4021a0516c3be058addef02904f5f",
+    "results/retriever_finetuned_selection.json": "0f1e474a5761ef0c10ae5497dcfe4fd021b080463b1edccdf1f7a5dbf11c0092",
+    "results/completion/query-onnx-mined-s2-22d20f3e7faad9bf-parity.json": "43898aa969d95c71877b4e0d7b7d1c066cab5c486496438cc2aa75c25e7dc012",
+    "results/completion/query-onnx-mined-s2-22d20f3e7faad9bf-ann.json": "6a7f9eeac98e2aeae6971cb443485c416a77db73accc12bc8ae7b7a2fe1ef149",
+    "results/completion/train-b-median-mined-s2-22d20f3e7faad9bf.json": "47ef294877c19c59d8ff2ecc121e3483ec0eea6a34db79e04af18423002a806a",
+    "results/completion/v2-learned-fusion-mined-s2-22d20f3e7faad9bf.json": "fe60e4460893570a9082c365e0078ea5a9f85f2d7eb86b74d2ac9b19ed193550",
+    "results/completion/retriever-cpu-20261116/receipts/select.json": "4ae351eab30d3446fb2267f102d4580ce091351959a44dc88500d83b7fd61804",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-index.json": "00ea0c201f210a9f34351c4001c3ed018659b38509666f12f78956d744d4f7ac",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-calibrate.json": "89e9e330c974afc4997ed8467bfc4996d05a750be0229a30e2669ed2a97e0c8c",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-retrieve.json": "ad3e2c63e8d4bc06525e5888a63c2eaaa9536b9c072faec0b11d79a7bf173363",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-fuse.json": "41f746060d8a2232a248994d9d0c39c4423ce45319b94a5cb9aeb59561ed3563",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-verify.json": "339ebe19075f90a49944784dbcf8efdc1ba03cbd0912b4518cd2bcd77bfe5b14",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-retrieve-train.json": "13af728a97382255f2bf0bfb508e244f1f000c5f10d5cb86c2e9360210f76781",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-fuse-train.json": "eb58b60eedbe571f0d9acfee3deeca43dff0440d7f4938281d69645d27f97acf",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-retrieve-test.json": "42cae5f0b2a6a70b9e0c10be33e345a51f80eccc0a82846db06a0ffab7bee733",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-fuse-test.json": "ffc7960be730cb4ffc49eff2e56c0f61947081b3d612237703354b942f3d603e",
+    "results/completion/retriever-cpu-20261116/receipts/mined-s2-package.json": "9ce28d401ec0b4ae8e3eeb7fc234611fbbd2585435453487d28d4f6d045b9d76"
+  },
+  "verified_utc": "2026-11-17T16:04:55.223107+00:00",
+  "counts": {
+    "retriever_fits": 9,
+    "catalog_embeddings": 9,
+    "verified_dev_reports": 9,
+    "cpu_stages_complete": 60,
+    "cpu_stages_planned": 60,
+    "train_b_fit_seeds": 3
+  },
+  "selected": {
+    "arm": "mined",
+    "seed": 2,
+    "checkpoint_identity": "22d20f3e7faad9bfcbbb8738f549fde2c4bc505eb548b5c77f120f85ad88a131",
+    "index_id": "dcf2071493ac54c556bacb8ce2d919d1599527d247f49c906cbf6fb5030fddbc",
+    "selection_identity": "2d34856a7755d0418d40588eb864f160dcfb80e3a3fe082585459225c26b62c9",
+    "dense_system": "B-trained-dense-mined-s2-22d20f3e7faad9bf",
+    "hybrid_system": "B-trained-hybrid-mined-s2-22d20f3e7faad9bf",
+    "ef_search": 500,
+    "hf_query_package_identity": "918eae8a2e5fd81cc554268ead45c73f498d1274b678d6afef7d6f293372e74c",
+    "onnx_query_package_identity": "f52c761542c96fb5c6aeefbbd38eb33eb1352a08c4a4cce14e65539587a454e4",
+    "train_b_pool_identity": "ce343cba2671764dda2b233f854ab04e7294ba8810641ec9248047f32e043a60",
+    "train_b_median_seed": 3
+  },
+  "ann": {
+    "registered_query_count": 256,
+    "k": 500,
+    "mean_recall_at_paired_ef_search": 0.9618984374999999,
+    "minimum_mean_recall": 0.95,
+    "paired_ef_search": 500
+  },
+  "cpu_receipt_set": {
+    "path": "results/completion/retriever-cpu-20261116/receipts",
+    "source_closure_identity": "366ff89890e3760a354f3a45e7e680388fd253ecf55034f042d751b4891c1f72",
+    "sha256_of_task_to_raw_receipt_sha256_map": "d798b2cc237b3de7047e11d2ae3d19df15313aac706a078f316d40a87e2f40e3",
+    "receipt_count": 60
+  },
+  "verification": "This draft independently checked all 60 stage receipt JSON identities, task coverage, closed CPU completion, and byte pins and lineage for the selected Train-B, ONNX parity, ANN and fusion reports. Numerical and full asset checks are from their original producers. No weights, prediction Parquet, or test judgments were opened for this draft."
+}

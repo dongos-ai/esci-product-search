@@ -1,0 +1,85 @@
+{
+  "scope": "one existing CPU-only frozen scorer block; no GPU/no test-label evaluation",
+  "started_utc": "2026-10-31T04:43:10.719868+00:00",
+  "argv": [
+    "student",
+    "score",
+    "--variant",
+    "label",
+    "--seed",
+    "1",
+    "--experiment",
+    "original-hybrid-aug",
+    "--splits",
+    "dev,test",
+    "--batch-size",
+    "20",
+    "--threads",
+    "2",
+    "--max-minutes",
+    "8"
+  ],
+  "memory_limit": {
+    "bytes": 3221225472,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "NUMEXPR_NUM_THREADS": "2",
+    "POLARS_MAX_THREADS": "2",
+    "NUMBA_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+  },
+  "training_fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+  "student_source_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+  "runtime_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.21.0",
+    "numpy": "2.5.4",
+    "polars": "2.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "cache_before": {
+    "dev": {
+      "completed_pairs": 0,
+      "completed_queries": 0
+    },
+    "test": {
+      "completed_pairs": 0,
+      "completed_queries": 0
+    }
+  },
+  "cli_returncode": 0,
+  "wall_seconds": 480.60974010000064,
+  "cpu_seconds": 934.84375,
+  "memory": {
+    "working_set_bytes": 861446144,
+    "peak_working_set_bytes": 1586745344,
+    "private_commit_bytes": 1524264960,
+    "peak_commit_bytes": 2208903168
+  },
+  "ended_utc": "2026-10-31T04:51:11.329723+00:00",
+  "cache_after": {
+    "dev": {
+      "completed_pairs": 51671,
+      "completed_queries": 2509
+    },
+    "test": {
+      "completed_pairs": 0,
+      "completed_queries": 0
+    }
+  },
+  "new_completed_pairs": 51671,
+  "new_pairs_per_wall_second": 107.51134587752799,
+  "timing_scope": "CLI invocation including import/model/input/checksum setup; excludes before/after cache census; not pure forward-pass timing"
+}

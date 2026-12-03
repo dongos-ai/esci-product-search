@@ -1,0 +1,129 @@
+{
+  "split": "dev",
+  "n_queries": 4068,
+  "sources": {
+    "learned_dense500": {
+      "system": "B-trained-dense-mined-s2-22d20f3e7faad9bf",
+      "depth": 500,
+      "sha256": "f56e11a04425803c677ee8408da7b7fedce90f65633929344ac22bacaf211ed8"
+    },
+    "learned_fusion200": {
+      "system": "B-trained-hybrid-mined-s2-22d20f3e7faad9bf",
+      "depth": 200,
+      "sha256": "3741a49702dee850beecdbb03bc52a2e8fbecef3c5be2c32c414ec33e974dab7"
+    },
+    "paired_train_b_ltr50": {
+      "system": "B-train-b-ltr-ce343cba2671764dda2b-s3",
+      "depth": 50,
+      "sha256": "6e566f4a90d39f8ada017f52b1f9ca361b65559d8dce2610828be93f498ab9c7"
+    },
+    "actual_v2_ce_head20": {
+      "system": "B-final-v2-8b8a2e35563449f890e547da",
+      "depth": 20,
+      "sha256": "230d087d8455c423352b5cd4beec2d1cd96e80eaf7f7f5697f3f641741396d73"
+    }
+  },
+  "teacher": "L6-teacher",
+  "teacher_sha256": "432f790f21ba3ce6600673937f372fe154a287a965f02b6598c9a611165c978d",
+  "stages": {
+    "learned_dense500": {
+      "n_queries": 4068,
+      "n_empty": 0,
+      "mean_candidates": 500.0,
+      "exact_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.6926117662651982,
+        "ci_low": 0.6816970828242481,
+        "ci_high": 0.7033081361290063,
+        "se": 0.005480374273689656,
+        "n_clusters": 4068
+      },
+      "teacher_top10_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.6766142248443132,
+        "ci_low": 0.6662022014640009,
+        "ci_high": 0.6867268416093085,
+        "se": 0.005233187516553751,
+        "n_clusters": 4068
+      },
+      "pairs_added_vs_previous_stage": 2034000
+    },
+    "learned_fusion200": {
+      "n_queries": 4068,
+      "n_empty": 0,
+      "mean_candidates": 200.0,
+      "exact_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.6520976691582233,
+        "ci_low": 0.6414344868932167,
+        "ci_high": 0.6627315224586471,
+        "se": 0.005470590109383188,
+        "n_clusters": 4068
+      },
+      "teacher_top10_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.6359356222003715,
+        "ci_low": 0.625653047498088,
+        "ci_high": 0.6461833039713756,
+        "se": 0.005210507865779971,
+        "n_clusters": 4068
+      },
+      "pairs_added_vs_previous_stage": 359559
+    },
+    "paired_train_b_ltr50": {
+      "n_queries": 4068,
+      "n_empty": 0,
+      "mean_candidates": 50.0,
+      "exact_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.4428709012815432,
+        "ci_low": 0.4322287431426876,
+        "ci_high": 0.4534455576040579,
+        "se": 0.005446944082694204,
+        "n_clusters": 4068
+      },
+      "teacher_top10_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.4210388670381296,
+        "ci_low": 0.4114070523325686,
+        "ci_high": 0.4305493588167814,
+        "se": 0.00481422918732148,
+        "n_clusters": 4068
+      },
+      "pairs_added_vs_previous_stage": 0
+    },
+    "actual_v2_ce_head20": {
+      "n_queries": 4068,
+      "n_empty": 0,
+      "mean_candidates": 20.0,
+      "exact_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.3424998999334047,
+        "ci_low": 0.3324512841532765,
+        "ci_high": 0.3525880580360344,
+        "se": 0.005146052173195034,
+        "n_clusters": 4068
+      },
+      "teacher_top10_survival": {
+        "n": 4068,
+        "n_excluded": 0,
+        "mean": 0.313924396372774,
+        "ci_low": 0.30547320550639134,
+        "ci_high": 0.3225306252048509,
+        "se": 0.004329437530084777,
+        "n_clusters": 4068
+      },
+      "pairs_added_vs_previous_stage": 0
+    }
+  },
+  "bootstrap_replicates": 10000,
+  "reference": "teacher top10 within the human-judged candidate pool, with expected membership at score ties",
+  "caveat": "development diagnostics; judged Exact pool is incomplete and teacher membership is not catalog ground truth"
+}

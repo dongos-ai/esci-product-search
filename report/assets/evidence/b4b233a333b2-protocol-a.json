@@ -1,0 +1,80 @@
+{
+  "bootstrap_replicates": 10000,
+  "elapsed_s_this_invocation": 348.6090000000004,
+  "fp32": {
+    "dcg@10": 2.555428082465415,
+    "dcg@4": 1.6024683936633484,
+    "exact_p@10": 0.49601155358898724,
+    "exact_p@4": 0.5779858477314229,
+    "excluded": {
+      "exact_p@10": 0,
+      "exact_p@4": 0
+    },
+    "irrelevant@10": 0.4060963618485742,
+    "irrelevant@4": 0.2518612164629863,
+    "n": 4068,
+    "n_zero_idcg": 0,
+    "ndcg": 0.8328567179273163,
+    "ndcg@10": 0.7152273510533427,
+    "ndcg@4": 0.6650823762982218
+  },
+  "gain_table": "linear_corrected",
+  "gate": {
+    "alpha": 0.05,
+    "ci_high": -4.585039898093664e-05,
+    "ci_level": 0.9,
+    "ci_low": -0.0011734246500209444,
+    "diff": -0.0006113808077531817,
+    "higher_is_better": true,
+    "margin": 0.0015,
+    "n": 4068,
+    "n_clusters": 4068,
+    "p_value": 0.004199580041995801,
+    "passed": true,
+    "skewness": -1.510230000107562,
+    "test": "equivalence"
+  },
+  "int8": {
+    "dcg@10": 2.5526429045300336,
+    "dcg@4": 1.6011764370473778,
+    "exact_p@10": 0.4955444936086529,
+    "exact_p@4": 0.5782316687737041,
+    "excluded": {
+      "exact_p@10": 0,
+      "exact_p@4": 0
+    },
+    "irrelevant@10": 0.40732546705998035,
+    "irrelevant@4": 0.2528445006321112,
+    "n": 4068,
+    "n_zero_idcg": 0,
+    "ndcg": 0.8322453371195632,
+    "ndcg@10": 0.7142357222991148,
+    "ndcg@4": 0.6644951190302303
+  },
+  "margin": 0.0015,
+  "margin_status": "explicit descriptive choice, not prospective/final compression budget",
+  "margin_units": "full-list nDCG",
+  "max_length": 128,
+  "model_provenance": {
+    "kind": "pretrained_baseline",
+    "source": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "source_identity": {
+      "files": {
+        "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+        "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+        "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+    }
+  },
+  "n_pairs": 82360,
+  "n_queries": 4068,
+  "raw_logit_max_abs_delta": 1.8700249791145325,
+  "raw_logit_p99_abs_delta": 0.5449574232101441,
+  "scope": "fully judged Protocol A dev; pretrained baseline only",
+  "score_identity": "1a43c4a9a64d939ce8b2d8340e7cf4aeccf43bb6734ed74cf7b10e53c09d0577",
+  "split": "dev"
+}

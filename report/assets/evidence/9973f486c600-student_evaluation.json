@@ -1,0 +1,19 @@
+{
+  "format": "esci-public-student-evaluation-receipt-v1",
+  "status": "complete",
+  "scope": "The fixed student campaign verified 24 planned fits and 24 canonical CUDA FP32 Protocol A dev/test prediction pairs. Two numeric score parity gates passed and seven three-seed development ablations were verified.",
+  "prerequisites_passed": true,
+  "source_hashes": {
+    "results/completion/student-evaluation-verified.json": "c03515cc3819221d3b16af21d08b17310f68e731e1b3bb68f4efd6152eea80b7"
+  },
+  "verified_utc": "2026-11-17T16:04:55.223107+00:00",
+  "counts": {
+    "planned_recipe_fits": 24,
+    "completed_recipe_fits": 24,
+    "canonical_prediction_pairs": 24,
+    "closed_canonical_sidecars": 48,
+    "verified_dev_ablations": 7,
+    "passed_score_parity_gates": 2
+  },
+  "verification": "The student child receipt records the exact recipe inventory and the original numerical verification. This draft rechecked its raw bytes and all 48 repo evidence pins. No test judgments were read."
+}

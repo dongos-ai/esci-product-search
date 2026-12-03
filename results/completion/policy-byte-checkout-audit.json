@@ -1,0 +1,26 @@
+{
+  "scope": "Preserve pre-existing working policy bytes in Git after disabling automatic newline conversion. No file content or declared selection rule changed; exact original bytes were already captured by the running controller/policy source witnesses. This correction is committed at its actual time, not backdated.",
+  "files": [
+    {
+      "path": "results/student_prospective_selection.json",
+      "working_sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+      "prior_git_blob_sha256": "41203f18ce10fca4d852fb7af3012c91056b6ef7e5770f5ed6f8945c2f7b3667",
+      "json_semantically_equal": true,
+      "byte_equal": false
+    },
+    {
+      "path": "results/operating_point_prospective_policy.json",
+      "working_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+      "prior_git_blob_sha256": "c4999470788670f749306a8268b1a02ae3f2d047f9fc3a82e32aa69df1f49f2c",
+      "json_semantically_equal": true,
+      "byte_equal": false
+    },
+    {
+      "path": "results/completion/operating_point_requests.json",
+      "working_sha256": "aae3546d745482956ba3ad75b8104e5936f4814e696a3365d971db34f5270676",
+      "prior_git_blob_sha256": "8249209f2eca071c6450962c24fe150d6362a809811f78e7d9bc3f092e58d609",
+      "json_semantically_equal": true,
+      "byte_equal": false
+    }
+  ]
+}

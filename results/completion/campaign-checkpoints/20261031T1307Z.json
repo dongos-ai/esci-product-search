@@ -1,0 +1,23 @@
+{
+  "format": "esci-campaign-checkpoint-v1",
+  "generated_utc": "2026-10-31T13:09:15.286774+00:00",
+  "status": "in_progress",
+  "evidence": {
+    "path": "results/completion/research-blocks/20261031T110639Z-42928/block.json",
+    "sha256": "a4d79c5cbaa13e60dc6cd1ba620c1bb513e025ef30d1270107fd85f68c877bca"
+  },
+  "completed_full_student_fits": 16,
+  "planned_full_student_fits": 24,
+  "completed_canonical_dev_test_pairs": 15,
+  "canonical_partial": "class-CE seed1 dev complete; test query cache partial and resumable",
+  "numeric_gates": {
+    "scalar64": "complete",
+    "class_ce64": "complete"
+  },
+  "grid": {
+    "bundle_builds": 36,
+    "planned_bundle_builds": 36,
+    "quality": "in progress; no final selection or timing result"
+  },
+  "scope": "Controller-verified metadata checkpoint, no new metric computation or test judgment read. Earlier research_campaign.json remains a dated strict snapshot; refresh with the existing producer when resources permit."
+}

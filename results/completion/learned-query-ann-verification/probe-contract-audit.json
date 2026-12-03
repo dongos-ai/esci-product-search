@@ -1,0 +1,133 @@
+{
+  "format": "esci-learned-query-ann-probe-contract-audit-v1",
+  "audited_utc": "2026-10-31T12:53:20.326489+00:00",
+  "scope": "Read-only stdlib comparison of existing JSON metadata and producer/consumer source; no core imports, tests, models, Parquet, qrels, calibration or metrics refresh",
+  "result": "No wrapper schema blocker; ANN policy probe and HTTP/grid timing request sample are distinct purposes",
+  "wrapper_source_unchanged": true,
+  "correct_frozen_sample": {
+    "path": "results/retriever_prospective_selection.json",
+    "sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+    "identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+    "queries": 256,
+    "query_ids_sorted_unique_integers": true,
+    "query_ids_sha256": "b789c3a98b75da950491b21b5bb8ba5625ba766cedc08fb81fe9f7486bd9cfce",
+    "stored_sorted_query_rows_sha256": "980007a3fd7691f2b9bb3250e7f75162a57022bca5b8abd7d86c802be636acb4",
+    "first_ids": [
+      95,
+      218,
+      400
+    ],
+    "last_ids": [
+      114962,
+      115060,
+      115565
+    ],
+    "guide_already_uses_this_path_and_sha": true,
+    "guide_modified": false
+  },
+  "base_ann_binding": {
+    "path": "results/query_onnx_base_ann.json",
+    "sha256": "59068af3d2c564ffc628dad75fb8bd1565480558bb5cb7c8fcfa241fb4151351",
+    "actual_successful_wrapper": "results/completion/query-onnx-base-ann-retry.py",
+    "successful_wrapper_reads": "results/retriever_prospective_selection.json",
+    "same_all_256_ids_and_order_as_policy": true,
+    "same_stored_query_rows_digest_as_policy": true,
+    "same_policy_raw_sha": true,
+    "prepared_source_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569"
+  },
+  "distinct_timing_sample": {
+    "path": "results/completion/operating_point_requests.json",
+    "sha256": "aae3546d745482956ba3ad75b8104e5936f4814e696a3365d971db34f5270676",
+    "format": "esci-operating-point-request-sample-v1",
+    "purpose": "Fixed in-process/HTTP operating-point request order; not the ANN calibration probe",
+    "selection": "numpy.default_rng(0).permutation of ascending query_id unique dev queries; first256, without replacement; generated before canonical augmented student dev scores",
+    "queries": 256,
+    "same_id_set_as_ann": false,
+    "same_order_as_ann": false,
+    "overlapping_ids": 18,
+    "query_rows_digest_in_request_order": "fd84612cb1e75cdd907a95a5b4aef878380205a1c0deca9a7e8a60f796fc3bc7",
+    "query_rows_digest_sorted_ids": "6e1d894a5749b2e892247f6200b1fbad3fa4a894372a5f7f98a0493aac5b0d15",
+    "must_not_be_frozen_sample_input": true
+  },
+  "learned_cpu_probe_contract": {
+    "producer": "retriever_evaluation.calibrate_fit -> calibration_queries",
+    "consumer": "learned-query-ann.execute -> the same calibration_queries",
+    "population_source": "prepared/us_train_dev.parquet projected to development query_id/query only",
+    "procedure": "Filter explicit policy ann.query_ids, sort query_id, require all IDs and registered dense._identity(rows) digest",
+    "query_sha256": "980007a3fd7691f2b9bb3250e7f75162a57022bca5b8abd7d86c802be636acb4",
+    "ef_values": [
+      500,
+      750,
+      1000,
+      1500,
+      2000
+    ],
+    "k": 500,
+    "minimum_mean_recall": 0.95,
+    "probe_resampling_performed": false
+  },
+  "source_closure_schema": {
+    "producer": "run_retriever_cpu_block.capture_sources/check_sources",
+    "input": "<the actual CPU campaign directory>/source-closure.json",
+    "required_keys": [
+      "root",
+      "policy",
+      "files",
+      "identity"
+    ],
+    "root_and_policy": "Absolute paths, matching wrapper repo_root and frozen_sample.path",
+    "files": "Repo-relative src/**/*.py, scripts/**/*.py and policy raw-SHA map; scripts/run_retriever_cpu_block.py entry is required",
+    "identity_encoding": "Default-spaced sorted-key JSON, identical wrapper/controller digest",
+    "shape_matches_wrapper_preflight": true,
+    "not_interchangeable_with": "progress.json, a GPU campaign source archive, a stage receipt, or runtime-source directory"
+  },
+  "selection_schema": {
+    "producer": "run_retriever_cpu_block._checked_selection -> selection_from_checked -> retriever_evaluation.select_quality",
+    "input": "results/retriever_finetuned_selection.json",
+    "format": "esci-retriever-quality-selection-v1",
+    "required_keys": [
+      "format",
+      "plan_identity",
+      "trial_count",
+      "selected_arm",
+      "selected_seed",
+      "entries",
+      "arms",
+      "identity"
+    ],
+    "trial_count": 9,
+    "entries": "Nine fixed arm/seed records carrying the calibrated fit context, plain/clustered dense metrics and report identity/hash",
+    "fit_context_fields": [
+      "plan_identity",
+      "arm",
+      "seed",
+      "training_fingerprint",
+      "checkpoint_identity",
+      "training_directory",
+      "dense_index_id",
+      "dense_ef_search",
+      "calibration_sha256"
+    ],
+    "identity_encoding": "Default-spaced sorted-key JSON, identical wrapper/controller/dense identity",
+    "selected_entry_and_calibrated_context_shapes_match": true,
+    "recomputing_selection_without_baseline": "Preserves arms/selected_arm/selected_seed; baseline only affects descriptive procedure_evidence, which wrapper does not compare",
+    "exists_at_audit": false,
+    "artifact_execution_status": "Future producer shape audited statically; no completed learned selection was executed or synthesized"
+  },
+  "limits": [
+    "No fresh prepared-Parquet query text was read; actual ANN text identity was compared through published stored row digests and the frozen producer guard.",
+    "No all-nine learned calibration/report artifact completion claim is made.",
+    "No criterion, margin, probe, source, policy, selection or original ANN report was modified."
+  ],
+  "source_hashes": {
+    "results/completion/learned-query-ann.py": "816fa89936a08c1aa48601f4ac2ae206efa99fbe6a7f4e5f2533f614efc3a06f",
+    "results/completion/execution-checklists/learned-query-ann.md": "5e88c2c45ae142464ced9c8c6a19a9f03c9fe7f06b0eff047dda4207215fc9c2",
+    "results/retriever_prospective_selection.json": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+    "results/completion/operating_point_requests.json": "aae3546d745482956ba3ad75b8104e5936f4814e696a3365d971db34f5270676",
+    "results/query_onnx_base_ann.json": "59068af3d2c564ffc628dad75fb8bd1565480558bb5cb7c8fcfa241fb4151351",
+    "results/completion/query-onnx-base-ann-retry.py": "e71ec055e88002f16cace6818aa3d03ee652371a809eb9709ec4e85c30933d1a",
+    "scripts/run_retriever_cpu_block.py": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+    "src/esci_search/retriever_evaluation.py": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+    "src/esci_search/retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100"
+  }
+}

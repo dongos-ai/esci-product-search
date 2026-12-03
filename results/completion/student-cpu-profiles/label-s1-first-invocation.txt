@@ -1,0 +1,59 @@
+import datetime,hashlib,importlib.metadata,json,os,sys,time
+from pathlib import Path
+from esci_search.loadtest import cap_memory,pin,thread_environment,memory_usage
+environment=thread_environment(2)
+limit=cap_memory(3)
+actual_affinity=pin([8,9,10,11])
+directory=Path('results/completion/student-cpu-profiles')
+directory.mkdir(parents=True,exist_ok=True)
+metrics_path=directory/'label-s1-first.json'
+if metrics_path.exists():
+    raise RuntimeError('first pilot metrics already exist; no blind rerun')
+model_dir=Path(os.environ.get('ESCI_DATA',str(Path.home()/'esci-data')))/'models/L7/label-s1-original-hybrid-aug'
+summary=json.loads((model_dir/'train_summary.json').read_bytes())
+if summary.get('status')!='complete' or summary.get('smoke') or summary.get('variant')!='label' or summary.get('seed')!=1 or summary.get('experiment')!='original-hybrid-aug':
+    raise RuntimeError('only the completed full labelS1 fit is eligible')
+student_sha=hashlib.sha256(Path('src/esci_search/student.py').read_bytes()).hexdigest()
+if student_sha!='7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c' or summary['recipe']['code_sha256']!=student_sha:
+    raise RuntimeError('frozen student source mismatch')
+cache_root=Path(os.environ.get('ESCI_DATA',str(Path.home()/'esci-data')))/'artifacts/student/scores'
+system='L7-label-twin-s1-original-hybrid-aug'
+def cache_counts():
+    output={}
+    for split in ('dev','test'):
+        pairs=queries=0
+        for path in (cache_root/f'{system}-{split}').glob('q*/cache.json'):
+            saved=json.loads(path.read_bytes())
+            needed=(saved['n_rows']+saved['shard_size']-1)//saved['shard_size']
+            if len(saved['shards'])==needed:
+                pairs+=saved['n_rows'];queries+=1
+        output[split]={'completed_pairs':pairs,'completed_queries':queries}
+    return output
+argv=['student','score','--variant','label','--seed','1','--experiment','original-hybrid-aug','--splits','dev,test','--batch-size','20','--threads','2','--max-minutes','8']
+versions={}
+for name in ('torch','transformers','numpy','polars','pyarrow'):
+    versions[name]=importlib.metadata.version(name)
+before=cache_counts()
+record={'scope':'one existing CPU-only frozen scorer block; no GPU/no test-label evaluation','started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'argv':argv,'memory_limit':limit,'affinity':actual_affinity,'thread_environment':environment,'training_fingerprint':summary['fingerprint'],'student_source_sha256':student_sha,'runtime_versions':versions,'cache_before':before}
+print('CPU_PILOT_START '+json.dumps(record),flush=True)
+started,cpu_started=time.perf_counter(),time.process_time()
+try:
+    from esci_search.cli import main
+    code=main(argv)
+    record['cli_returncode']=code
+except BaseException as error:
+    record['error_type']=type(error).__name__;record['error']=str(error)
+    raise
+finally:
+    record['wall_seconds']=time.perf_counter()-started
+    record['cpu_seconds']=time.process_time()-cpu_started
+    record['memory']=memory_usage()
+    record['ended_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+    record['cache_after']=cache_counts()
+    new_pairs=sum(record['cache_after'][s]['completed_pairs']-before[s]['completed_pairs'] for s in ('dev','test'))
+    record['new_completed_pairs']=new_pairs
+    record['new_pairs_per_wall_second']=new_pairs/record['wall_seconds']
+    record['timing_scope']='CLI invocation including import/model/input/checksum setup; excludes before/after cache census; not pure forward-pass timing'
+    metrics_path.write_text(json.dumps(record,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+    print('CPU_PILOT_END '+json.dumps(record),flush=True)
+sys.exit(code)

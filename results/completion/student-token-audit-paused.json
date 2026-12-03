@@ -1,0 +1,195 @@
+{
+  "status": "paused-for-priority-bm25-and-canonical-student-cpu-windows",
+  "cache": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit\\minilm-l6-max64",
+  "script_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+  "recipe_sha256": "1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e",
+  "summary_sha256": "aa4811a025742e0644638948732c8acf9fe0aa84252440b00d166036dc044f19",
+  "summary": {
+    "format": "esci-student-token-audit-v1",
+    "complete": false,
+    "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+    "recipe": {
+      "format": "esci-student-token-audit-v1",
+      "sources": {
+        "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+        "pool_manifest_sha256": "02fb303e47c99690d0d19c11d52152d18056d2a687e1a194836e8d9e973172e4",
+        "pool_identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+        "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+        "tokenizer_files": {
+          "config.json": {
+            "sha256": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "bytes": 794
+          },
+          "tokenizer.json": {
+            "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "bytes": 711396
+          },
+          "tokenizer_config.json": {
+            "sha256": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "bytes": 1330
+          },
+          "special_tokens_map.json": {
+            "sha256": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "bytes": 132
+          },
+          "vocab.txt": {
+            "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+            "bytes": 231508
+          }
+        },
+        "source_sha256": {
+          "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\audit_student_tokens.py": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+          "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280"
+        },
+        "versions": {
+          "transformers": "5.21.0",
+          "tokenizers": "0.23.3",
+          "polars": "2.1.0",
+          "pyarrow": "26.0.0"
+        }
+      },
+      "batch_size": 2048,
+      "max_length": 64,
+      "truncation": "longest_first",
+      "pair_special_tokens": true,
+      "padding": false,
+      "templates": [
+        "tbc",
+        "tbcb",
+        "tbcd"
+      ],
+      "tokenizer_model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "tokenizer_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "rows": 3528804,
+    "templates": {
+      "tbc": {
+        "rows": 3528804,
+        "untruncated_pair_mean_tokens": 45.72235919025256,
+        "untruncated_pair_max_tokens": 249,
+        "untruncated_document_mean_tokens": 37.63851916966768,
+        "untruncated_document_max_tokens": 240,
+        "truncated_rows": 345043,
+        "truncated_fraction": 0.097779020880729,
+        "capped_input_ids_differ_from_tbc_rows": 0,
+        "capped_input_ids_differ_from_tbc_fraction": 0.0
+      },
+      "tbcb": {
+        "rows": 2252800,
+        "untruncated_pair_mean_tokens": 193.39449973366476,
+        "untruncated_pair_max_tokens": 1623,
+        "untruncated_document_mean_tokens": 185.18475319602274,
+        "untruncated_document_max_tokens": 1610,
+        "truncated_rows": 1856342,
+        "truncated_fraction": 0.8240154474431818,
+        "capped_input_ids_differ_from_tbc_rows": 1727855,
+        "capped_input_ids_differ_from_tbc_fraction": 0.7669810901988636
+      },
+      "tbcd": {
+        "rows": 0,
+        "untruncated_pair_mean_tokens": null,
+        "untruncated_pair_max_tokens": 0,
+        "untruncated_document_mean_tokens": null,
+        "untruncated_document_max_tokens": 0,
+        "truncated_rows": 0,
+        "truncated_fraction": null,
+        "capped_input_ids_differ_from_tbc_rows": 0,
+        "capped_input_ids_differ_from_tbc_fraction": null
+      }
+    },
+    "invocation_wall_seconds": 115.6694877000009,
+    "memory": {
+      "working_set_bytes": 2072444928,
+      "peak_working_set_bytes": 2343587840,
+      "private_commit_bytes": 2778570752,
+      "peak_commit_bytes": 2996449280
+    },
+    "scope": "Unpadded query-document input IDs with special tokens; max64 longest_first. Document lengths exclude special/query tokens. Train pool only, labels excluded. MiniLM tokenizer evidence only; not teacher ModernBERT tokens, model efficacy, or measured training memory.",
+    "identity": "7b8a80766c08a58e6f5601428b4d9f769c793839b97608d8095646df1f51777e"
+  },
+  "invocations": [
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-first-block.log",
+      "sha256": "30645860353ee7c359acd81c3d78d4f2217a98e17d8340ad85658ffae3f1249f",
+      "reported_invocation_wall_seconds": 25.291427200001635,
+      "memory": {
+        "working_set_bytes": 1114001408,
+        "peak_working_set_bytes": 1226838016,
+        "private_commit_bytes": 1739169792,
+        "peak_commit_bytes": 1812942848
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-02.log",
+      "sha256": "ed300ec0474c2ccec97352552589106fa9fea383c6c360946cf24610645dbcac",
+      "reported_invocation_wall_seconds": 476.0435778000028,
+      "memory": {
+        "working_set_bytes": 1964912640,
+        "peak_working_set_bytes": 2371649536,
+        "private_commit_bytes": 2627166208,
+        "peak_commit_bytes": 3032858624
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-03.log",
+      "sha256": "0c9aed68e3d014313210b2e59a3e9537924c7b165551e73eb8d15a2bb04f0d6a",
+      "reported_invocation_wall_seconds": 474.8396778999995,
+      "memory": {
+        "working_set_bytes": 1971990528,
+        "peak_working_set_bytes": 2326855680,
+        "private_commit_bytes": 2727477248,
+        "peak_commit_bytes": 3004624896
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-04.log",
+      "sha256": "ba06fd7312f5cda425bd9b8fc18a583b4406ffd187a90595c4aaaf85c15d49be",
+      "reported_invocation_wall_seconds": 113.6769673000017,
+      "memory": {
+        "working_set_bytes": 1990979584,
+        "peak_working_set_bytes": 2339938304,
+        "private_commit_bytes": 2718527488,
+        "peak_commit_bytes": 2994188288
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-05.log",
+      "sha256": "6e5ab97744f625cb2baffc374cd6cec264e28fcabcc036060c2ca1598465bc19",
+      "reported_invocation_wall_seconds": 114.43413929999952,
+      "memory": {
+        "working_set_bytes": 2055344128,
+        "peak_working_set_bytes": 2278797312,
+        "private_commit_bytes": 2770665472,
+        "peak_commit_bytes": 2939338752
+      },
+      "complete": false
+    },
+    {
+      "log": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\token-audit-block-06.log",
+      "sha256": "281bf6d0dd356fd722f051e99037e760a4082a12072b874b67e123a2cd31b222",
+      "reported_invocation_wall_seconds": 115.6694877000009,
+      "memory": {
+        "working_set_bytes": 2072444928,
+        "peak_working_set_bytes": 2343587840,
+        "private_commit_bytes": 2778570752,
+        "peak_commit_bytes": 2996449280
+      },
+      "complete": false,
+      "preflight_available_host_gib": 13.9505882263184
+    }
+  ],
+  "reported_invocation_wall_seconds_total": 1319.955277200006,
+  "peak_commit_bytes": 3032858624,
+  "peak_working_set_bytes": 2371649536,
+  "source_frozen": true,
+  "limits": [
+    "Only TBC is complete; partial TB_CB rows are not a population estimate. TB_CD has not started.",
+    "Unpadded capped input-ID comparison; does not measure model/teacher efficacy or training memory.",
+    "Tokenizer is pinned MiniLM-L6, not ModernBERT. No model weights, GPU or test-label reads."
+  ]
+}

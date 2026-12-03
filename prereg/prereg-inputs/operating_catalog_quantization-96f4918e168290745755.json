@@ -1,0 +1,172 @@
+{
+  "bootstrap_replicates": 10000,
+  "dev_label_source_path": "C:\\Users\\researcher\\esci-data\\prepared\\us_train_dev.parquet",
+  "dev_label_source_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+  "empty_queries": 0,
+  "fp32": {
+    "dcg@10_lower": 1.1230444539253532,
+    "dcg@10_upper": 4.108543306473951,
+    "excluded": {
+      "pool_recall_e@10": 0,
+      "pool_recall_es@10": 0
+    },
+    "judged@10": 0.30554326450344155,
+    "n": 4068,
+    "n_no_results": 0,
+    "n_zero_idcg": 0,
+    "ndcg@10_lower": 0.31948705288776247,
+    "ndcg@10_upper": 1.351343458071426,
+    "pool_recall_e@10": 0.2889503514970502,
+    "pool_recall_es@10": 0.1902978665769696,
+    "tied@10": 0.00548180924287119
+  },
+  "fp32_sha256": "f4e435f980cf47f1d458210ffd0d4c0ed6dd8eca64a8aea8faaf346011b168fe",
+  "gain_table": "linear_corrected",
+  "gates": {
+    "ndcg@10_lower": {
+      "alpha": 0.05,
+      "ci_high": 0.0005326476394022095,
+      "ci_level": 0.9,
+      "ci_low": -0.0011388709561224691,
+      "diff": -0.00028458455565847745,
+      "higher_is_better": true,
+      "margin": 0.0006301695671486765,
+      "n": 4068,
+      "n_clusters": 4068,
+      "p_value": 0.2562743725627437,
+      "passed": false,
+      "skewness": -0.4782653912558485,
+      "test": "equivalence"
+    },
+    "ndcg@10_upper": {
+      "alpha": 0.05,
+      "ci_high": 0.0006903655923284958,
+      "ci_level": 0.9,
+      "ci_low": -0.0011002161064035875,
+      "diff": -0.00019995453712358516,
+      "higher_is_better": true,
+      "margin": 0.0006301695671486765,
+      "n": 4068,
+      "n_clusters": 4068,
+      "p_value": 0.21647835216478353,
+      "passed": false,
+      "skewness": -0.31031014070935903,
+      "test": "equivalence"
+    }
+  },
+  "int8": {
+    "dcg@10_lower": 1.1223267601283462,
+    "dcg@10_upper": 4.108341582165884,
+    "excluded": {
+      "pool_recall_e@10": 0,
+      "pool_recall_es@10": 0
+    },
+    "judged@10": 0.305432645034415,
+    "n": 4068,
+    "n_no_results": 0,
+    "n_zero_idcg": 0,
+    "ndcg@10_lower": 0.319202468332104,
+    "ndcg@10_upper": 1.3511435035343027,
+    "pool_recall_e@10": 0.28862281460255257,
+    "pool_recall_es@10": 0.1902032499812232,
+    "tied@10": 0.005457227138643068
+  },
+  "int8_sha256": "74f6bae833a9ba420307d90743cd15b6618c1a98e74e3c25a45e524b56f67143",
+  "interpretation": "dev exploratory gate unless this margin/model/candidate procedure was registered prospectively",
+  "margin": 0.0006301695671486765,
+  "max_length": 128,
+  "model_provenance": {
+    "kind": "trained_distilled_student",
+    "seed": 3,
+    "source": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-aug\\final",
+    "source_identity": {
+      "files": {
+        "config.json": "1e2aa7f2aba7c61b00b023d1d628af8dc939f43e3b09fdafcebae459b5614bb3",
+        "model.safetensors": "69c65a98b87d03ad7df9ad44026abe1d59aa9c44bf20add0b261cf658e965962",
+        "tokenizer.json": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+        "tokenizer_config.json": "c5c44853f33057f246b865bd4a6acecd7f4b6b6f5bf8251ec60c949cec3f00b8"
+      },
+      "sha256": "4c32c6379c0d625cdd77c58ce4a636e7ee8cc7252fc64c4beca198f557e7ead5"
+    },
+    "training_fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2"
+  },
+  "n_queries": 4068,
+  "operating_point": {
+    "k": 20,
+    "max_length": 128,
+    "precision_comparison": [
+      "fp32",
+      "int8"
+    ],
+    "threads": 2
+  },
+  "prefix_export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f",
+  "prefix_gate_export_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20\\prefix-gate-inputs\\7d088d201f99b66d60c2\\export",
+  "prefix_gate_input_identity": "7d088d201f99b66d60c2de48bd86ea29e58c44c5dd64684e3a5a2a1176340558",
+  "prefix_gate_input_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20\\prefix-gate-inputs\\7d088d201f99b66d60c2",
+  "prefix_provenance": {
+    "document_template": "tbc",
+    "format": "esci-serving-trace-prefix-v1",
+    "parent_identity": "2e6a0219cb3fa86524af9560980733c0991566134b348f1937a2504eb56b7431",
+    "parent_k": 50,
+    "parent_manifest_sha256": "1446a739f119eec497a05c06dda2d1c8a07c9fca0232914a772f2927a309659a",
+    "parent_pairs_sha256": "faa2f133c1b1c5eae3b1f041b82fdc0b5c4ae3cb9dc8dcfe1b58d76aa04fd2ea",
+    "parent_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr",
+    "producer_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+    "selected_k": 20
+  },
+  "proxy_endpoints_equivalent": false,
+  "proxy_margin_units": "judged-normalized nDCG@10 endpoint proxy",
+  "proxy_warning": "equivalent all-zero/all-Exact endpoints do not establish shared-unknown-label equivalence",
+  "robust_catalog_gate": {
+    "alpha": 0.05,
+    "lower_confidence_bound": -0.23309724446169847,
+    "lower_one_sided_test": {
+      "alpha": 0.05,
+      "ci_high": -0.2192365168445499,
+      "ci_level": 0.9,
+      "ci_low": -0.23309724446169847,
+      "diff": -0.22616394609361562,
+      "higher_is_better": true,
+      "margin": 0.0021558448029132538,
+      "n": 4068,
+      "n_clusters": 4068,
+      "p_value": 1.0,
+      "passed": false,
+      "skewness": -1.4873686312953314,
+      "test": "noninferiority"
+    },
+    "margin": 0.0021558448029132538,
+    "margin_units": "raw DCG@10",
+    "mean_delta_lower": -0.22616394609361562,
+    "mean_delta_upper": 0.22524452798854158,
+    "negative_upper_one_sided_test": {
+      "alpha": 0.05,
+      "ci_high": -0.21843380850375588,
+      "ci_level": 0.9,
+      "ci_low": -0.23216898951762777,
+      "diff": -0.22524452798854158,
+      "higher_is_better": true,
+      "margin": 0.0021558448029132538,
+      "n": 4068,
+      "n_clusters": 4068,
+      "p_value": 1.0,
+      "passed": false,
+      "skewness": -1.4810063562081384,
+      "test": "noninferiority"
+    },
+    "p_value": 1.0,
+    "passed": false,
+    "test": "shared-unknown-delta intersection-union",
+    "upper_confidence_bound": 0.23216898951762777
+  },
+  "scope": "actual serving candidate set/order/batching; unknown relevance reported as bounds",
+  "shared_unknown_raw_dcg_bounds": {
+    "k": 10,
+    "mean_lower": -0.22616394609361565,
+    "mean_upper": 0.22524452798854158
+  },
+  "split": "dev",
+  "trace_identity": "1abac01b70d266b3ae47c109ae235cc891bebca069eeb8c75824d2a0b4d6551a",
+  "trace_scope": "full-dev"
+}

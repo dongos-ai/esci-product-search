@@ -1,0 +1,451 @@
+{
+  "provenance": "agent-written (2026-10-28); `uv run esci bm25 ...`",
+  "parity": {
+    "fields": [
+      "title",
+      "brand",
+      "color"
+    ],
+    "k1": 1.2,
+    "b": 0.75,
+    "method": "lucene",
+    "bm25s_version": "0.3.15",
+    "n_queries": 100,
+    "seed": 0,
+    "k": 100,
+    "n_docs": 1215854,
+    "avgdl": {
+      "fresh_tokens": 19.213868605934593,
+      "index": 19.213868605934593
+    },
+    "lengths_equal": true,
+    "query_terms": 341,
+    "queries_with_repeated_terms": 8,
+    "queries_without_tokens": 0,
+    "tokenize_seconds": 15.0,
+    "by_dtype": {
+      "float64": {
+        "bm25s_index_seconds": 25.5,
+        "topk": {
+          "pairs": 10000,
+          "nonzero_pairs": 10000,
+          "max_abs_err": 5.329070518200751e-15,
+          "max_rel_err": 4.844260718453016e-16,
+          "max_score": 29.26684952262049
+        },
+        "judged": {
+          "pairs": 2104,
+          "nonzero_pairs": 1859,
+          "max_abs_err": 3.552713678800501e-15,
+          "max_rel_err": 4.2688374746221067e-16,
+          "max_score": 29.26684952262049
+        },
+        "query_term_df_mismatches": [],
+        "n_docs_bm25s": 1215854,
+        "max_abs_err": 5.329070518200751e-15
+      },
+      "float32": {
+        "bm25s_index_seconds": 36.1,
+        "topk": {
+          "pairs": 10000,
+          "nonzero_pairs": 10000,
+          "max_abs_err": 2.845966861286797e-06,
+          "max_rel_err": 1.5577161892606588e-07,
+          "max_score": 29.266849517822266
+        },
+        "judged": {
+          "pairs": 2104,
+          "nonzero_pairs": 1859,
+          "max_abs_err": 2.3624176286318743e-06,
+          "max_rel_err": 1.4179918226845636e-07,
+          "max_score": 29.266849517822266
+        },
+        "query_term_df_mismatches": [],
+        "n_docs_bm25s": 1215854,
+        "max_abs_err": 2.845966861286797e-06
+      }
+    },
+    "max_abs_err": 5.329070518200751e-15,
+    "seconds": 85.9,
+    "peak_mb": 2812.9
+  },
+  "updated_utc": "2026-10-30T21:32:25Z",
+  "grid": {
+    "objective": "mean dev full-list nDCG, linear_corrected gains, evaluator.evaluate_frame",
+    "selection": "highest objective; ties by nDCG@10, then grid order",
+    "n_grid_points": 28800,
+    "n_configs": 27360,
+    "n_shared_b_configs": 5760,
+    "grid": {
+      "k1": [
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5,
+        2.0
+      ],
+      "b_short": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "b_long": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "w_brand": [
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "w_color": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "w_bullets": [
+        0.0,
+        0.1,
+        0.25,
+        0.5
+      ],
+      "w_description": [
+        0.0,
+        0.05,
+        0.1,
+        0.25
+      ]
+    },
+    "n_dev_queries": 4068,
+    "ndcg_range": {
+      "min": 0.8058263545808586,
+      "median": 0.8214971861181548,
+      "max": 0.8318378806113873
+    },
+    "top10": [
+      {
+        "rank": 1,
+        "config_id": 4179,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.5,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 0.5,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8318378806113873,
+        "ndcg@10": 0.7142070766816482,
+        "dcg@10": 2.5471084212502233,
+        "exact_p@4": 0.58068654051024,
+        "irrelevant@4": 0.25052018912966756
+      },
+      {
+        "rank": 2,
+        "config_id": 4194,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.5,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 1.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.831765392174239,
+        "ndcg@10": 0.71408788056818,
+        "dcg@10": 2.5467923053282346,
+        "exact_p@4": 0.5805329023588143,
+        "irrelevant@4": 0.25052018912966756
+      },
+      {
+        "rank": 3,
+        "config_id": 4164,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.5,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 0.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8316392995256234,
+        "ndcg@10": 0.7134980759954436,
+        "dcg@10": 2.544327350916941,
+        "exact_p@4": 0.5800105326439666,
+        "irrelevant@4": 0.25011048739253217
+      },
+      {
+        "rank": 4,
+        "config_id": 4374,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.75,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 1.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8316034090412242,
+        "ndcg@10": 0.7141173102094889,
+        "dcg@10": 2.548399390131748,
+        "exact_p@4": 0.5800136054069953,
+        "irrelevant@4": 0.2532733848032172
+      },
+      {
+        "rank": 5,
+        "config_id": 4359,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.75,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 0.5,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8315359935752605,
+        "ndcg@10": 0.7139707555915749,
+        "dcg@10": 2.5478738569292734,
+        "exact_p@4": 0.5805974303824132,
+        "irrelevant@4": 0.253027563760936
+      },
+      {
+        "rank": 6,
+        "config_id": 4554,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 1.0,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 1.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8315127983141186,
+        "ndcg@10": 0.7138252508439081,
+        "dcg@10": 2.5470028309048556,
+        "exact_p@4": 0.5798620157642552,
+        "irrelevant@4": 0.25396168372160466
+      },
+      {
+        "rank": 7,
+        "config_id": 4134,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.5,
+          "w_title": 1.0,
+          "w_brand": 1.0,
+          "w_color": 0.5,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8314615886839319,
+        "ndcg@10": 0.713575430841992,
+        "dcg@10": 2.5456501738265986,
+        "exact_p@4": 0.5804407194679588,
+        "irrelevant@4": 0.25052018912966756
+      },
+      {
+        "rank": 8,
+        "config_id": 4539,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 1.0,
+          "w_title": 1.0,
+          "w_brand": 2.0,
+          "w_color": 0.5,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8314515181777146,
+        "ndcg@10": 0.713648083572716,
+        "dcg@10": 2.546194499497856,
+        "exact_p@4": 0.5799234710248256,
+        "irrelevant@4": 0.25396168372160466
+      },
+      {
+        "rank": 9,
+        "config_id": 4509,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 1.0,
+          "w_title": 1.0,
+          "w_brand": 1.0,
+          "w_color": 1.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8314203025609337,
+        "ndcg@10": 0.7136491244012382,
+        "dcg@10": 2.5467148256973804,
+        "exact_p@4": 0.5794727991139765,
+        "irrelevant@4": 0.2527325785101986
+      },
+      {
+        "rank": 10,
+        "config_id": 4329,
+        "params": {
+          "k1": 0.3,
+          "b_short": 1.0,
+          "b_long": 0.75,
+          "w_title": 1.0,
+          "w_brand": 1.0,
+          "w_color": 1.0,
+          "w_bullets": 0.25,
+          "w_description": 0.1
+        },
+        "ndcg": 0.8314056871642597,
+        "ndcg@10": 0.7136697008977971,
+        "dcg@10": 2.547267663469978,
+        "exact_p@4": 0.5796653589304303,
+        "irrelevant@4": 0.25253592167637356
+      }
+    ],
+    "best_shared_b": {
+      "rank": 6,
+      "config_id": 4554,
+      "params": {
+        "k1": 0.3,
+        "b_short": 1.0,
+        "b_long": 1.0,
+        "w_title": 1.0,
+        "w_brand": 2.0,
+        "w_color": 1.0,
+        "w_bullets": 0.25,
+        "w_description": 0.1
+      },
+      "ndcg": 0.8315127983141186,
+      "ndcg@10": 0.7138252508439081,
+      "dcg@10": 2.5470028309048556,
+      "exact_p@4": 0.5798620157642552,
+      "irrelevant@4": 0.25396168372160466
+    },
+    "best_without_long_fields": {
+      "rank": 5579,
+      "config_id": 3776,
+      "params": {
+        "k1": 0.3,
+        "b_short": 1.0,
+        "b_long": 1.0,
+        "w_title": 1.0,
+        "w_brand": 1.0,
+        "w_color": 1.0,
+        "w_bullets": 0.0,
+        "w_description": 0.0
+      },
+      "ndcg": 0.8250224227476197,
+      "ndcg@10": 0.702853489008948,
+      "dcg@10": 2.512302738132864,
+      "exact_p@4": 0.5661940924893534,
+      "irrelevant@4": 0.26289001403135065
+    },
+    "key": {
+      "index": "c34747750d0ef9768aeddd0f7b705aa47806c4899e6d343ef0bc36aba5a57112",
+      "grid": {
+        "k1": [
+          0.3,
+          0.6,
+          0.9,
+          1.2,
+          1.5,
+          2.0
+        ],
+        "b_short": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "b_long": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "w_brand": [
+          0.0,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "w_color": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "w_bullets": [
+          0.0,
+          0.1,
+          0.25,
+          0.5
+        ],
+        "w_description": [
+          0.0,
+          0.05,
+          0.1,
+          0.25
+        ]
+      },
+      "kernel": "660a89805d0140649979e3477e7992673cb416cdd33ce81a6d40460db98a93ea",
+      "evaluator_sha256": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+      "objective": "ndcg",
+      "gains": "linear_corrected",
+      "metrics": [
+        "ndcg",
+        "ndcg@10",
+        "dcg@10",
+        "exact_p@4",
+        "irrelevant@4"
+      ],
+      "batch": 120
+    },
+    "timing": {
+      "seconds": 398.1,
+      "worker_peak_mb_max": 212.8984375,
+      "parent_peak_mb": 2793.4,
+      "workers": 2
+    }
+  },
+  "tuned": {
+    "system": "L1-bm25-tuned",
+    "rank": 1,
+    "config_id": 4179,
+    "params": {
+      "k1": 0.3,
+      "b_short": 1.0,
+      "b_long": 0.5,
+      "w_title": 1.0,
+      "w_brand": 2.0,
+      "w_color": 0.5,
+      "w_bullets": 0.25,
+      "w_description": 0.1
+    },
+    "ndcg": 0.8318378806113873,
+    "ndcg@10": 0.7142070766816482,
+    "dcg@10": 2.5471084212502233,
+    "exact_p@4": 0.58068654051024,
+    "irrelevant@4": 0.25052018912966756
+  }
+}

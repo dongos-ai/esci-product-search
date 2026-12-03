@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-11-17T16:10:08.063162+00:00",
+  "argv": [
+    "serving-run",
+    "--bundle",
+    "C:\\Users\\researcher\\esci-data\\bundles\\8b8a2e35563449f890e547da",
+    "--split",
+    "dev",
+    "--system",
+    "B-final-v2-8b8a2e35563449f890e547da",
+    "--max-minutes",
+    "8"
+  ],
+  "status": "original_command_exited",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "source_proof_sha256": "d81aabedba9203cd6e9b7024113b85947a0d7ddce30a4d61a9b9dc41cb6f0d31",
+  "cpus": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "threads": 2,
+  "native_cap": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "host_admission": {
+    "physical": 18794586112,
+    "commit": 20345663488
+  },
+  "cli_exit_code": 0,
+  "process_memory": {
+    "working_set_bytes": 1297334272,
+    "peak_working_set_bytes": 6305243136,
+    "private_commit_bytes": 1567305728,
+    "peak_commit_bytes": 6379749376
+  },
+  "wall_seconds": 169.5219020000004,
+  "ended_utc": "2026-11-17T16:12:57.585280+00:00"
+}

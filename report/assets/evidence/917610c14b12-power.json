@@ -1,0 +1,569 @@
+{
+  "kind": "frozen joint-registration development power",
+  "sd_source": "frozen registered development actual pairs",
+  "gain_table": "linear_corrected",
+  "query_cluster_unit": "query_norm",
+  "catalog_unit": "catalog cluster credit; plain-product bounds descriptive",
+  "registration_sha256": "2d1ba38592a0fce7078153d9975dc0e994344bcb612a977c116e0bdedaed0267",
+  "qrels_sha256": "8c949ee482e3720a16c48563e09e554127cd0014de7e276042bad523aecca938",
+  "joint_registration_git_commit": "eeed6f866d0a09cff1dfe0b1438b6ba011867f69",
+  "families": {
+    "family1": {
+      "m": 8,
+      "alpha": 0.05
+    },
+    "family2": {
+      "m": 2,
+      "alpha": 0.05
+    },
+    "slices": {
+      "m": 4,
+      "alpha": 0.05
+    }
+  },
+  "comparisons": [
+    {
+      "id": "F1.1",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L1-bm25-tuned",
+      "metric": "irrelevant@4",
+      "test": "superiority",
+      "margin": 0.0,
+      "higher_is_better": false,
+      "development_difference": -0.043152581319581856,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": -0.043152581319581856,
+        "sd_d": 0.38301732097134894,
+        "sd_plain": 0.38301732097134844,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.01447297026700088
+        },
+        "ni_margin_min": {
+          "m8": 0.013515131721491543
+        },
+        "tost_margin_min": {
+          "m8": 0.015295645251557029
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.38301732097134894,
+      "mdd_holm": 0.01447297026700088,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.2",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L1-bm25-tuned",
+      "metric": "ndcg",
+      "test": "superiority",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.031158034418633254,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.031158034418633254,
+        "sd_d": 0.13534807380598515,
+        "sd_plain": 0.13534807380598515,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.005114360475714348
+        },
+        "ni_margin_min": {
+          "m8": 0.004775885960193646
+        },
+        "tost_margin_min": {
+          "m8": 0.005405071805023586
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.13534807380598515,
+      "mdd_holm": 0.005114360475714348,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.3",
+      "a": "A/L6-teacher",
+      "b": "A/L3-bge-reranker-v2-m3",
+      "metric": "ndcg",
+      "test": "superiority",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.024910348762960166,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.024910348762960166,
+        "sd_d": 0.11427863505723933,
+        "sd_plain": 0.1142786350572393,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.004318215382903246
+        },
+        "ni_margin_min": {
+          "m8": 0.004032430705311064
+        },
+        "tost_margin_min": {
+          "m8": 0.004563672100349831
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.11427863505723933,
+      "mdd_holm": 0.004318215382903246,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.4",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L6-teacher",
+      "metric": "ndcg",
+      "test": "noninferiority",
+      "margin": 0.00488442987241099,
+      "higher_is_better": true,
+      "development_difference": -0.017686264305476727,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": -0.017686264305476727,
+        "sd_d": 0.10664752079028504,
+        "sd_plain": 0.10664752079028504,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.004029860564876682
+        },
+        "ni_margin_min": {
+          "m8": 0.003763159555280344
+        },
+        "tost_margin_min": {
+          "m8": 0.004258926569768044
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.10664752079028504,
+      "mdd_holm": 0.004029860564876682,
+      "smallest_margin_holm": 0.003763159555280344,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.5",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L4-readme-s2",
+      "metric": "ndcg",
+      "test": "noninferiority",
+      "margin": 0.00488442987241099,
+      "higher_is_better": true,
+      "development_difference": 0.010149290101981347,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.010149290101981347,
+        "sd_d": 0.08538238343143591,
+        "sd_plain": 0.08538238343143591,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.003226320662457137
+        },
+        "ni_margin_min": {
+          "m8": 0.003012798888165878
+        },
+        "tost_margin_min": {
+          "m8": 0.0034097117184874156
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.08538238343143591,
+      "mdd_holm": 0.003226320662457137,
+      "smallest_margin_holm": 0.003012798888165878,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.6",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-cuda-fp32",
+      "b": "A/L7-label-twin-s3-original-hybrid-aug-cuda-fp32",
+      "metric": "ndcg",
+      "test": "two_sided",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.01798044999679183,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.01798044999679183,
+        "sd_d": 0.09622960159700177,
+        "sd_plain": 0.09622960159700175,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.003636201514821122
+        },
+        "ni_margin_min": {
+          "m8": 0.003395553333702676
+        },
+        "tost_margin_min": {
+          "m8": 0.0038428910864751926
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.09622960159700177,
+      "mdd_holm": 0.003636201514821122,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.7",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "metric": "ndcg",
+      "test": "tost",
+      "margin": 0.0012211074681027475,
+      "higher_is_better": true,
+      "development_difference": -0.0005585725658260456,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": -0.0005585725658260456,
+        "sd_d": 0.027469831056619928,
+        "sd_plain": 0.027469831056619928,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.0010379949583317596
+        },
+        "ni_margin_min": {
+          "m8": 0.0009692992059884126
+        },
+        "tost_margin_min": {
+          "m8": 0.0010969968404997866
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.027469831056619928,
+      "mdd_holm": 0.0010379949583317596,
+      "smallest_margin_holm": 0.0010969968404997866,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F1.8",
+      "a": "B/B-hybrid-rrf",
+      "b": "B/B-bm25",
+      "metric": "dcg@10_lower",
+      "test": "two_sided",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.08995276439540545,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.08995276439540545,
+        "sd_d": 0.4148346824611204,
+        "sd_plain": 0.41483468246112043,
+        "n_test": 8956,
+        "mdd": {
+          "m8": 0.015675244163251976
+        },
+        "ni_margin_min": {
+          "m8": 0.014637837688088651
+        },
+        "tost_margin_min": {
+          "m8": 0.016566259000705207
+        }
+      },
+      "family": "family1",
+      "m": 8,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters. catalog cluster credit; plain-product bounds descriptive",
+      "sd_d": 0.4148346824611204,
+      "mdd_holm": 0.015675244163251976,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F2.1",
+      "a": "B/B-trained-dense-mined-s2-22d20f3e7faad9bf",
+      "b": "B/B-dense",
+      "metric": "dcg@10_lower",
+      "test": "two_sided",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.05569165243617649,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.05569165243617649,
+        "sd_d": 0.6271136781819033,
+        "sd_plain": 0.6271136781819031,
+        "n_test": 8956,
+        "mdd": {
+          "m2": 0.020429894833423338
+        },
+        "ni_margin_min": {
+          "m2": 0.018564919408233994
+        },
+        "tost_margin_min": {
+          "m2": 0.021480151508078214
+        }
+      },
+      "family": "family2",
+      "m": 2,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters. catalog cluster credit; plain-product bounds descriptive",
+      "sd_d": 0.6271136781819033,
+      "mdd_holm": 0.020429894833423338,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "F2.2",
+      "a": "B/B-final-v2-8b8a2e35563449f890e547da",
+      "b": "B/B-bm25",
+      "metric": "dcg@10_lower",
+      "test": "two_sided",
+      "margin": 0.0,
+      "higher_is_better": true,
+      "development_difference": 0.15400912052367816,
+      "development_power": {
+        "n_dev": 4068,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 4068,
+        "mean_diff": 0.15400912052367816,
+        "sd_d": 0.721447011354914,
+        "sd_plain": 0.7214470113549138,
+        "n_test": 8956,
+        "mdd": {
+          "m2": 0.023503053884264317
+        },
+        "ni_margin_min": {
+          "m2": 0.021357540250031424
+        },
+        "tost_margin_min": {
+          "m2": 0.024711295014137307
+        }
+      },
+      "family": "family2",
+      "m": 2,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters. catalog cluster credit; plain-product bounds descriptive",
+      "sd_d": 0.721447011354914,
+      "mdd_holm": 0.023503053884264317,
+      "smallest_margin_holm": null,
+      "n_dev": 4068,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 4068,
+      "n_test": 8956
+    },
+    {
+      "id": "S1",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L1-bm25-tuned",
+      "metric": "ndcg",
+      "test": "noninferiority",
+      "margin": 0.00488442987241099,
+      "higher_is_better": true,
+      "development_difference": 0.09210448931054603,
+      "development_power": {
+        "n_dev": 320,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 320,
+        "mean_diff": 0.09210448931054603,
+        "sd_d": 0.14330303671867273,
+        "sd_plain": 0.14330303671867273,
+        "n_test": 633,
+        "mdd": {
+          "m4": 0.019020084829199282
+        },
+        "ni_margin_min": {
+          "m4": 0.017560239653051417
+        },
+        "tost_margin_min": {
+          "m4": 0.020065987956453465
+        }
+      },
+      "family": "slices",
+      "m": 4,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.14330303671867273,
+      "mdd_holm": 0.019020084829199282,
+      "smallest_margin_holm": 0.017560239653051417,
+      "n_dev": 320,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 320,
+      "n_test": 633
+    },
+    {
+      "id": "S2",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L1-bm25-tuned",
+      "metric": "ndcg",
+      "test": "noninferiority",
+      "margin": 0.00488442987241099,
+      "higher_is_better": true,
+      "development_difference": 0.02740149013944644,
+      "development_power": {
+        "n_dev": 350,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 350,
+        "mean_diff": 0.02740149013944644,
+        "sd_d": 0.0841186393087999,
+        "sd_plain": 0.0841186393087999,
+        "n_test": 781,
+        "mdd": {
+          "m4": 0.010051378632087295
+        },
+        "ni_margin_min": {
+          "m4": 0.009279906961931442
+        },
+        "tost_margin_min": {
+          "m4": 0.010604097951634018
+        }
+      },
+      "family": "slices",
+      "m": 4,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.0841186393087999,
+      "mdd_holm": 0.010051378632087295,
+      "smallest_margin_holm": 0.009279906961931442,
+      "n_dev": 350,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 350,
+      "n_test": 781
+    },
+    {
+      "id": "S3",
+      "a": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "b": "A/L1-bm25-tuned",
+      "metric": "ndcg",
+      "test": "noninferiority",
+      "margin": 0.00488442987241099,
+      "higher_is_better": true,
+      "development_difference": 0.02999594058184097,
+      "development_power": {
+        "n_dev": 104,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 104,
+        "mean_diff": 0.02999594058184097,
+        "sd_d": 0.0796844558644374,
+        "sd_plain": 0.0796844558644374,
+        "n_test": 223,
+        "mdd": {
+          "m4": 0.017818867185920306
+        },
+        "ni_margin_min": {
+          "m4": 0.016451218853150994
+        },
+        "tost_margin_min": {
+          "m4": 0.0187987160709931
+        }
+      },
+      "family": "slices",
+      "m": 4,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.0796844558644374,
+      "mdd_holm": 0.017818867185920306,
+      "smallest_margin_holm": 0.016451218853150994,
+      "n_dev": 104,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 104,
+      "n_test": 223
+    },
+    {
+      "id": "S4",
+      "a": "A/L5-lambdamart-s1",
+      "b": "A/L5-lambdamart-noneg-s1",
+      "metric": "violation@1",
+      "test": "superiority",
+      "margin": 0.0,
+      "higher_is_better": false,
+      "development_difference": -0.35064935064935066,
+      "development_power": {
+        "n_dev": 308,
+        "n_dev_excluded": 0,
+        "n_dev_clusters": 308,
+        "mean_diff": -0.35064935064935066,
+        "sd_d": 0.47794984993715767,
+        "sd_plain": 0.47794984993715767,
+        "n_test": 617,
+        "mdd": {
+          "m4": 0.06425377653593739
+        },
+        "ni_margin_min": {
+          "m4": 0.05932211789363365
+        },
+        "tost_margin_min": {
+          "m4": 0.06778705340721923
+        }
+      },
+      "family": "slices",
+      "m": 4,
+      "status": "Frozen registered development pair. Projected test detectability using query_norm clusters.",
+      "sd_d": 0.47794984993715767,
+      "mdd_holm": 0.06425377653593739,
+      "smallest_margin_holm": null,
+      "n_dev": 308,
+      "n_dev_excluded": 0,
+      "n_dev_clusters": 308,
+      "n_test": 617
+    }
+  ],
+  "source_hashes": {
+    "prereg/prereg.yaml": "2d1ba38592a0fce7078153d9975dc0e994344bcb612a977c116e0bdedaed0267",
+    "results/final_registration_summary.json": "4edc8339888e2f5dc631ef0bb6096b81615a421ec5239b220da8d9ef45e448be",
+    "results/confirmatory/family1.json": "d8e2b79aa444588666a5db87a2aa36ce5beb8bd0441e6d2ac3559db9eee0ab9b",
+    "results/confirmatory/family2.json": "0e471251ba8d2433a77d56926c17bbae17703ef9993883754783f7260d118631"
+  },
+  "ledger": {
+    "path": "ledger/access_ledger.jsonl",
+    "sha256": "40e5642281d15c24a58670fad1a65388dab3e82fab0b124a26d05ab939d19e9e"
+  },
+  "scope": "Copied frozen development power with the registered margins and query populations."
+}

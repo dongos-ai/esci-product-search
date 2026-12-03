@@ -1,0 +1,30 @@
+{
+  "protected_source_sha256": {
+    "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+    "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+    "augmented_ltr.py": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+    "confirmatory.py": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+    "sealing.py": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+    "evaluator.py": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+    "stats.py": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+    "reporting.py": "fd4db2cdb07c10a1c6272ddee2961cea33b6547a4c8635cbac9f9e3ba543d8f9",
+    "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2"
+  },
+  "index_code_sha256": "e961aadbc2b1d9232436f45e3f65ff597075ed8b9a333f5d1854f72b41db828d",
+  "tokenizer_sha256": "3287300c593b5f2f673c99ee10d7d879571101b2645ce69d0f50faba81834aa8",
+  "kernel_sha256": "660a89805d0140649979e3477e7992673cb416cdd33ce81a6d40460db98a93ea",
+  "report_cache_code_sha256": "3a12f4befd502ee48d1cc63118e14bfe0784db14361d468e4a15db6b89504445",
+  "confirmatory_analysis_identity": {
+    "confirmatory.py": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+    "sealing.py": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+    "stats.py": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+    "evaluator.py": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+    "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "reporting.py": "fd4db2cdb07c10a1c6272ddee2961cea33b6547a4c8635cbac9f9e3ba543d8f9"
+  }
+}

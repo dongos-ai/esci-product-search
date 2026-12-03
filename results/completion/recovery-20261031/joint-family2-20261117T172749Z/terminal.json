@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "family": "family2",
+  "git_head": "34f755e02fcca8687dc0b08c1dd779338e1437f0",
+  "prereg_sha256": "2d1ba38592a0fce7078153d9975dc0e994344bcb612a977c116e0bdedaed0267",
+  "started_utc": "2026-11-17T17:27:49.1491327+00:00",
+  "ended_utc": "2026-11-17T17:28:17.0279604+00:00",
+  "stdout_sha256": "aa68fdafc624d77d8f7cfa10b57ab83b5bbf886766062be8692885bdabe1fc5e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

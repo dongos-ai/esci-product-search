@@ -1,0 +1,6 @@
+extend = "pyproject.toml"
+
+[lint.per-file-ignores]
+# _shard_plan's exact source is part of the persisted BM25 index identity. Its synchronous
+# adjacent-pair zip is intentional; even adding a source noqa would invalidate that index.
+"src/esci_search/bm25.py" = ["RUF007"]

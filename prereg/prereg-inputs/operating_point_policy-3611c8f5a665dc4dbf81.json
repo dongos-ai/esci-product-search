@@ -1,0 +1,100 @@
+{
+  "format": "esci-operating-point-prospective-policy-v1",
+  "declared_utc": "2026-10-31T04:35:55.021697+00:00",
+  "phase": "before original augmented full student development scores and final held-out family reads",
+  "canonical_student_dev_runs_present": [],
+  "scope": "Development selection screens and empirical Pareto; no confirmatory development equivalence claim. Final single selected A quantization test retains original delta_int8 and is frozen jointly before held-out reads.",
+  "inputs": {
+    "results\\hybrid_full_dev.json": "5ab7b8e6910c7daea3d012285f15965604ab0371aa0abfcd038b87bee2acabae",
+    "results\\compression_budget_dev.json": "14242fe8647a90ac940defa891fcfd79e3f9aa0cd23127446d8fa0e269c066a8",
+    "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "results\\completion\\operating_point_requests.json": "aae3546d745482956ba3ad75b8104e5936f4814e696a3365d971db34f5270676"
+  },
+  "primary_student": {
+    "rule": "Canonical augmented distilled tbc/64 median-dev nDCG seed S under existing prospective seed policy; score all three seeds before selection",
+    "matched_control": "Label MarginMSE seed S remains F1.6 control even if another label seed serves",
+    "label_fallback": "Use primary distilled checkpoint unless its canonical FP32 A teacher-NI screen at delta_distill fails AND the label arm own median-dev seed has strictly greater full-list A dev nDCG. In that case serve label median, record actual differences/NI results/reason. Failed distillation goal remains reported; do not switch target/field recipes post hoc."
+  },
+  "margins": {
+    "protocol_A": {
+      "units": "corrected-linear full-list nDCG",
+      "delta_total": 0.00488442987241099,
+      "delta_distill": 0.0036633224043082424,
+      "delta_int8": 0.0012211074681027475,
+      "rule": "delta_total = 0.1*(teacher - tuned BM25)_dev; 75% distillation,25% quantization"
+    },
+    "catalog_quantization_screen": {
+      "units": "plain product-ID raw DCG@10",
+      "anchor": "Frozen base v1 RRF minus BM25 development lower-bound difference, evaluated in the same plain product-ID unit as the shared-unknown gate",
+      "rrf_lower": 1.0332272665204432,
+      "bm25_lower": 0.946993474403913,
+      "lower_bound_gap": 0.08623379211653015,
+      "budget_fraction": 0.025,
+      "margin": 0.0021558448029132538,
+      "interpretation": "Independent prospective tolerance choice, mirroring 10 percent total times 25 percent quantization allocation in catalog units; observed lower-bound gap is not proof of true catalog relevance gain. Do not convert A nDCG into raw DCG or enlarge margin after a failed screen.",
+      "shared_unknown_test": "IUT: lower confidence bound of shared-label delta greater than negative margin AND upper confidence bound less than margin"
+    },
+    "endpoint_proxy": {
+      "units": "plain judged-normalized nDCG@10 endpoint proxy",
+      "margin": 0.0006301695671486765,
+      "interpretation": "Descriptive only; passing both endpoints does not establish shared-unknown-label equivalence."
+    }
+  },
+  "grid": {
+    "rerank_k": [
+      10,
+      20,
+      50
+    ],
+    "deployment_max_length": [
+      32,
+      64,
+      128
+    ],
+    "precision": [
+      "fp32",
+      "int8"
+    ],
+    "trained_cap": 64,
+    "upstream_variants": [
+      "paired LTR present",
+      "LTR deleted"
+    ],
+    "checkpoint": "One fixed chosen original student checkpoint; no target/field search for serving",
+    "batching": "Each query actual selected K scored again as a whole selected head, preserving original order; no truncation of K50 predictions to claim K10/K20 behavior",
+    "exports": "Same trained weights at all deployment caps; validate FP32 parity and full immutable exports",
+    "quality": "Full 4068 dev population; exact candidate traces for each upstream variant, K prefixes and batch composition",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 0
+  },
+  "eligibility_screens": {
+    "fp32_quality_goal": "Protocol A FP32 NI to teacher at delta_distill and reproduced L4 at delta_total; goals reported for each length, not assumed from export parity",
+    "int8": "Requires corresponding FP32 quality-goal screens, A NI to both teacher and reproduced L4 at delta_total, A int8-vs-FP32 TOST at delta_int8 and robust catalog shared-unknown IUT at independently specified raw margin. Proxy endpoints alone never make int8 eligible.",
+    "statistics": "These repeated development screens are model-selection diagnostics, with trial counts disclosed. No familywise dev success claim; selected held-out F1.7 has the frozen Holm family.",
+    "catalog_goal": "Both cluster-credit lower and upper mean DCG@10 differences against BM25 positive for quality-goal selection; significance claims additionally require paired intervals/tests and selection disclosure. Neither endpoint alone is an unbiased catalog win.",
+    "quality_goal_boolean": "For FP32: teacher NI at delta_distill AND reproduced-L4 NI at delta_total on full-list A, AND strictly positive mean cluster-credit DCG@10 lower and upper differences against B BM25. For int8: corresponding FP32 point passes these goals AND its own teacher and reproduced-L4 A NI at delta_total pass AND its OWN mean cluster-credit DCG@10 lower and upper differences against B BM25 are both strictly positive AND both mandatory quantization screens pass. Catalog mean signs are selection goals, not significance or true-relevance claims."
+  },
+  "latency": {
+    "host": "Named Windows 9800X3D host, two SMT siblings of one physical core, two explicitly controlled numeric threads; local deployment proxy",
+    "grid": "Use frozen serving.benchmark(engine, sample_queries, warmup=10, repeats=1) library API, with the exact256 uniform dev request sample and order in results/completion/operating_point_requests.json. This avoids the CLI first-sorted-ID subset. Quality still uses all4068 dev queries. Archive each returned benchmark to a unique cell path with bundle/source/runtime/actual affinity/cap provenance; do not overwrite results/serving_latency.json between cells. Measure actual pipeline, not sum of marginal stage p95s. Run without overlapping task-owned CPU workloads on measured siblings.",
+    "screen_p95_ms": 300,
+    "screen_scope": "Warm end-to-end local in-process p95 for Pareto selection; not open-loop HTTP or cloud SLA",
+    "final_http": "Repeat closed concurrency1/2/5 and Poisson offered1/2/5QPS on final bundle, 1000 offered requests per open-loop level, with rejection/acceptance, transport/semantic errors, conditional p95/p99 and CPU/RAM/cold-start evidence. Original <=300ms at1QPS and <=200ms at2QPS are reference goals, not automatic availability claims.",
+    "grid_request_sample": {
+      "path": "results\\completion\\operating_point_requests.json",
+      "sha256": "aae3546d745482956ba3ad75b8104e5936f4814e696a3365d971db34f5270676",
+      "requests": 256,
+      "warmup": 10,
+      "repeats": 1,
+      "scope": "Finite uniform development sample; one warm in-process request per sampled query. Not a production workload or long-run p99 claim."
+    }
+  },
+  "selection": {
+    "rule": "Define quality_goal exactly as eligibility_screens.quality_goal_boolean. Prefer cells passing quality_goal and timing screen. Retain every cell within1e-12 of the global maximum cluster-credit DCG@10 lower mean in that eligible set; then within1e-12 of the global maximum upper mean in the retained set. Minimize unrounded measured p95, K, deployment length; then prefer FP32, LTR deleted, and finally lexicographically smallest immutable cellID. CellID binds upstream bundle identity,K,length,precision and checkpoint.",
+    "if_no_goal_passing_cell": "Publish failed goals. Choose experimental reference among timing-screen cells by the same lower/upper/tie order; if none passes timing use all valid FP32 cells by that order. Every int8 cell failing or unidentified on either mandatory quantization screen is excluded from all selections, including this fallback. Do not call an experimental fallback a passing deployment/compression gate.",
+    "int8_failure": "Exclude int8 when either A TOST or robust catalog screen fails or is unidentified; retain FP32 and report quantization evidence without a free-quality claim.",
+    "delete_ltr": "Publish same-K comparisons and the closest measured equal-p95 pair from the fixed grid with common length/precision; record actual p95 gap. Only call it matched latency when relative gap <=10 percent. Otherwise report nearest observed points without interpolating quality.",
+    "v2_shift": "Primary learned-retriever candidate-shift comparison keeps the v1 chosen student weights,K,length,precision and per-query batching fixed; pair learned index and train-B LTR contracts exactly. Re-evaluate robust B quantization on the learned candidate trace before retaining common int8; if it fails or remains unidentified, both primary branches use common FP32 with reason recorded before family reads. Any optional differently configured v2 point needs separate paired A and robust B evidence and cannot inherit the primary F1.7 result."
+  },
+  "failure_reporting": "Negative gates, missing cloud credentials, unidentified unknown-label equivalence and hardware-specific limitations remain explicit. Optional paid judge/TREC remain outside this empirical core; no invented human/online outcomes."
+}

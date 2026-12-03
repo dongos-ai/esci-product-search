@@ -1,0 +1,67 @@
+import datetime,hashlib,importlib.util,io,json,math
+from pathlib import Path
+from esci_search import loadtest
+loadtest.cap_memory(4);loadtest.pin([8,9,10,11])
+import pyarrow.parquet as pq
+from esci_search import config,student,text
+cache=config.artifacts_dir()/'student/token-audit/minilm-l6-max64'
+script=Path('scripts/audit_student_tokens.py').resolve()
+def sha(path):
+    digest=hashlib.sha256()
+    with Path(path).open('rb') as handle:
+        while block:=handle.read(1<<20):digest.update(block)
+    return digest.hexdigest()
+def identity(value):return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+def save(path,value):
+    path=Path(path);temporary=path.with_name(path.name+'.part');temporary.write_text(json.dumps(value,indent=2,allow_nan=False)+'\n',encoding='utf-8');temporary.replace(path)
+if sha(script)!='f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018':raise RuntimeError('frozen audit source changed')
+recipe=json.loads((cache/'recipe.json').read_bytes());summary_raw=(cache/'summary.json').read_bytes();summary=json.loads(summary_raw)
+if recipe['identity']!='c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2' or identity(recipe['recipe'])!=recipe['identity'] or sha(cache/'recipe.json')!='1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e':raise RuntimeError('recipe identity/bytes changed')
+if not summary['complete'] or summary['recipe_id']!=recipe['identity'] or summary['recipe']!=recipe['recipe'] or summary['rows']!=3528804 or set(summary['templates'])!={'tbc','tbcb','tbcd'} or any(v['rows']!=3528804 for v in summary['templates'].values()):raise RuntimeError('all three populations must be complete before final report')
+if identity({k:v for k,v in summary.items() if k!='identity'})!=summary['identity']:raise RuntimeError('summary identity mismatch')
+spec=importlib.util.spec_from_file_location('frozen_token_audit_verification',script);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+pool=config.artifacts_dir()/'student/pools/B-hybrid-rrf-k200/pairs.parquet';catalog=text.products_clean_path();tokenizer=student._resolve_source(student.MODEL_ID)
+if module.sources(pool,catalog,tokenizer)!=recipe['recipe']['sources']:raise RuntimeError('current pool/catalog/tokenizer/source hashes differ from audited recipe')
+N,B=3528804,2048
+fields=('rows','pair_tokens','pair_max','document_tokens','document_max','truncated_rows','different_rows')
+proof_rows=[];checks={};base_keys={}
+for template in ('tbc','tbcb','tbcd'):
+    paths=sorted((cache/'parts'/template).glob('batch-*.json'))
+    if len(paths)!=math.ceil(N/B):raise RuntimeError('wrong checkpoint batch population')
+    total={key:0 for key in fields}
+    for index,path in enumerate(paths):
+        raw=path.read_bytes();record=json.loads(raw);start=index*B;stop=min(start+B,N)
+        if path.name!=f'batch-{start:09d}.json' or record['recipe_id']!=recipe['identity'] or record['template']!=template or record['start']!=start or record['stop']!=stop or record['counters']['rows']!=stop-start:raise RuntimeError('checkpoint has a gap/overlap/wrong population')
+        if identity({k:v for k,v in record.items() if k!='identity'})!=record['identity']:raise RuntimeError('checkpoint identity mismatch')
+        if template=='tbc':base_keys[index]=record['keys_sha256']
+        elif record['keys_sha256']!=base_keys[index]:raise RuntimeError('field checkpoint input-key order differs from TBC')
+        row={'file':str(path),'sha256':hashlib.sha256(raw).hexdigest(),'start':start,'stop':stop,'keys_sha256':record['keys_sha256']}
+        if template=='tbc':
+            parquet=path.with_suffix('.parquet');data=parquet.read_bytes();observed=hashlib.sha256(data).hexdigest()
+            meta=pq.ParquetFile(io.BytesIO(data))
+            if observed!=record['capped_ids_sha256'] or meta.metadata.num_rows!=stop-start or meta.schema_arrow.names!=['input_ids']:raise RuntimeError('TBC capped-ID bytes/schema/row count mismatch')
+            row['capped_ids_sha256']=observed
+        proof_rows.append(row)
+        counters=record['counters']
+        if set(counters)!=set(fields) or any(type(counters[key]) is not int or counters[key]<0 for key in fields) or counters['truncated_rows']>stop-start or counters['different_rows']>stop-start:raise RuntimeError('invalid checkpoint counters')
+        for key in fields:total[key]=max(total[key],counters[key]) if key.endswith('_max') else total[key]+counters[key]
+    if total['rows']!=N or module.summarize(total)!=summary['templates'][template]:raise RuntimeError('checkpoint aggregate differs from full-population summary')
+    checks[template]={'batches':len(paths),'rows':total['rows'],'counters':total,'key_order_matches_tbc':True}
+proof_path=config.artifacts_dir()/'student/token-audit-checkpoints-final.json'
+save(proof_path,{'recipe_id':recipe['identity'],'rows_per_template':N,'checkpoint_files':proof_rows})
+handoff=json.loads(Path('results/completion/student-token-audit-paused.json').read_bytes());historical=handoff['invocations'];owned=[]
+for row in historical:
+    if sha(row['log'])!=row['sha256']:raise RuntimeError('historical log checksum changed')
+for path in sorted(cache.parent.parent.glob('token-audit-block-*-profile.json')):
+    row=json.loads(path.read_bytes());limit=row['memory_limit']['bytes'];required=row.get('required_free_physical_bytes',5*2**30)
+    if row['status'] not in ('partial','complete') or sha(row['log'])!=row['log_sha256'] or row['script_sha256']!=sha(script) or row['recipe_sha256']!=sha(cache/'recipe.json'):raise RuntimeError('owned invocation provenance changed')
+    if row['preflight_available_physical_bytes']<required or row['memory']['peak_commit_bytes']>limit or limit not in (3*2**30,4*2**30) or row['affinity']!=[8,9,10,11]:raise RuntimeError('owned resource contract violated')
+    owned.append(row)
+if not owned or owned[-1]['status']!='complete':raise RuntimeError('last owned invocation did not finish')
+blocks=historical+owned
+report={'format':'esci-student-token-audit-verified-v1','status':'complete','complete':True,'verified_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':summary['scope'],'recipe_id':recipe['identity'],'recipe':recipe['recipe'],'script_sha256':sha(script),'recipe_sha256':sha(cache/'recipe.json'),'summary_path':str(cache/'summary.json'),'summary_sha256':hashlib.sha256(summary_raw).hexdigest(),'rows_per_template':N,'metrics':summary['templates'],'checkpoint_validation':checks,'checkpoint_manifest':{'path':str(proof_path),'sha256':sha(proof_path),'files':len(proof_rows)},'historical_blocks':historical,'owned_blocks':owned,'compute':{'reported_audit_wall_seconds_sum':sum(r['reported_invocation_wall_seconds'] for r in blocks),'owned_wrapper_wall_seconds_sum':sum(r['wrapper_wall_seconds'] for r in owned),'owned_process_cpu_seconds_sum':sum(r['cpu_seconds'] for r in owned),'scope':'Reported audit durations exclude some startup and overlap wrapper durations; do not add the two. Historical wrapper/CPU totals were not recorded. Resource waits excluded; concurrent GPU work is separate.'},'peak_commit_bytes':max(r['memory']['peak_commit_bytes'] for r in blocks),'peak_working_set_bytes':max(r['memory']['peak_working_set_bytes'] for r in blocks),'operational_cap_change':{'initial_bytes':3*2**30,'authorized_bytes_from_block14':4*2**30,'minimum_free_physical_bytes_from_block14':7*2**30,'reason':'Observed description-phase peak3220819968 bytes was405504 bytes below old3GiB cap; root authorized bounded4GiB without changing scientific recipe.'},'limits':['All statistics are candidate-pair weighted over the train pool, not unique products or equal-weight queries.','No percentiles or cap32/cap128 truncation rates were recorded by the frozen audit.','Unpadded input-ID/tokenizer evidence only; not model efficacy, teacher ModernBERT tokens, GPU work, measured training memory or test-label access.']}
+report['identity']=identity(report)
+save('results/student_token_audit.json',report)
+save('results/completion/student-token-audit-progress.json',report)
+save('results/completion/student-token-audit-resume.json',{'status':'complete','worker_active':False,'recipe_id':recipe['identity'],'completed_rows':{key:value['rows'] for key,value in summary['templates'].items()},'report':'results/student_token_audit.json','report_sha256':sha('results/student_token_audit.json'),'verified_utc':report['verified_utc']})
+print(json.dumps({'status':report['status'],'rows':N,'metrics':report['metrics'],'checkpoint_files':len(proof_rows),'peak_commit_gib':report['peak_commit_bytes']/2**30,'reported_audit_wall_seconds_sum':report['compute']['reported_audit_wall_seconds_sum'],'report_sha256':sha('results/student_token_audit.json')},allow_nan=False))

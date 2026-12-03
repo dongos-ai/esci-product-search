@@ -1,0 +1,391 @@
+[
+  {
+    "query_id": 43793,
+    "cause": [
+      "brand",
+      "uncertain"
+    ],
+    "review_note": "Both systems keep the G5-branded peep sight first. The loss comes from lower-ranked changes, including a Precision Peeps Substitute moving 12 to 6 while non-G5 Exact sights and an installer fall. Brand intent and the broad Exact labels complicate the interpretation."
+  },
+  {
+    "query_id": 44880,
+    "cause": [
+      "brand",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The PowerBook G4 charger remains first, but an HP Pavilion adapter labeled Substitute rises 10 to 5 while Apple/USB-C items labeled Exact fall. The displayed product titles create device-compatibility and grade ambiguity; the evidence does not prove incorrect labels."
+  },
+  {
+    "query_id": 45991,
+    "cause": [
+      "size_color",
+      "uncertain"
+    ],
+    "review_note": "The top changes from a Confetti Silver complete PopGrip to a Sparkle Rose top-only PopTop, both labeled Exact. A Halo Tidepool Substitute also rises 9 to 6. Finish and accessory distinctions may matter, but these examples cannot fully explain the tiny full-list loss."
+  },
+  {
+    "query_id": 46713,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Several goody-bag products labeled Exact exchange ranks, while kraft handled bags fall 2 to 9. The requested one-day delivery is absent from the displayed catalog evidence, so delivery satisfaction or its role in this loss cannot be established."
+  },
+  {
+    "query_id": 47439,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The Amazing Greg Stone remains the Exact top result. The harmed Exact items include Stones into Schools and an electrical-insulation book, while other books rise. The short personal-name query may refer to an author or performer; the shown titles do not resolve that intent."
+  },
+  {
+    "query_id": 48157,
+    "cause": [
+      "other"
+    ],
+    "review_note": "Exact boho maxi skirts fall from 4 to 11 and 7 to 10, while Substitute belly-dance hip scarves rise to 4 and 6. The observed loss reflects confusion between full skirts and related wrap or scarf accessories rather than an explicit requested color or size."
+  },
+  {
+    "query_id": 48708,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The EIMIN Exact halter top falls from 1 to 8, but other Exact halter tops rise to 1 and 3. All displayed harmed/helped examples are Exact, so this excerpt does not identify a specific cause of the small full-list nDCG loss."
+  },
+  {
+    "query_id": 52195,
+    "cause": [
+      "brand",
+      "uncertain"
+    ],
+    "review_note": "For the exact-looking HX keyboard identifier, HyperX products rise while DURGOD and Cooler Master keyboards labeled Exact fall. This suggests model or brand matching affects ranks, but the displayed titles do not establish compatibility with the requested identifier or explain the grading."
+  },
+  {
+    "query_id": 52567,
+    "cause": [
+      "negation",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The query excludes horns. A detachable-horn wig labeled Exact falls 4 to 38, consistent with an overly literal horns penalty; a horns-only accessory is also labeled Exact and falls. That accessory grade deserves review, while detachable horns could explain some apparent conflict."
+  },
+  {
+    "query_id": 52657,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "Exact iced-chain necklaces change places and a stainless-steel cartoon pendant rises 12 to 6. Both systems still show an Exact iced-out necklace first. Distinguishing a chain from a pendant may contribute, but the displayed grades do not isolate the full-list loss."
+  },
+  {
+    "query_id": 54239,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The same Exact iPhone-compatible headphones remain first. Other displayed earphones explicitly list iPhone 7 and are all labeled Exact while exchanging lower ranks, so this evidence does not isolate a compatibility or product-type cause for the loss."
+  },
+  {
+    "query_id": 55488,
+    "cause": [
+      "other"
+    ],
+    "review_note": "Both top results are Complement microwave accessories rather than ovens. A Japanese hot-pad holder rises to first while the Toshiba microwave, labeled Substitute, falls 8 to 10. The ranking appears to favor Japanese-accessory wording over the appliance itself."
+  },
+  {
+    "query_id": 55693,
+    "cause": [
+      "other",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The Xbox console/game bundle remains first, but the base Xbox game falls 2 to 4 and the deluxe game falls 4 to 13 while a deluxe upgrade and Jedi-branded hard drive rise. Game-versus-accessory intent is ambiguous, and the hard drive's Exact grade merits review without establishing label error."
+  },
+  {
+    "query_id": 55923,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The same Exact T-bar jewelry display stays first. The other shown stands and wall racks are also Exact and plausibly match jewelry bar, including the multipurpose towel/jewelry stand. Their rank changes do not identify a clear constraint violation."
+  },
+  {
+    "query_id": 56379,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The Joysway boat remains the Exact top result, but an Atomik receiver labeled Complement rises 7 to 2 while Substitute complete RC boats fall from 5 to 10 and 9 to 12. This is a concrete accessory-versus-complete-product ordering error."
+  },
+  {
+    "query_id": 58096,
+    "cause": [
+      "brand",
+      "other"
+    ],
+    "review_note": "An Irrelevant spot-the-difference book containing without and border rises to first, while Exact children's posters from Motivation Without Borders fall to 8 and 9. The examples support failure to distinguish a name/brand phrase from incidental title-word overlap; they do not prove a negation-parser cause."
+  },
+  {
+    "query_id": 59214,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The K-Y Ultragel Exact result remains first. Several K-Y Jelly products, all labeled Exact, move in opposite directions across pack counts. The query states no quantity, and these examples do not establish why the aggregate ranking became worse."
+  },
+  {
+    "query_id": 60028,
+    "cause": [
+      "other",
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "Despite the correct 16-ounce multicolor glitter staying first, small empty 5.5ml lip-balm tubes labeled Substitute rise 9 to 2 ahead of actual glitter. A DIY water-bottle kit is labeled Exact and rises to 3, raising a product-type grading question rather than proving label noise."
+  },
+  {
+    "query_id": 60159,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "A four-person tent labeled Substitute remains first for large camping tents while eight-person Exact tents fall 2 to 3 and 7 to 12. The displayed person capacities provide concrete evidence that the ranking underweights the requested large-capacity intent."
+  },
+  {
+    "query_id": 60318,
+    "cause": [
+      "size_color",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The new top vinyl glove explicitly says Medium, Latex Free and Powder Free but is Substitute. A matching Medium Exact pack falls 2 to 6 while a Large nitrile product labeled Exact rises 16 to 5. Size handling and the inconsistent-looking grades require review; the text alone does not prove label error."
+  },
+  {
+    "query_id": 60748,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The promoted Relaxzen Exact recliner's bullets explicitly confirm bonded leather, massage motors and lumbar heat. The harmed chairs are also Exact leather massage recliners. The top swap satisfies the stated attributes, so the excerpt does not establish a specific cause of the small loss."
+  },
+  {
+    "query_id": 61379,
+    "cause": [
+      "other"
+    ],
+    "review_note": "Both top choices are Exact LEGO storage buckets, but a LEGO Classic brick-building kit labeled Substitute rises 11 to 5 while an Exact storage head falls to 9. The lower-rank error favors a toy set over the storage-container intent."
+  },
+  {
+    "query_id": 61524,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "A reversible hood explicitly listing both T6 and T7 falls 1 to 3, while a tulip hood listing T6 and T7i rises to first; both are Exact. Different lens versions and 58mm fittings appear in the titles, but camera names alone do not establish which hood is compatible."
+  },
+  {
+    "query_id": 62254,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The new first result explicitly has Light Blue in its color field, while the prior first result mentions alert lights and Blue; both are Exact. Other light-blue Exact helmets swap ranks. These examples do not show a clear color violation causing the small metric loss."
+  },
+  {
+    "query_id": 62550,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The lumberjack-plaid Exact top stays first, but an Exact buffalo-plaid shirt falls 4 to 10 while generic first-birthday bodysuits rise. Their bullets discuss birthday apparel without establishing a lumberjack theme. Theme matching is a plausible issue, but unseen graphics and broad Exact grades leave uncertainty."
+  },
+  {
+    "query_id": 65879,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The same Exact mini basket remains first and its bullets explicitly mention mini discs and markers. Other mini baskets and a portable target, all Exact, move in opposite directions. The excerpt does not establish the intended size or isolate why full-list nDCG fell."
+  },
+  {
+    "query_id": 66027,
+    "cause": [
+      "other"
+    ],
+    "review_note": "Both systems retain the Marvis Maisel limited-edition set labeled Irrelevant at first, while the Revlon Maisel lipstick set labeled Exact falls 6 to 7. The relevant lipstick product loses rank despite the competing title sharing the entertainment-property words."
+  },
+  {
+    "query_id": 66529,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Only the unchanged Maxi Climber Exact top result is displayed; the harmed and helped lists are empty. This provides insufficient evidence to attribute the small full-list loss to brand, attributes, or any particular product mismatch."
+  },
+  {
+    "query_id": 66878,
+    "cause": [
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "A book explicitly titled Mindfulness and Practice of Meditation, labeled Substitute, replaces another meditation-and-mindfulness book labeled Exact. Other similarly topical books are Exact. The broad query makes the E/S distinction hard to justify from these texts alone, warranting review rather than a claim of proven label noise."
+  },
+  {
+    "query_id": 67949,
+    "cause": [
+      "size_color",
+      "uncertain"
+    ],
+    "review_note": "Plain-black Kanu Substitute trunks rise to 7 and 8 while an Exact camo pair falls 5 to 9. The top item's title says camo but its color field says Flag-2. Pattern matching and conflicting metadata are relevant, while actual appearance and knee-length fit cannot be confirmed from the excerpt."
+  },
+  {
+    "query_id": 67952,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "All displayed moved products are Nike men's shorts labeled Exact, and the new top is an Exact woven training short. The colloquial swooshy wording could concern material or a logo, but the supplied text does not resolve that preference or explain the loss."
+  },
+  {
+    "query_id": 68479,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The new Exact top explicitly says Deluxe Box Set, matching the packaging request more directly than the previous album title. A Blacklist 7LP release labeled Exact falls 4 to 10. Release and format distinctions may drive rank changes, but the broad Exact labels limit causal interpretation."
+  },
+  {
+    "query_id": 68978,
+    "cause": [
+      "other"
+    ],
+    "review_note": "A controller-only AKAI MIDI pad labeled Substitute rises 6 to 2 while complete MIDI drum kits labeled Exact fall from 1 to 11 and 2 to 5. The ranking overvalues shared MIDI/drum-pad wording relative to the complete drum-instrument intent."
+  },
+  {
+    "query_id": 69042,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The Irrelevant Mike and Dave movie stays first, while The Fifth Vital and its Prelude, both Exact, drop from 2/3 to 12/11. Other Substitute books rise to 2/3. This is consistent with weak named-person/author matching, but the shown titles do not establish the books' author relationship independently."
+  },
+  {
+    "query_id": 70869,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The top remains an Irrelevant Micro USB cable whose title lists Moto X and other phones, while a USB-C cable explicitly listing Moto G7 drops 2 to 3 and another Exact Type-C cable drops 3 to 8. The supplied connector and device strings support a compatibility-specific matching failure."
+  },
+  {
+    "query_id": 71582,
+    "cause": [
+      "negation",
+      "uncertain"
+    ],
+    "review_note": "The Exact Companion listing explicitly says Without Vitamin K yet falls from 1 to 37, while a Shaklee listing also explicitly without K rises 30 to 4. The exclusion wording is not consistently respected in rank changes; the new top's actual ingredients cannot be verified from its title."
+  },
+  {
+    "query_id": 72252,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The top changes from an Exact NAS internal hard drive to an Exact complete QNAP NAS/drives bundle. Other Exact internal drives fall from 1/2 to 9/8 while a WD drive rises. The brief query leaves complete-device versus component intent unresolved, so this is not a demonstrated capacity or brand error."
+  },
+  {
+    "query_id": 72892,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The Exact Rival face mask remains first. Explicit Vision Gear rises to 2 while an Exact tactical vest falls 5 to 8 and another mask slips to 3. The shown changes mix vision protection and general game gear; their broad Exact grades do not isolate the full-list loss."
+  },
+  {
+    "query_id": 73123,
+    "cause": [
+      "other"
+    ],
+    "review_note": "A New Jersey pendant from Kiola Designs, labeled Substitute, becomes first while an Exact statement necklace falls 4 to 7. The title's New Jersey and brand's Designs supply literal word matches without establishing the requested design intent."
+  },
+  {
+    "query_id": 73723,
+    "cause": [
+      "other",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "A literal NikeCourt tennis skirt stays first but is Irrelevant, while Court sneakers and even a Court-logo cap are Exact. Sneakers fall while the cap rises to 4. The short product-line query does not expose the product-type boundary behind these grades, so label review and intent clarification are needed rather than asserting noise."
+  },
+  {
+    "query_id": 74157,
+    "cause": [
+      "other",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The correct Noir sanitizer stays first, but a different-scent Eucalyptus/Spearmint Substitute rises 18 to 6. A refillable holder labeled Exact falls 13 to 30; its bullets say it is a decorative skin to refill with sanitizer. That accessory grade warrants review and complicates attributing the metric loss."
+  },
+  {
+    "query_id": 74651,
+    "cause": [
+      "other",
+      "size_color",
+      "label_noise_suspected"
+    ],
+    "review_note": "The Exact nugget-maker top stays unchanged, but a 33.31-inch-high built-in EdgeStar rises 13 to 2 while a compact countertop Exact falls 4 to 16. EdgeStar's bullets explicitly say crescent-shaped ice, creating a nugget-form and mini-size mismatch whose Exact grade deserves review."
+  },
+  {
+    "query_id": 74718,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The query nur is too short to determine intent from the provided evidence. Both systems show the same Irrelevant Nura comic first and no harmed/helped examples are supplied, so a specific cause cannot be assigned responsibly."
+  },
+  {
+    "query_id": 76438,
+    "cause": [
+      "brand",
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The top remains a Dooge Defender-style case labeled Substitute rather than the requested OtterBox product. The harmed Exact items are Folice screen protectors, including an XS Max variant. Brand and case-versus-protector/model distinctions make these grades worth review without proving them wrong."
+  },
+  {
+    "query_id": 76733,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The correct Outer Worlds PS4 game stays first, while a Death Stranding Collector's Edition labeled Exact falls 9 to 10; another Death Stranding edition is Substitute. This different-game E/S distinction is not explained by the query and deserves label review; other PS4 Substitute games also reshuffle."
+  },
+  {
+    "query_id": 77346,
+    "cause": [
+      "label_noise_suspected",
+      "uncertain"
+    ],
+    "review_note": "The top Skin Success fade cream is Substitute even though its bullets explicitly list retinol and its title matches the requested Palmer's fade cream. The harmed Night Cream is Exact and also lists retinol. These texts do not establish the E/S boundary, so judgment ambiguity is more defensible than claiming an ingredient-matching failure."
+  },
+  {
+    "query_id": 77447,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The unchanged Exact top is a panda-shaped plant pot. Panda decor, artificial succulents and a live Kalanchoe panda plant are all labeled Exact and move in different directions. Botanical species versus panda-themed planter intent is unresolved by the repeated plant wording."
+  },
+  {
+    "query_id": 78871,
+    "cause": [
+      "brand",
+      "other"
+    ],
+    "review_note": "An Irrelevant TIME book about influential people, published by Time Home Entertainment, becomes first while the Exact People Magazine special edition falls 1 to 3. Matching people/home/time words across title and publisher overpowers the named publication's identity."
+  },
+  {
+    "query_id": 79284,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The Peter Gabriel Live Blood Substitute stays first while two Exact releases fall and an album simply titled HERO rises slightly. The shown titles/bullets do not expose artist or track listings for all releases, so title-word matching is plausible but exact song/CD compatibility cannot be adjudicated."
+  },
+  {
+    "query_id": 79782,
+    "cause": [
+      "number_unit_quantity",
+      "uncertain"
+    ],
+    "review_note": "The Exact 14x24 frame remains first. The only displayed harmed item is a Substitute 16x20 frame for an 11x14 photo, falling 14 to 15. Its dimensions do not match the query, so this small graded-metric loss does not itself establish worse size satisfaction or explain unshown ranking changes."
+  }
+]

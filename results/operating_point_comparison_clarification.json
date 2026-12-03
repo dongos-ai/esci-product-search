@@ -1,0 +1,10 @@
+{
+  "format": "esci-operating-point-comparison-clarification-v1",
+  "declared_utc": "2026-10-31T06:26:31Z",
+  "phase": "before any actual operating-grid benchmark or quality measurements",
+  "policy_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+  "relative_p95_gap": "abs(p95_ltr - p95_no_ltr) / ((p95_ltr + p95_no_ltr) / 2)",
+  "nearest_pair_ties": "minimize relative gap, then LTR K, deleted-LTR K, LTR cellID, deleted-LTR cellID within each common length/precision",
+  "matched_latency_threshold": 0.1,
+  "scope": "Descriptive matched-latency labeling only; no interpolation, new quality criterion, selection change, HTTP availability or cloud SLA claim. Original immutable policy bytes remain unchanged."
+}

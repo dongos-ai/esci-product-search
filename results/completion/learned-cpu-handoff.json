@@ -1,0 +1,942 @@
+{
+  "status": "prospective CPU handoff only; not executed",
+  "policy_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+  "policy_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+  "source_freeze": {
+    "retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+    "retriever_evaluation.py": "7847c8c8abe53dd8852a3ae054e6af2ae210dccb5e05efcb2bcf1ec8cf9d6184",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f"
+  },
+  "models": [
+    {
+      "arm": "in-batch",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+      "seed": 1,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-in-batch-s1-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-in-batch-s1-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-in-batch-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-in-batch-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s1-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "in-batch",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+      "seed": 2,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-in-batch-s2-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-in-batch-s2-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-in-batch-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-in-batch-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s2-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "in-batch",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+      "seed": 3,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-in-batch-s3-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-in-batch-s3-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-in-batch-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-in-batch-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-in-batch-s3-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "labeled-i",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+      "seed": 1,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-labeled-i-s1-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-labeled-i-s1-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-labeled-i-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-labeled-i-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s1-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "labeled-i",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+      "seed": 2,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-labeled-i-s2-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-labeled-i-s2-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-labeled-i-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-labeled-i-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s2-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "labeled-i",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+      "seed": 3,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-labeled-i-s3-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-labeled-i-s3-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-labeled-i-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-labeled-i-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-labeled-i-s3-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "mined",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+      "seed": 1,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-mined-s1-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-mined-s1-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-mined-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-mined-s1-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s1-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "mined",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+      "seed": 2,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-mined-s2-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-mined-s2-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-mined-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-mined-s2-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s2-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    },
+    {
+      "arm": "mined",
+      "model_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+      "seed": 3,
+      "dense_directory_pattern": "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>",
+      "derive_exact_directory_api": "retriever_finetune.trained_dense_directory(training_directory)",
+      "dense_system_pattern": "B-trained-dense-mined-s3-<checkpoint16>",
+      "hybrid_system_pattern": "B-trained-hybrid-mined-s3-<checkpoint16>",
+      "stages": [
+        {
+          "stage": "hnsw",
+          "argv": [
+            "retriever",
+            "index",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+            "--offline-threads",
+            "8",
+            "--ef-search",
+            "500",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>/manifest.json",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>/index.faiss",
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>/encoder-source.json"
+          ],
+          "complete": "DenseIndex.load(expected_encoder=encoder_contract_from_package(training/query-encoder)) succeeds; encoder-source.index_id equals actual manifest.index_id; no PARTIAL"
+        },
+        {
+          "stage": "calibrate256",
+          "argv": [
+            "retriever-eval",
+            "calibrate",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>/ann-calibration.json"
+          ],
+          "complete": "check_calibration(record,index_id,registered_plan) passes, record.fit/context and source SHA match; 256 original query-row digest; recall_gate_passed=True"
+        },
+        {
+          "stage": "dense-dev",
+          "argv": [
+            "retriever-eval",
+            "retrieve",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-dense-mined-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final checksummed central run exists; config equals calibrated fit; query_count=4068, query digest and empty count agree"
+        },
+        {
+          "stage": "frozen-fusion-dev",
+          "argv": [
+            "retriever-eval",
+            "fuse",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+            "--splits",
+            "dev",
+            "--max-minutes",
+            "8"
+          ],
+          "expected": [
+            "runs/B/dev/B-trained-hybrid-mined-s3-<checkpoint16>.parquet",
+            "matching .json sidecar"
+          ],
+          "complete": "Final central run and exact graph/fusion/cluster pairing metadata; unchanged v1 lexical source"
+        },
+        {
+          "stage": "dev-report",
+          "argv": [
+            "retriever-eval",
+            "report",
+            "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+            "--B",
+            "10000"
+          ],
+          "expected": [
+            "C:/Users/researcher/esci-data/artifacts/dense/trained-mined-s3-<checkpoint_identity[:16]>/dev-report.json"
+          ],
+          "complete": "dense/hybrid reports each B=10000,n_queries=4068; report_fit(training,B=10000,verify_existing=True) succeeds"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "serialize_large_jobs": true,
+    "no_current_host_window": "parent reports ~4GiB free during 9GiB-private student training; do not start graph/ANN jobs",
+    "hnsw_and_calibration": {
+      "native_commit_cap_gib": 12,
+      "minimum_available_physical_gib": 14,
+      "hnsw_offline_threads": 8,
+      "query_and_probe_threads": 2,
+      "memory_estimate": "conservative planning cap, not measured learned peak; FAISS graph plus exact FlatIP construction capacity can overlap"
+    },
+    "retrieval_fusion_report_select": {
+      "native_commit_cap_gib": 8,
+      "minimum_available_physical_gib": 10,
+      "threads": 2
+    },
+    "v1_construction_reference_seconds": 378.8,
+    "nine_graph_construction_reference_minutes": 56.82,
+    "timing_caveat": "same-size v1 reference only; learned graph/calibration/report runtime unmeasured; no SLA claim",
+    "per_index_final_bytes": 2198444042,
+    "per_catalog_vector_bytes": 1867551744,
+    "nine_graph_plus_vector_bytes_estimate": 36593962074,
+    "disk_caveat": "excludes models, query packages, optimizer checkpoints, run files and one extra graph-sized journal copy during publication"
+  },
+  "selection": {
+    "argv": [
+      "retriever-eval",
+      "select",
+      "--output",
+      "results/retriever_finetuned_selection.json"
+    ],
+    "requires_all_nine_reports": true,
+    "quality_grid_count": 9,
+    "endpoint": "learned DENSE clustered DCG@10 lower; fixed fusion separate",
+    "rule": {
+      "population": "all frozen dev queries; clustered content credit; linear_corrected gains",
+      "primary": "maximum3-seed mean clustered DCG@10_lower",
+      "primary_tie_tolerance": 1e-12,
+      "require_all9_full_fits": true,
+      "retain": "mean_lower >= maximum_mean_lower -1e-12",
+      "secondary": "maximum3-seed mean clustered DCG@10_upper within retained arms",
+      "secondary_tie": "exact equality; then fixed arms_order",
+      "system_scope": "learned DENSE retrieval only; fixed-v1 fusion is reported separately"
+    },
+    "seed_rule": {
+      "choose": "index1 of3 ascending values (median-dev seed); no rounding",
+      "order": [
+        "clustered DCG@10_lower",
+        "seed"
+      ],
+      "system_scope": "learned DENSE retrieval only",
+      "within": "selected arm"
+    },
+    "complete": "full 9-entry selection and self identity; actual current artifacts verified and metrics recomputed by select_fits"
+  },
+  "selected_checkpoint_followup": [
+    {
+      "argv": [
+        "retriever-eval",
+        "retrieve",
+        "<chosen training_directory>",
+        "--splits",
+        "train,dev,test",
+        "--max-minutes",
+        "8"
+      ],
+      "complete": "checked central dense runs for all requested splits, exact same fit/calibration; resume only PARTIAL"
+    },
+    {
+      "argv": [
+        "retriever-eval",
+        "fuse",
+        "<chosen training_directory>",
+        "--splits",
+        "train,dev,test",
+        "--max-minutes",
+        "8"
+      ],
+      "complete": "checked central hybrid runs; original v1 weights/dedup/map; no test judgments"
+    }
+  ],
+  "expected_queries": {
+    "train": 16820,
+    "dev": 4068,
+    "test": 8956
+  },
+  "no_new_quality_grid": true,
+  "no_sealed_reads": true,
+  "budget_limits": {
+    "resumable": [
+      "retriever index",
+      "retriever-eval retrieve",
+      "retriever-eval fuse"
+    ],
+    "nonresumable_existing_cli": [
+      "retriever-eval calibrate",
+      "retriever-eval report",
+      "retriever-eval select"
+    ],
+    "note": "Do not pass unsupported --max-minutes to calibrate/report/select. Schedule an uninterrupted CPU window; failure is not readiness."
+  },
+  "unchanged_baselines": [
+    "B-bm25",
+    "B-dense",
+    "B-hybrid-rrf"
+  ],
+  "limits": [
+    "Incomplete judgment pool and trained-retriever pool-recall advantage by construction remain explicit.",
+    "Both endpoint comparisons do not determine the unknown true-gain ordering.",
+    "Dev-selected nine-fit procedure evidence is descriptive, not confirmatory."
+  ]
+}

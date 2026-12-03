@@ -1,0 +1,592 @@
+{
+  "roles": {
+    "served": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+    "teacher": "A/L6-teacher",
+    "best_l3": "A/L3-bge-reranker-v2-m3",
+    "readme": "A/L4-readme-s2",
+    "distilled": "A/L7-distilled-s3-original-hybrid-aug-cuda-fp32",
+    "label_twin": "A/L7-label-twin-s3-original-hybrid-aug-cuda-fp32",
+    "fp32_student": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+    "int8_student": "A/L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18",
+    "bm25_A": "A/L1-bm25-tuned",
+    "fix": "A/L5-lambdamart-s1",
+    "no_fix": "A/L5-lambdamart-noneg-s1",
+    "fused": "B/B-hybrid-rrf",
+    "bm25_B": "B/B-bm25",
+    "finetuned_dense": "B/B-trained-dense-mined-s2-22d20f3e7faad9bf",
+    "base_dense": "B/B-dense",
+    "final_pipeline": "B/B-final-v2-8b8a2e35563449f890e547da"
+  },
+  "operating_choice": {
+    "selected_cell_id": "9977025a681786e22a45a456",
+    "selection_kind": "experimental_quality_failed",
+    "quality_goal_passed": false,
+    "upstream": "no_ltr",
+    "precision": "fp32",
+    "max_length": 128,
+    "batch_size": 20,
+    "score_tag": "operating-grid-x7b47b796c60af9e0eb18",
+    "checkpoint_variant": "distilled",
+    "checkpoint_seed": 3,
+    "checkpoint_training_fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+    "selected_grid_p95_ms": 191.1850249989584,
+    "timing_scope": "v1 development in-process measurement",
+    "v1_bundle_id": "0c0a26f9a7e8c7c3d928061f",
+    "v2_bundle_id": "8b8a2e35563449f890e547da",
+    "v2_bundle_manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+    "learned_retriever_arm": "mined",
+    "learned_retriever_seed": 2,
+    "train_b_median_seed": 3,
+    "dev_trial_accounting": {
+      "protocol_a_bm25_distinct_scorers": 27360,
+      "protocol_a_bm25_grid_points": 28800,
+      "protocol_b_bm25_trials": 8,
+      "fixed_v1_fusion_trials": 10,
+      "learned_retriever_fits": 9,
+      "student_fits": 24,
+      "selected_train_b_dev_seeds": 3,
+      "measured_operating_grid_cells": 36,
+      "distinct_protocol_a_operating_conditions": 18,
+      "final_v2_pipeline_configurations": 1
+    },
+    "final_pipeline_selection": "One immutable learned v2 runtime. The mined retriever and paired Train-B ranker use separately recorded DEV selections."
+  },
+  "selected_seeds": {
+    "served": 3,
+    "teacher": null,
+    "best_l3": null,
+    "readme": 2,
+    "distilled": 3,
+    "label_twin": 3,
+    "fp32_student": 3,
+    "int8_student": 3,
+    "bm25_A": null,
+    "fix": 1,
+    "no_fix": 1,
+    "fused": null,
+    "bm25_B": null,
+    "finetuned_dense": 2,
+    "base_dense": null,
+    "final_pipeline": null
+  },
+  "dev_trial_counts": {
+    "served": 36,
+    "teacher": 1,
+    "best_l3": 9,
+    "readme": 3,
+    "distilled": 3,
+    "label_twin": 3,
+    "fp32_student": 18,
+    "int8_student": 18,
+    "bm25_A": 27360,
+    "fix": 1,
+    "no_fix": 1,
+    "fused": 10,
+    "bm25_B": 8,
+    "finetuned_dense": 9,
+    "base_dense": 1,
+    "final_pipeline": 1
+  },
+  "evidence": {
+    "prospective_inventory": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/prospective-run-inventory.json",
+      "sha256": "949d839f7d8b3bbae65659465fcf8f57fd1d3b09e27e27e7702df4a88bc17132"
+    },
+    "bm25_a_tuning": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/bm25.json",
+      "sha256": "8b9c9504efeec95068b3fbb2afc9e330eef954ff97069dda5b999e7e2ea43452"
+    },
+    "bm25_b_tuning": {
+      "path": "C:/Users/researcher/esci-data/artifacts/bm25s/tuning-tbcb.json",
+      "sha256": "8276e97d8e872f3c6475cdf7b4b165c12f839ca7fcd5f07aba60a0e6b6921509"
+    },
+    "teacher_gate": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/teacher-gate-dev.json",
+      "sha256": "91d1856a9db9313972c02e96d3eddf36e6671a80d3846f4569ebca4a841e781d"
+    },
+    "v1_fusion_selection": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/hybrid_full_dev.json",
+      "sha256": "5ab7b8e6910c7daea3d012285f15965604ab0371aa0abfcd038b87bee2acabae"
+    },
+    "student_training_policy": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/student_prospective_selection.json",
+      "sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0"
+    },
+    "student_scoring_policy": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/student_scoring_prospective_policy.json",
+      "sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282"
+    },
+    "student_scalar_parity": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/student-cuda-parity/scalar64.json",
+      "sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953"
+    },
+    "student_class_ce_parity": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/student-cuda-parity/class-ce64.json",
+      "sha256": "423d22d105a8067ce2ccb766703bd192572cb87e5cbb31a5ff2001936f11076f"
+    },
+    "student_checkpoint_selection": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/student_checkpoint_selection.json",
+      "sha256": "5b761b7dcec6843fc8caf129e2f45cf26055483458ac0782f1ae48118864f273"
+    },
+    "operating_point_policy": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/operating_point_prospective_policy.json",
+      "sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03"
+    },
+    "operating_point_selection": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/operating_point_selection.json",
+      "sha256": "1d73ca79b24737a5981850401d5ca8926c2106406de12be5b7bc60c89ddd78a7"
+    },
+    "operating_a_test_adoption": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/selected-operating-a-test-adoption-20261101T1958Z.json",
+      "sha256": "245cbf0b9f79ac410984af404be100c0ec1bff23151d42798991c1348ff6bd35"
+    },
+    "operating_catalog_quantization": {
+      "path": "C:/Users/researcher/esci-data/artifacts/operating-grid/v1/paired-gates/no_ltr/k20-l128.json",
+      "sha256": "96f4918e168290745755c64cdcfbfb3782752df06eaed8fd7b69d23d0d5b1d1e"
+    },
+    "v1_dev_engine": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/serving7-v3-dev-20261101T225729Z-attempt/result.json",
+      "sha256": "7f02a530784a5da7eb81b914c34045c3493c06834194e3ac5dac460c39cea873"
+    },
+    "v1_test_publication": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/selected-v1-test-publication-20261116.json",
+      "sha256": "feb4910f79fea0328db92ce6e355dec2ec65131cb348e2a8e3cdc68a006c344b"
+    },
+    "v1_test_acceptance": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/selected-v1-test-numerical-acceptance-20261116.json",
+      "sha256": "57fb05eeb6c9338e0a2db5a1a0ef0fe9c42a449509755e1466ddb5ed2bbc4edc"
+    },
+    "learned_retriever_policy": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/retriever_prospective_selection.json",
+      "sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618"
+    },
+    "learned_gpu_completion": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/all9-retriever-GPU-completion-20261101T2218Z.json",
+      "sha256": "b43e0d029667468a5acd61c2dd9a5803e9b38f274bfa6bffb2d42ebebbfd4821"
+    },
+    "learned_cpu_completion": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/learned-cpu-original-20261117T150629Z/controller-progress.json",
+      "sha256": "23bd09918c8c1538acc1f610bcad5490bd3469a809eb2dfe3bb61deadddb55ef"
+    },
+    "learned_retriever_selection": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/retriever_finetuned_selection.json",
+      "sha256": "0f1e474a5761ef0c10ae5497dcfe4fd021b080463b1edccdf1f7a5dbf11c0092"
+    },
+    "learned_query_hf_package": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/retriever-cpu-20261116/receipts/mined-s2-package.json",
+      "sha256": "9ce28d401ec0b4ae8e3eeb7fc234611fbbd2585435453487d28d4f6d045b9d76"
+    },
+    "train_b_median": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/train-b-median-mined-s2-22d20f3e7faad9bf.json",
+      "sha256": "47ef294877c19c59d8ff2ecc121e3483ec0eea6a34db79e04af18423002a806a"
+    },
+    "train_b_dev_ladder": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/train-b-dev-ladder-mined-s2-22d20f3e7faad9bf.json",
+      "sha256": "6d6f722a8ca743fb6198e7a3d592b776cf98bec07fe95f013350c33a9ed8688c"
+    },
+    "train_b_a_test_publication": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/release-train-b-score-a-test-20261117T154703Z/operator-result.json",
+      "sha256": "f84b12964743518710a32c32b20b0d620d71a63b5b594fa3158db4c7ae7c48cc"
+    },
+    "train_b_b_test_publication": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/release-train-b-score-b-test-20261117T154803Z/operator-result.json",
+      "sha256": "c5943bc416f8939249c4200bc140d0fd2056a486d08f0083b43adba3e1140733"
+    },
+    "learned_query_onnx_parity": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/query-onnx-mined-s2-22d20f3e7faad9bf-parity.json",
+      "sha256": "43898aa969d95c71877b4e0d7b7d1c066cab5c486496438cc2aa75c25e7dc012"
+    },
+    "learned_query_onnx_ann": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/query-onnx-mined-s2-22d20f3e7faad9bf-ann.json",
+      "sha256": "6a7f9eeac98e2aeae6971cb443485c416a77db73accc12bc8ae7b7a2fe1ef149"
+    },
+    "learned_v2_fusion": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/v2-learned-fusion-mined-s2-22d20f3e7faad9bf.json",
+      "sha256": "fe60e4460893570a9082c365e0078ea5a9f85f2d7eb86b74d2ac9b19ed193550"
+    },
+    "final_bundle_manifest": {
+      "path": "C:/Users/researcher/esci-data/bundles/8b8a2e35563449f890e547da/manifest.json",
+      "sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49"
+    },
+    "source_reproduction": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/final-receipts/source_reproduction.json",
+      "sha256": "be4652ac36c931f87a5d2c0fc58ad8af06b8b0f4745abb323b59fc57d370c348"
+    },
+    "ablation_student_distillation": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-distillation.json",
+      "sha256": "39f4a9bdbdeb324832788491a83dd40fe657b0e81ab6da0f692ee77885f75a3a"
+    },
+    "acceptance_student_distillation": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-distillation-20261117T043919Z/acceptance.json",
+      "sha256": "e4cbdb0a5b97a1b14d09a11cc14cc990ee0968e5852b5d97f540244211b022cb"
+    },
+    "ablation_student_judged_only": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-judged-only.json",
+      "sha256": "85e32960d08d77f33bdd147bccc3ff74cc4d5ac2a738fa40fb351a61f341e762"
+    },
+    "acceptance_student_judged_only": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-judged-only-20261117T043941Z/acceptance.json",
+      "sha256": "f6deeb8bf201f5af01db3a25463bf53165329b17c80fa7dc01b434822692f9bd"
+    },
+    "ablation_student_target_binary_bce": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-target-binary-bce.json",
+      "sha256": "0e3aafdaaf02fb9867d3151a35fff0aa5e7defb0b182c78aa7427f5d456361a0"
+    },
+    "acceptance_student_target_binary_bce": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-target-binary-bce-20261117T043942Z/acceptance.json",
+      "sha256": "01393e9aae9a0bbbed386635e68d59f24780c1f93d3b41291b56a6df2ef333ec"
+    },
+    "ablation_student_target_gain_mse": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-target-gain-mse.json",
+      "sha256": "a9e2cd0afd190918d8773b253004349d6b7ca08f1982e8d0fdc0b4cba44db9fb"
+    },
+    "acceptance_student_target_gain_mse": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-target-gain-mse-20261117T043943Z/acceptance.json",
+      "sha256": "1a9a9073b82afddc538920f1fb3aa777a2c23ca8806b74621d7d5b5ca2eed175"
+    },
+    "ablation_student_target_class_ce": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-target-class-ce.json",
+      "sha256": "ee72b7377d632cf49efef870c1d50a3045c2a21265b875ed585f9e8fb38e1542"
+    },
+    "acceptance_student_target_class_ce": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-target-class-ce-20261117T043945Z/acceptance.json",
+      "sha256": "b0dee74c76e605c9214b6baaaba2fd44e11be0bce68e7d86e8d7bee944a0a9e6"
+    },
+    "ablation_student_field_tbcb": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-field-tbcb.json",
+      "sha256": "b1f2ce50a2a4bc3dd3e328801043641ac02e81c309835479eab90d3a3e55ac88"
+    },
+    "acceptance_student_field_tbcb": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-field-tbcb-20261117T111949Z/acceptance.json",
+      "sha256": "289ed88082b0a2e2e486c517ca06f51a9c94c80cc31a5c8f1fb951fb59ef0d53"
+    },
+    "ablation_student_field_tbcd": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/ablations/student-field-tbcd.json",
+      "sha256": "bc2410931baa5b1b2b7f141e02eb21dd527b790dd8e21dc68b592359adb740d6"
+    },
+    "acceptance_student_field_tbcd": {
+      "path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/dev-ablation-student-field-tbcd-20261117T123029Z/acceptance.json",
+      "sha256": "6e4cf617ecc77edbbbc5e880afb4984b8343b8cc484983c68a6f803112f428e3"
+    },
+    "final_engine_dev": {
+      "path": "C:\\Users\\researcher\\esci-data\\runs\\B\\dev\\B-final-v2-8b8a2e35563449f890e547da.json",
+      "sha256": "f77c069003ace17dc9a1d2fe21f25f24441b05956b03949bf0963308fe8c7e8d"
+    },
+    "final_engine_test": {
+      "path": "C:\\Users\\researcher\\esci-data\\runs\\B\\test\\B-final-v2-8b8a2e35563449f890e547da.json",
+      "sha256": "91df277a3e9a23cec4d8183fd479723ee9c89a5dda2801414b7b4592d2077c67"
+    },
+    "final_windows_http": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\loadtest\\20261117T163737Z-348f71.json",
+      "sha256": "e88e43e2f4114a82187273468e2ccfeffc1345966dce56af20f4cbe357a0721d"
+    },
+    "final_linux_smoke": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\final-linux-smoke-v2-8b8a2e35563449f890e547da.json",
+      "sha256": "69c4a5520b6fd9f06dbc673c3adf744d5011d5e3bfccd58ab21b0efd6e78876c"
+    },
+    "final_serving_heads": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\final-serving-heads-v2-8b8a2e35563449f890e547da.json",
+      "sha256": "b2e1de00ad9c170719b0cd585dd9b83557ee2a9ade265339897f029b184b4a40"
+    },
+    "legacy_ltr_reconciliation": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\legacy-ltr-test-current-stock-verified-20261117.json",
+      "sha256": "82d5473e6e0e61ec98ff4cdacbe1e2f861ec48084cd0feda6b2fa17d7c098b0e"
+    }
+  },
+  "descriptive_runs": [
+    {
+      "family": "family1",
+      "system": "A/L0-expected-random",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L1-bm25-untuned",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L2-bge-small-zs",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L2-minilm-l12-zs",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L3-msmarco-minilm-l12",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L3-msmarco-minilm-l6",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L4-readme-h400-s1",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L4-readme-h400-s2",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L4-readme-h400-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L4-readme-s1",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L4-readme-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-fused-lambdamart-s1",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-fused-lambdamart-s2",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-fused-lambdamart-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-lambdamart-cosine-s3",
+      "selected_seed": 3,
+      "dev_trials": 3
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-lambdamart-noneg-s2",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-lambdamart-noneg-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-lambdamart-s2",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-lambdamart-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L5-train-b-ltr-ce343cba2671764dda2b-s3",
+      "selected_seed": 3,
+      "dev_trials": 3
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s1-original-hybrid-aug-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s1-original-judged-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s2-original-hybrid-aug-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s2-original-judged-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-distilled-s3-original-judged-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s1-original-hybrid-aug-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s2-original-hybrid-aug-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family1",
+      "system": "A/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family2",
+      "system": "B/B-final-v1-0c0a26f9a7e8c7c3d928061f",
+      "selected_seed": null,
+      "dev_trials": 36
+    },
+    {
+      "family": "family2",
+      "system": "B/B-fused-ltr-s1",
+      "selected_seed": 1,
+      "dev_trials": 1
+    },
+    {
+      "family": "family2",
+      "system": "B/B-fused-ltr-s2",
+      "selected_seed": 2,
+      "dev_trials": 1
+    },
+    {
+      "family": "family2",
+      "system": "B/B-fused-ltr-s3",
+      "selected_seed": 3,
+      "dev_trials": 1
+    },
+    {
+      "family": "family2",
+      "system": "B/B-hybrid-rrf",
+      "selected_seed": null,
+      "dev_trials": 1
+    },
+    {
+      "family": "family2",
+      "system": "B/B-train-b-ltr-ce343cba2671764dda2b-s3",
+      "selected_seed": 3,
+      "dev_trials": 3
+    },
+    {
+      "family": "family2",
+      "system": "B/B-trained-hybrid-mined-s2-22d20f3e7faad9bf",
+      "selected_seed": 2,
+      "dev_trials": 9
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "all_minilm_l12_v2_zero_shot": {
+    "test": {
+      "computed_utc": "2026-10-31T00:16:12Z",
+      "definition": "means over the 8,956 test queries of tie-aware full-list nDCG and nDCG@10 under the four gain tables (evaluator.evaluate_frame); no per-query number is kept",
+      "gate": {
+        "abs_diff": {
+          "L2-minilm-l12-zs": 0.00024751586711879714
+        },
+        "expect": 0.8292,
+        "metric": "ndcg (linear_corrected)",
+        "pass": true,
+        "range": [
+          0.8294475158671188,
+          0.8294475158671188
+        ],
+        "reason": "all 1 within +-0.002 of 0.8292 (range 0.829448 to 0.829448)",
+        "rule": "plan 2.8 week 2: 0.8292 reproduced within +-0.002",
+        "spread": 0.0,
+        "target_source": "published default: SQID (SIGIR eCom'24) Table 2: SBERT_text, all-MiniLM-L12-v2 zero-shot, query and title, US Task-1 test, corrected gains",
+        "tol": 0.002,
+        "values": {
+          "L2-minilm-l12-zs": 0.8294475158671188
+        },
+        "verdict": "PASS",
+        "within": {
+          "L2-minilm-l12-zs": true
+        }
+      },
+      "git_head": "f343f94197d94f13a811008035f5494571cff3eb",
+      "ledger_note": "esci anchor-read: full-list nDCG and nDCG@10 under four gain tables for L2-minilm-l12-zs; aggregates only; gate: full-list nDCG (linear_corrected) of every system within +-0.002 of 0.8292",
+      "provenance": "agent-run: esci anchor-read (src/esci_search/commands/anchor_read.py)",
+      "purpose": "anchor:all-MiniLM-L12-v2-zero-shot",
+      "split": "test",
+      "summary": {
+        "gap_linear": {
+          "definition": "full-list nDCG under linear_corrected minus linear_swapped",
+          "mean": 0.02306036102473774,
+          "per_system": {
+            "L2-minilm-l12-zs": 0.02306036102473774
+          },
+          "range": [
+            0.02306036102473774,
+            0.02306036102473774
+          ]
+        },
+        "gate_table": "linear_corrected",
+        "ndcg_linear_corrected_mean": 0.8294475158671188,
+        "ndcg_linear_corrected_range": [
+          0.8294475158671188,
+          0.8294475158671188
+        ],
+        "ndcg_linear_corrected_spread": 0.0,
+        "systems": [
+          "L2-minilm-l12-zs"
+        ]
+      },
+      "systems": {
+        "L2-minilm-l12-zs": {
+          "gap_exp": 0.01755485634865095,
+          "gap_linear": 0.02306036102473774,
+          "gap_linear@10": 0.02493237392757275,
+          "n_queries": 8956,
+          "n_zero_idcg": {
+            "exp_corrected": 0,
+            "exp_swapped": 0,
+            "linear_corrected": 0,
+            "linear_swapped": 0
+          },
+          "ndcg": {
+            "exp_corrected": 0.8220373972228854,
+            "exp_swapped": 0.8044825408742344,
+            "linear_corrected": 0.8294475158671188,
+            "linear_swapped": 0.8063871548423811
+          },
+          "ndcg@10": {
+            "exp_corrected": 0.7023873261784985,
+            "exp_swapped": 0.6838689372685615,
+            "linear_corrected": 0.7105918966631444,
+            "linear_swapped": 0.6856595227355716
+          },
+          "rung": "L2",
+          "seed": null,
+          "sha256": "7262aa6dbabde38162393bf6137e9474f63440ccc95ffeac709a3feb2fbe95ef"
+        }
+      }
+    }
+  },
+  "closed_form_random": {
+    "dev": {
+      "bulk_check_max_abs_diff": 7.771561172376096e-16,
+      "computed_utc": "2026-10-28T22:12:05Z",
+      "definition": "mean over queries of E[nDCG] for a uniformly random ordering of the judged candidates: mean(gain) * sum_{r<=min(k,n)} 1/log2(r+1) / IDCG@k, IDCG over all judged gains",
+      "exact_p@4": 0.4279448176973769,
+      "exact_p@4_excluded": 0,
+      "git_head": "f343f94197d94f13a811008035f5494571cff3eb",
+      "irrelevant@4": 0.35396289167428613,
+      "n_judgments": 82360,
+      "n_queries": 4068,
+      "n_zero_idcg": 0,
+      "ndcg": {
+        "exp_corrected": 0.7323873916287263,
+        "exp_swapped": 0.7071957520373662,
+        "linear_corrected": 0.7431793123738349,
+        "linear_swapped": 0.7100379979598737
+      },
+      "ndcg@10": {
+        "exp_corrected": 0.5610615438860039,
+        "exp_swapped": 0.5343028518986017,
+        "linear_corrected": 0.5731675262454596,
+        "linear_swapped": 0.5371928078073331
+      },
+      "provenance": "agent-run",
+      "split": "dev"
+    },
+    "test": {
+      "bulk_check_max_abs_diff": 7.771561172376096e-16,
+      "computed_utc": "2026-10-31T00:16:11Z",
+      "definition": "mean over queries of E[nDCG] for a uniformly random ordering of the judged candidates: mean(gain) * sum_{r<=min(k,n)} 1/log2(r+1) / IDCG@k, IDCG over all judged gains",
+      "exact_p@4": 0.43424890942552763,
+      "exact_p@4_excluded": 1,
+      "gate": {
+        "abs_diff": {
+          "exp_corrected": 0.012274686134821078,
+          "exp_swapped": 0.03698617812187943,
+          "linear_corrected": 0.001654530885516703,
+          "linear_swapped": 0.034168464881019545
+        },
+        "linear_corrected_is_closest": true,
+        "n_within_tolerance": 1,
+        "pass": true,
+        "reason": "only linear_corrected falls inside +-0.003",
+        "target": 0.7483,
+        "tolerance": 0.003,
+        "verdict": "PASS",
+        "within_tolerance": true
+      },
+      "git_head": "f343f94197d94f13a811008035f5494571cff3eb",
+      "irrelevant@4": 0.3488891484752974,
+      "n_judgments": 181701,
+      "n_queries": 8956,
+      "n_zero_idcg": 0,
+      "ndcg": {
+        "exp_corrected": 0.7360253138651789,
+        "exp_swapped": 0.7113138218781205,
+        "linear_corrected": 0.7466454691144833,
+        "linear_swapped": 0.7141315351189804
+      },
+      "ndcg@10": {
+        "exp_corrected": 0.5656416587203837,
+        "exp_swapped": 0.5393563291222531,
+        "linear_corrected": 0.5775879567901688,
+        "linear_swapped": 0.542236247253307
+      },
+      "provenance": "agent-run",
+      "split": "test"
+    }
+  },
+  "readme_recipe_l4": {
+    "test": {
+      "computed_utc": "2026-10-31T00:16:14Z",
+      "definition": "means over the 8,956 test queries of tie-aware full-list nDCG and nDCG@10 under the four gain tables (evaluator.evaluate_frame); no per-query number is kept",
+      "gate": {
+        "abs_diff": {
+          "L4-readme-full-s1": 0.00022508945686949833,
+          "L4-readme-full-s2": 0.00013894712957263078,
+          "L4-readme-full-s3": 0.00023199859558242775
+        },
+        "expect": 0.8562,
+        "metric": "ndcg (linear_corrected)",
+        "pass": true,
+        "range": [
+          0.8559749105431305,
+          0.8564319985955824
+        ],
+        "reason": "all 3 within +-0.01 of 0.8562 (range 0.855975 to 0.856432)",
+        "rule": "plan 2.8 week 3: the L4 seed range within +-0.01 of 0.8562",
+        "spread": 0.0004570880524519261,
+        "target_source": "published default: SQID (SIGIR eCom'24) Table 2: the README cross-encoder re-scored with corrected gains on the 8,956-query US Task-1 test, one unseeded run",
+        "tol": 0.01,
+        "values": {
+          "L4-readme-full-s1": 0.8559749105431305,
+          "L4-readme-full-s2": 0.8563389471295726,
+          "L4-readme-full-s3": 0.8564319985955824
+        },
+        "verdict": "PASS",
+        "within": {
+          "L4-readme-full-s1": true,
+          "L4-readme-full-s2": true,
+          "L4-readme-full-s3": true
+        }
+      },
+      "git_head": "f343f94197d94f13a811008035f5494571cff3eb",
+      "ledger_note": "esci anchor-read: full-list nDCG and nDCG@10 under four gain tables for L4-readme-full-s1, L4-readme-full-s2, L4-readme-full-s3; aggregates only; gate: full-list nDCG (linear_corrected) of every system within +-0.01 of 0.8562",
+      "provenance": "agent-run: esci anchor-read (src/esci_search/commands/anchor_read.py)",
+      "purpose": "anchor:readme-recipe-L4",
+      "split": "test",
+      "summary": {
+        "gap_linear": {
+          "definition": "full-list nDCG under linear_corrected minus linear_swapped",
+          "mean": 0.018877233751564398,
+          "per_system": {
+            "L4-readme-full-s1": 0.018895048816888527,
+            "L4-readme-full-s2": 0.018797782321449574,
+            "L4-readme-full-s3": 0.01893887011635509
+          },
+          "range": [
+            0.018797782321449574,
+            0.01893887011635509
+          ]
+        },
+        "gate_table": "linear_corrected",
+        "ndcg_linear_corrected_mean": 0.8562486187560951,
+        "ndcg_linear_corrected_range": [
+          0.8559749105431305,
+          0.8564319985955824
+        ],
+        "ndcg_linear_corrected_spread": 0.0004570880524519261,
+        "swapped_note": "The README's 0.83 is not a US number: its pipeline pools us, es and jp predictions in one trec_eval call with swapped S/C gains. The gap here is the measured US swap effect, reported and not gated (dev: about 0.019; the plan's 0.026 = 0.8562 - 0.83 mixes the swap with the pooling).",
+        "systems": [
+          "L4-readme-full-s1",
+          "L4-readme-full-s2",
+          "L4-readme-full-s3"
+        ]
+      },
+      "systems": {
+        "L4-readme-full-s1": {
+          "gap_exp": 0.014440543502511116,
+          "gap_linear": 0.018895048816888527,
+          "gap_linear@10": 0.019974884406781968,
+          "n_queries": 8956,
+          "n_zero_idcg": {
+            "exp_corrected": 0,
+            "exp_swapped": 0,
+            "linear_corrected": 0,
+            "linear_swapped": 0
+          },
+          "ndcg": {
+            "exp_corrected": 0.8499448626605293,
+            "exp_swapped": 0.8355043191580181,
+            "linear_corrected": 0.8559749105431305,
+            "linear_swapped": 0.8370798617262419
+          },
+          "ndcg@10": {
+            "exp_corrected": 0.7489270965332167,
+            "exp_swapped": 0.7340530256672069,
+            "linear_corrected": 0.7554568082252684,
+            "linear_swapped": 0.7354819238184864
+          },
+          "rung": "L4-anchor",
+          "seed": 1,
+          "sha256": "fdc808c1bb54f52a382779cad88963ccd9b3e055cac8c4ee36b6e38b6fe9efef"
+        },
+        "L4-readme-full-s2": {
+          "gap_exp": 0.014363109535404983,
+          "gap_linear": 0.018797782321449574,
+          "gap_linear@10": 0.01999172187383791,
+          "n_queries": 8956,
+          "n_zero_idcg": {
+            "exp_corrected": 0,
+            "exp_swapped": 0,
+            "linear_corrected": 0,
+            "linear_swapped": 0
+          },
+          "ndcg": {
+            "exp_corrected": 0.8503353241552696,
+            "exp_swapped": 0.8359722146198646,
+            "linear_corrected": 0.8563389471295726,
+            "linear_swapped": 0.837541164808123
+          },
+          "ndcg@10": {
+            "exp_corrected": 0.749421686200867,
+            "exp_swapped": 0.7345336328713558,
+            "linear_corrected": 0.7559612274372075,
+            "linear_swapped": 0.7359695055633696
+          },
+          "rung": "L4-anchor",
+          "seed": 2,
+          "sha256": "ca93843e22c13fcbc83769daeeee500562fec7f86a780b94c1ed8d36edf29aa9"
+        },
+        "L4-readme-full-s3": {
+          "gap_exp": 0.014474048033021658,
+          "gap_linear": 0.01893887011635509,
+          "gap_linear@10": 0.020182955072284736,
+          "n_queries": 8956,
+          "n_zero_idcg": {
+            "exp_corrected": 0,
+            "exp_swapped": 0,
+            "linear_corrected": 0,
+            "linear_swapped": 0
+          },
+          "ndcg": {
+            "exp_corrected": 0.8503983056337765,
+            "exp_swapped": 0.8359242576007548,
+            "linear_corrected": 0.8564319985955824,
+            "linear_swapped": 0.8374931284792273
+          },
+          "ndcg@10": {
+            "exp_corrected": 0.7496090648133573,
+            "exp_swapped": 0.7345772232495619,
+            "linear_corrected": 0.7561887850347955,
+            "linear_swapped": 0.7360058299625107
+          },
+          "rung": "L4-anchor",
+          "seed": 3,
+          "sha256": "f9f43373a8e731a3aa1fc060733c8fa46d0a9fcba04548100277f390d3e6c80b"
+        }
+      }
+    }
+  }
+}

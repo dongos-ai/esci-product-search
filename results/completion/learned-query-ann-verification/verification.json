@@ -1,0 +1,38 @@
+{
+  "format": "esci-learned-query-ann-helper-verification-v1",
+  "scope": "Transcription of previously returned preparation outputs; no rerun and no empirical ANN claim",
+  "repository": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search",
+  "python": ".venv/Scripts/python.exe",
+  "self_test_argv": [
+    "-B",
+    "-P",
+    "results/completion/learned-query-ann.py",
+    "--self-test"
+  ],
+  "self_test_shell_capture": "2>&1 | Select-Object -Last 13",
+  "ruff": ".venv/Scripts/ruff.exe",
+  "ruff_argv": [
+    "check",
+    "results/completion/learned-query-ann.py",
+    "--output-format",
+    "concise"
+  ],
+  "observed_tool_exit_code": 0,
+  "self_test_count": 7,
+  "self_test_seconds": 0.032,
+  "combined_tool_wall_seconds": 0.3972579,
+  "self_test_status": "OK",
+  "ruff_status": "All checks passed!",
+  "independent_source_review": "student: no blocker, read-only",
+  "exact_test_started_utc": null,
+  "native_resource_measurement": false,
+  "actual_models_or_data_job": false,
+  "original_src_scripts_changed": false,
+  "source_hashes": {
+    "results/completion/learned-query-ann.py": "816fa89936a08c1aa48601f4ac2ae206efa99fbe6a7f4e5f2533f614efc3a06f",
+    "results/completion/execution-checklists/learned-query-ann.md": "5e88c2c45ae142464ced9c8c6a19a9f03c9fe7f06b0eff047dda4207215fc9c2",
+    "results/completion/learned-query-ann-verification/self-test.stdout.txt": "2df9e903d271401c894328ad8b13113b033d50807b4f1dac5ed65470b3936c6b",
+    "results/completion/learned-query-ann-verification/ruff.stdout.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "results/completion/learned-query-ann-verification/README.md": "c945770c6cd2f9b881517f3735ec7b15df8f4cf54f866c622174398a5f547383"
+  }
+}

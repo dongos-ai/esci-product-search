@@ -1,0 +1,128 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import ctypes,hashlib,json,os,subprocess,sys,time
+ROOT=Path.cwd()
+BASE=Path("C:/Users/researcher/esci-data/artifacts/operating-grid/v1")
+STAGE=BASE/"inputs-staging.json"
+PLAN=BASE/"quality/commands.json"
+STAGE_SHA="49be58ff850f9af7da910bd468cde7af5a204e45d1022238f7143558a3974a9c"
+PLAN_SHA="81966185c93ec9811ee9c3bb52a4f066022a78a2323624a59e3079202a63ff62"
+LOG=ROOT/"results/completion/grid-execution-v1/quality"
+LOG.mkdir(parents=True,exist_ok=True)
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def now():return datetime.now(timezone.utc).isoformat()
+def write(p,value):
+ t=p.with_name(p.name+".part");t.write_text(json.dumps(value,indent=2,allow_nan=False)+"\n",encoding="utf-8");t.replace(p)
+def inputs_unchanged():
+ if sha(STAGE)!=STAGE_SHA or sha(PLAN)!=PLAN_SHA:raise RuntimeError("immutable staging/quality plan changed")
+inputs_unchanged()
+staging=json.loads(STAGE.read_bytes());plan=json.loads(PLAN.read_bytes())
+by_id={c["cell_id"]:c for c in staging["cells"]}
+report_cells={c["quantization"]["path"]:c for c in staging["cells"] if c["precision"]=="fp32"}
+lanes={"A":{"cpus":[8,9],"jobs":[]},"B-ltr":{"cpus":[4,5,6,7],"jobs":[]},"B-no_ltr":{"cpus":[10,11,12,13],"jobs":[]}}
+def option(argv,name):return argv[argv.index(name)+1]
+for entry in plan["commands"]:
+ argv=entry["argv"]
+ if entry["stage"].startswith("A "):
+  c=by_id[option(argv,"--cell-id")]
+  lanes["A"]["jobs"].append({"id":f"A-k{c['k']}-l{c['length']}","argv":argv,"result":str(BASE/"quality/a-scores"/(c["cell_id"]+".json"))})
+ elif entry["stage"]=="actual selected-K paired catalog gate":
+  c=report_cells[option(argv,"--out")]
+  lanes["B-"+c["upstream"]]["jobs"].append({"id":f"B-{c['upstream']}-k{c['k']}-l{c['length']}","argv":argv,"result":c["quantization"]["path"]})
+assert all(len(v["jobs"])==9 for v in lanes.values())
+assert len({j["id"] for lane in lanes.values() for j in lane["jobs"]})==27
+for lane in lanes.values():lane.update(next=0,attempt=0,state="pending")
+env=os.environ.copy()
+for k in ("POLARS_MAX_THREADS","OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS","RAYON_NUM_THREADS","NUMEXPR_NUM_THREADS"):env[k]="2"
+env.update(CUDA_VISIBLE_DEVICES="",TOKENIZERS_PARALLELISM="false",HF_HUB_OFFLINE="1",TRANSFORMERS_OFFLINE="1",PYTHONPATH=str(ROOT/"src"),ESCI_DATA="C:/Users/researcher/esci-data")
+WRAPPER=r"""
+import json,os,runpy
+from esci_search import loadtest
+CPUS=__CPUS__
+IS_A=__IS_A__
+resources={"requested_native_gib":4,"requested_cpus":CPUS,"numeric_threads":2,"cuda_visible_devices":os.environ.get("CUDA_VISIBLE_DEVICES"),"cap_applier":"operating-grid score-a CLI" if IS_A else "execution wrapper"}
+if not IS_A:
+ resources["cap"]=loadtest.cap_memory(4)
+ resources["affinity"]=loadtest.pin(CPUS)
+ if not resources["cap"].get("enforced") or resources["affinity"]!=CPUS:raise RuntimeError("quality resource readback failed")
+print("QUALITY_RESOURCE "+json.dumps(resources),flush=True)
+try:
+ runpy.run_module("esci_search.cli",run_name="__main__",alter_sys=True)
+finally:
+ print("QUALITY_MEMORY "+json.dumps({"memory":loadtest.memory_usage(),"affinity":loadtest.affinity(),"cuda_visible_devices":os.environ.get("CUDA_VISIBLE_DEVICES")}),flush=True)
+"""
+class Memory(ctypes.Structure):
+ _fields_=[("length",ctypes.c_ulong),("load",ctypes.c_ulong)]+[(n,ctypes.c_ulonglong) for n in ("total","free","page_total","page_free","virtual_total","virtual_free","extended")]
+def available():
+ m=Memory();m.length=ctypes.sizeof(m)
+ if not ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)):raise ctypes.WinError()
+ return m.free
+active={};records=[];last_spawn=0.;last_resource_log=0.
+def snapshot():
+ write(LOG/"progress.json",{"format":"esci-grid-quality-execution-v1","updated_utc":now(),"staging":str(STAGE),"staging_sha256":STAGE_SHA,"plan_sha256":PLAN_SHA,"maximum_model_children":3,"admission_free_gib":{"first":5,"second":10,"third":12},"lane_states":{k:{"next":v["next"],"state":v["state"],"total":len(v["jobs"]),"active_job":active[k]["job"]["id"] if k in active else None} for k,v in lanes.items()},"records":records,"scope":"CPU quality only; resource parallelism; no timing/ANN/index/GPU workers"})
+snapshot()
+print("QUALITY_QUEUES_READY A9/B-ltr9/B-no_ltr9; unique prefix lanes",flush=True)
+while True:
+ for name,item in list(active.items()):
+  rc=item["process"].poll()
+  if rc is None:continue
+  item["stream"].close();job=item["job"];text=item["log"].read_text(encoding="utf-8",errors="replace")
+  markers=[line.split(" ",1)[0] for line in text.splitlines() if line.startswith(("DONE ","PARTIAL "))]
+  marker=markers[-1] if markers else None
+  record={"lane":name,"job_id":job["id"],"attempt":item["attempt"],"argv":item["argv"],"original_generated_argv":job["argv"],"wrapper_sha256":item["wrapper_sha256"],"cpus":lanes[name]["cpus"],"native_gib":4,"pid":item["process"].pid,"started_utc":item["started"],"ended_utc":now(),"process_wall_seconds":time.monotonic()-item["clock"],"exit_code":rc,"marker":marker,"log":str(item["log"]),"log_sha256":sha(item["log"]),"prelaunch_physical_free_bytes":item["free"],"admission_required_free_gib":item["required"]}
+  completed=False;valid_partial=False
+  if rc==0 and marker in ("DONE","PARTIAL"):
+   if name=="A":
+    result=json.loads(Path(job["result"]).read_bytes())
+    completed=marker=="DONE" and result.get("status")=="complete" and set(result.get("runs",{}))=={"fp32","int8"}
+    valid_partial=marker=="PARTIAL" and result.get("status")=="partial"
+    copy=LOG/(job["id"]+f".attempt-{item['attempt']:03d}.result.json");copy.write_bytes(Path(job["result"]).read_bytes())
+    record.update(result_snapshot=str(copy),result_sha256=sha(copy))
+   else:
+    completed=marker=="DONE" and Path(job["result"]).is_file()
+    valid_partial=marker=="PARTIAL"
+    if completed:
+     report=json.loads(Path(job["result"]).read_bytes())
+     completed=report.get("split")=="dev" and report.get("trace_scope")=="full-dev" and report.get("n_queries")==4068 and isinstance(report.get("robust_catalog_gate",{}).get("passed"),bool)
+     record.update(result=job["result"],result_sha256=sha(job["result"]))
+  resources=[line for line in text.splitlines() if line.startswith(("QUALITY_RESOURCE ","QUALITY_MEMORY "))]
+  record["resource_outputs"]=[json.loads(line.split(" ",1)[1]) for line in resources]
+  records.append(record);del active[name]
+  if completed:
+   lanes[name]["next"]+=1;lanes[name]["attempt"]=0;lanes[name]["state"]="complete" if lanes[name]["next"]==9 else "pending"
+   print(f"QUALITY_DONE {job['id']} wall_s={record['process_wall_seconds']:.3f} total_done={sum(v['next'] for v in lanes.values())}/27",flush=True)
+  elif valid_partial:
+   lanes[name]["state"]="pending"
+   print(f"QUALITY_PARTIAL {job['id']} wall_s={record['process_wall_seconds']:.3f}; same arguments queued",flush=True)
+  else:
+   lanes[name]["state"]="refused"
+   print(f"QUALITY_STOP {name} {job['id']} rc={rc} marker={marker}; branch stopped for root review",flush=True)
+  snapshot()
+ if not active and all(v["state"] in ("complete","refused") for v in lanes.values()):break
+ for name,lane in lanes.items():
+  if name in active or lane["state"]!="pending" or time.monotonic()-last_spawn<20:continue
+  inputs_unchanged()
+  free=available();required=(5,10,12)[len(active)]
+  if time.monotonic()-last_resource_log>=30:
+   with (LOG/"admission.jsonl").open("a",encoding="utf-8") as out:out.write(json.dumps({"checked_utc":now(),"active_children":len(active),"physical_free_bytes":free,"required_free_gib":required,"candidate_lane":name})+"\n")
+   last_resource_log=time.monotonic()
+  if free<required*1024**3:continue
+  job=lane["jobs"][lane["next"]];lane["attempt"]+=1
+  argv=job["argv"]
+  assert argv[1:3]==["-m","esci_search.cli"]
+  cli=argv[3:]
+  if name=="A":cli=cli+["--cpus","8,9","--memory-gib","4"]
+  wrapper=WRAPPER.replace("__CPUS__",repr(lane["cpus"])).replace("__IS_A__",repr(name=="A"))
+  log=LOG/(job["id"]+f".attempt-{lane['attempt']:03d}.log")
+  if log.exists():raise RuntimeError("refuse unowned prior attempt log: "+str(log))
+  stream=log.open("wb");executed=[argv[0],"-c",wrapper,*cli]
+  process=subprocess.Popen(executed,stdout=stream,stderr=subprocess.STDOUT,env=env,cwd=str(ROOT),creationflags=0x08000000)
+  active[name]={"process":process,"stream":stream,"job":job,"attempt":lane["attempt"],"log":log,"argv":executed,"wrapper_sha256":hashlib.sha256(wrapper.encode()).hexdigest(),"started":now(),"clock":time.monotonic(),"free":free,"required":required}
+  lane["state"]="running";last_spawn=time.monotonic()
+  print(f"QUALITY_START {job['id']} attempt={lane['attempt']} active={len(active)} free_gib={free/1024**3:.3f} required={required}",flush=True);snapshot()
+  break
+ time.sleep(1)
+snapshot()
+print("QUALITY_QUEUES_DRAINED "+json.dumps({k:v["state"] for k,v in lanes.items()}),flush=True)
+if any(v["state"]=="refused" for v in lanes.values()):raise SystemExit(2)
+

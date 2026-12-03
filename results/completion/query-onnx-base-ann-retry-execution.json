@@ -1,0 +1,42 @@
+{
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "cap": {
+    "bytes": 12884901888,
+    "enforced": true,
+    "kind": "Windows Job process commit limit"
+  },
+  "ended_utc": "2026-10-31T06:25:11.295029+00:00",
+  "frozen_v1_recall": 0.9538515624999999,
+  "memory": {
+    "peak_commit_bytes": 6544343040,
+    "peak_working_set_bytes": 5620965376,
+    "private_commit_bytes": 2895376384,
+    "working_set_bytes": 2683588608
+  },
+  "output": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\query_onnx_base_ann.json",
+  "output_sha256": "59068af3d2c564ffc628dad75fb8bd1565480558bb5cb7c8fcfa241fb4151351",
+  "policy_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+  "prior_attempt": "results/completion/query-onnx-base-ann-execution.json",
+  "prior_failure": "wrapper tried to read original aggregate from isolated worktree; no ANN result was published",
+  "recall_gate_passed": true,
+  "scope": "same registered256 devquery text-only ANN/exact CPU validation, no labels/GPU/end-to-end SLA",
+  "selected_ef_search": 750,
+  "started_utc": "2026-10-31T06:24:13.404719+00:00",
+  "status": "complete",
+  "wall_seconds": 57.88995299999806
+}

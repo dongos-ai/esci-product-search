@@ -1,0 +1,40 @@
+{
+  "format": "esci-learned-query-ann-request-v1",
+  "repo_root": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search",
+  "data_root": "C:\\Users\\researcher\\esci-data",
+  "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+  "wrapper_sha256": "816fa89936a08c1aa48601f4ac2ae206efa99fbe6a7f4e5f2533f614efc3a06f",
+  "out": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\query-onnx-mined-s2-22d20f3e7faad9bf-ann.json",
+  "source_closure": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\retriever-cpu-20261116\\source-closure.json",
+    "sha256": "2a53fc0d1d94d206c6fac59f20098af201b4021a0516c3be058addef02904f5f"
+  },
+  "selection": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\retriever_finetuned_selection.json",
+    "sha256": "0f1e474a5761ef0c10ae5497dcfe4fd021b080463b1edccdf1f7a5dbf11c0092"
+  },
+  "parity": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\query-onnx-mined-s2-22d20f3e7faad9bf-parity.json",
+    "sha256": "43898aa969d95c71877b4e0d7b7d1c066cab5c486496438cc2aa75c25e7dc012"
+  },
+  "frozen_sample": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\retriever_prospective_selection.json",
+    "sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618"
+  },
+  "query_source": {
+    "path": "C:\\Users\\researcher\\esci-data\\prepared\\us_train_dev.parquet",
+    "sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569"
+  },
+  "index": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s2-22d20f3e7faad9bf",
+    "manifest_sha256": "fe0820d84c6d80d77bed17c19ba63da902cf8d6740be6d9e50dc9d87309ca5ee"
+  },
+  "reference_source": {
+    "path": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2\\query-encoder",
+    "manifest_sha256": "ae8e8da9d47d41207dc706ebf3772550e4d3e58eed2756749e59c2c3c1d0a5e1"
+  },
+  "onnx_package": {
+    "path": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2\\query-encoder-onnx-fp32",
+    "manifest_sha256": "d17d2f68eb126f619cd88ad0d42aea39990e4e8d95e8dbe440fd5a3cc68be007"
+  }
+}

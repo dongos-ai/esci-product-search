@@ -1,0 +1,29 @@
+{
+  "format": "esci-operating-grid-assembly-handoff-v1",
+  "generated_utc": "2026-10-31T11:43:20.654350+00:00",
+  "status": "prepared_for_actual_builds_no_measurement_outcome",
+  "canonical_plan": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+    "sha256": "db803a85d9f3edc545a9aa2fe9d9970f66f9b723c037784d3711ee064b3b5383",
+    "identity": "102278ebb55a10b6d9fa826f67aa974b73a067ad9c13931943f99b6817abdd42"
+  },
+  "task_count": 36,
+  "request": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-request.json",
+    "sha256": "c621589e48adf14b29d5ed337fca13c6ea8288375fbbbfed11e0ba1c42109a58"
+  },
+  "checkpoint_selection": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_checkpoint_selection.json",
+    "sha256": "5b761b7dcec6843fc8caf129e2f45cf26055483458ac0782f1ae48118864f273"
+  },
+  "helper": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+    "sha256": "2ea8f8ddc69eca6c8874215ef1793049636e874100affaa519576e96509ca276"
+  },
+  "source_checkpoint": "4c32c6379c0d625cdd77c58ce4a636e7ee8cc7252fc64c4beca198f557e7ead5",
+  "unused_preparation": {
+    "path": "C:/Users/researcher/esci-data/artifacts/operating-grid/v1/assembly/plan.json/plan.json",
+    "reason": "root passed a filename to the directory-valued --out option; no builds or measurement used this preparation"
+  },
+  "scope": "Canonicalassembly-v1 only. Full36actualbuilds,9A/18Bproofs,36timingsandselection remain necessary; no negative quality inference from preparation/refusal."
+}

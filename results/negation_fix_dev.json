@@ -1,0 +1,95 @@
+{
+  "split": "dev",
+  "endpoint": "tie-aware chance that top1 mentions a checkable negated term; tbc template",
+  "scope": "three matched train-only lexical LambdaMART fits, with/without negation features",
+  "n_scored": 308,
+  "n_negation_queries": 320,
+  "uncheckable_negation_queries": 12,
+  "rows": [
+    {
+      "seed": 1,
+      "fixed": 0.032467532467532464,
+      "without_fix": 0.38311688311688313,
+      "paired": {
+        "n": 308,
+        "n_excluded": 0,
+        "diff": -0.35064935064935066,
+        "ci_low": -0.404808938743357,
+        "ci_high": -0.2970148144674095,
+        "p_value": 0.00019998000199980003,
+        "se": 0.02718966146588771,
+        "sd_d": 0.4779498499371577,
+        "skewness": -0.6259807120445902,
+        "mean_a": 0.032467532467532464,
+        "mean_b": 0.38311688311688313,
+        "n_clusters": 308
+      },
+      "lower_is_better": true
+    },
+    {
+      "seed": 2,
+      "fixed": 0.02922077922077922,
+      "without_fix": 0.39935064935064934,
+      "paired": {
+        "n": 308,
+        "n_excluded": 0,
+        "diff": -0.37012987012987014,
+        "ci_low": -0.4239816264327794,
+        "ci_high": -0.31622484973079473,
+        "p_value": 0.00019998000199980003,
+        "se": 0.02732427354513264,
+        "sd_d": 0.4836250021327795,
+        "skewness": -0.5379435397365543,
+        "mean_a": 0.02922077922077922,
+        "mean_b": 0.39935064935064934,
+        "n_clusters": 308
+      },
+      "lower_is_better": true
+    },
+    {
+      "seed": 3,
+      "fixed": 0.032467532467532464,
+      "without_fix": 0.4025974025974026,
+      "paired": {
+        "n": 308,
+        "n_excluded": 0,
+        "diff": -0.37012987012987014,
+        "ci_low": -0.4239816264327795,
+        "ci_high": -0.31622484973079473,
+        "p_value": 0.00019998000199980003,
+        "se": 0.027491636233472828,
+        "sd_d": 0.4836250021327796,
+        "skewness": -0.5379435397365543,
+        "mean_a": 0.032467532467532464,
+        "mean_b": 0.4025974025974026,
+        "n_clusters": 308
+      },
+      "lower_is_better": true
+    }
+  ],
+  "seed_effects": {
+    "values": {
+      "1": -0.35064935064935066,
+      "2": -0.37012987012987014,
+      "3": -0.37012987012987014
+    },
+    "k": 3,
+    "mean": -0.3636363636363636,
+    "sd": 0.011247083166031674,
+    "se": 0.006493506493506496,
+    "min": -0.37012987012987014,
+    "max": -0.35064935064935066,
+    "sign_consistent": true,
+    "claim": true
+  },
+  "run_hashes": {
+    "L5-lambdamart-s1": "6ec301c495ac53fb39433d627c6e43933ef2debd63925f568cea0e686c17a817",
+    "L5-lambdamart-noneg-s1": "49f86c91c004726f113b9bc5e3da9def92f11eeaab4f7af34ea351ea049e495d",
+    "L5-lambdamart-s2": "d0dd2d76fa98c7fbcd3cccf4ced211ef77979315a848b06e099e7288ca4791f3",
+    "L5-lambdamart-noneg-s2": "07ed8266f489d81dbbee40ee1aa59344c36b06ee42d0656a671466d5acff6133",
+    "L5-lambdamart-s3": "0bdc9b27c69ec0637e39586a5ac019cac17edd09d257448229d0f18c57625e7a",
+    "L5-lambdamart-noneg-s3": "b65bfacb87f951075d5da1a660f57aed5e761ed4a0b1c94a56a7424751a80f16"
+  },
+  "parser_source_sha256": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+  "interpretation": "selection-affected development ablation; lexical compatibility is fallible and supplied grades can conflict with literal constraints"
+}

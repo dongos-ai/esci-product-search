@@ -1,0 +1,652 @@
+{
+  "generated_utc": "2026-10-28T22:59:39Z",
+  "provenance": "agent-written (2026-10-28); regenerate with `uv run esci text slices`",
+  "definitions": {
+    "negation": "negations(query) finds at least one negated content word",
+    "negation_checkable": "a negation query with a term it does not also use outside the negation (checkable_terms); the negation metric's denominator",
+    "number_unit": "a number with a unit (also across a hyphen, 12-pack), a dimension (16x20), a price ($25, 25$), a size or an age",
+    "long": "n_tokens(query) >= 6",
+    "hard": "negation or number_unit or long (plan 2.1 hard-segment trigger)"
+  },
+  "splits": {
+    "train": {
+      "n_queries": 16820,
+      "negation": {
+        "n": 1132,
+        "share": 0.0673
+      },
+      "number_unit": {
+        "n": 1559,
+        "share": 0.0927
+      },
+      "long": {
+        "n": 2365,
+        "share": 0.1406
+      },
+      "hard": {
+        "n": 3948,
+        "share": 0.2347
+      },
+      "negation_checkable": {
+        "n": 1109,
+        "without_checkable_term": 23
+      },
+      "by_source": {
+        "behavioral": {
+          "n_queries": 435,
+          "negation": {
+            "n": 4,
+            "share": 0.0092
+          },
+          "number_unit": {
+            "n": 16,
+            "share": 0.0368
+          },
+          "long": {
+            "n": 37,
+            "share": 0.0851
+          },
+          "hard": {
+            "n": 53,
+            "share": 0.1218
+          }
+        },
+        "negations": {
+          "n_queries": 1295,
+          "negation": {
+            "n": 1028,
+            "share": 0.7938
+          },
+          "number_unit": {
+            "n": 254,
+            "share": 0.1961
+          },
+          "long": {
+            "n": 570,
+            "share": 0.4402
+          },
+          "hard": {
+            "n": 1191,
+            "share": 0.9197
+          }
+        },
+        "nlqec": {
+          "n_queries": 55,
+          "negation": {
+            "n": 0,
+            "share": 0.0
+          },
+          "number_unit": {
+            "n": 7,
+            "share": 0.1273
+          },
+          "long": {
+            "n": 55,
+            "share": 1.0
+          },
+          "hard": {
+            "n": 55,
+            "share": 1.0
+          }
+        },
+        "other": {
+          "n_queries": 13608,
+          "negation": {
+            "n": 83,
+            "share": 0.0061
+          },
+          "number_unit": {
+            "n": 1136,
+            "share": 0.0835
+          },
+          "long": {
+            "n": 1441,
+            "share": 0.1059
+          },
+          "hard": {
+            "n": 2284,
+            "share": 0.1678
+          }
+        },
+        "parse_pattern": {
+          "n_queries": 1427,
+          "negation": {
+            "n": 17,
+            "share": 0.0119
+          },
+          "number_unit": {
+            "n": 146,
+            "share": 0.1023
+          },
+          "long": {
+            "n": 262,
+            "share": 0.1836
+          },
+          "hard": {
+            "n": 365,
+            "share": 0.2558
+          }
+        }
+      },
+      "negation_cue_queries": {
+        "without": 920,
+        "not": 130,
+        "no": 38,
+        "free": 33,
+        "non": 14,
+        "minus": 1
+      },
+      "negation_vs_esci_source": {
+        "flagged_and_source_negations": 1028,
+        "flagged_other_sources": 104,
+        "source_negations_not_flagged": 267,
+        "source_negations": 1295
+      }
+    },
+    "dev": {
+      "n_queries": 4068,
+      "negation": {
+        "n": 320,
+        "share": 0.0787
+      },
+      "number_unit": {
+        "n": 393,
+        "share": 0.0966
+      },
+      "long": {
+        "n": 577,
+        "share": 0.1418
+      },
+      "hard": {
+        "n": 1006,
+        "share": 0.2473
+      },
+      "negation_checkable": {
+        "n": 308,
+        "without_checkable_term": 12
+      },
+      "by_source": {
+        "behavioral": {
+          "n_queries": 104,
+          "negation": {
+            "n": 2,
+            "share": 0.0192
+          },
+          "number_unit": {
+            "n": 3,
+            "share": 0.0288
+          },
+          "long": {
+            "n": 20,
+            "share": 0.1923
+          },
+          "hard": {
+            "n": 22,
+            "share": 0.2115
+          }
+        },
+        "negations": {
+          "n_queries": 334,
+          "negation": {
+            "n": 287,
+            "share": 0.8593
+          },
+          "number_unit": {
+            "n": 74,
+            "share": 0.2216
+          },
+          "long": {
+            "n": 141,
+            "share": 0.4222
+          },
+          "hard": {
+            "n": 316,
+            "share": 0.9461
+          }
+        },
+        "nlqec": {
+          "n_queries": 14,
+          "negation": {
+            "n": 1,
+            "share": 0.0714
+          },
+          "number_unit": {
+            "n": 1,
+            "share": 0.0714
+          },
+          "long": {
+            "n": 14,
+            "share": 1.0
+          },
+          "hard": {
+            "n": 14,
+            "share": 1.0
+          }
+        },
+        "other": {
+          "n_queries": 3266,
+          "negation": {
+            "n": 27,
+            "share": 0.0083
+          },
+          "number_unit": {
+            "n": 284,
+            "share": 0.087
+          },
+          "long": {
+            "n": 340,
+            "share": 0.1041
+          },
+          "hard": {
+            "n": 569,
+            "share": 0.1742
+          }
+        },
+        "parse_pattern": {
+          "n_queries": 350,
+          "negation": {
+            "n": 3,
+            "share": 0.0086
+          },
+          "number_unit": {
+            "n": 31,
+            "share": 0.0886
+          },
+          "long": {
+            "n": 62,
+            "share": 0.1771
+          },
+          "hard": {
+            "n": 85,
+            "share": 0.2429
+          }
+        }
+      },
+      "negation_cue_queries": {
+        "without": 257,
+        "not": 39,
+        "no": 10,
+        "free": 8,
+        "non": 8
+      },
+      "negation_vs_esci_source": {
+        "flagged_and_source_negations": 287,
+        "flagged_other_sources": 33,
+        "source_negations_not_flagged": 47,
+        "source_negations": 334,
+        "not_flagged_query_ids": [
+          50,
+          51,
+          82,
+          95,
+          126,
+          249,
+          350,
+          391,
+          455,
+          488,
+          572,
+          717,
+          6062,
+          11382,
+          16190,
+          20807,
+          21019,
+          29548,
+          29672,
+          33143,
+          34127,
+          34651,
+          42166,
+          44944,
+          47700,
+          52374,
+          52424,
+          52935,
+          55068,
+          55117,
+          56552,
+          66146,
+          66881,
+          67091,
+          70325,
+          76499,
+          78931,
+          87811,
+          95975,
+          101843,
+          102255,
+          102274,
+          102434,
+          102791,
+          103564,
+          113842,
+          115132
+        ]
+      }
+    },
+    "test": {
+      "n_queries": 8956,
+      "negation": {
+        "n": 633,
+        "share": 0.0707
+      },
+      "number_unit": {
+        "n": 771,
+        "share": 0.0861
+      },
+      "long": {
+        "n": 1240,
+        "share": 0.1385
+      },
+      "hard": {
+        "n": 2076,
+        "share": 0.2318
+      },
+      "negation_checkable": {
+        "n": 617,
+        "without_checkable_term": 16
+      },
+      "by_source": {
+        "behavioral": {
+          "n_queries": 223,
+          "negation": {
+            "n": 2,
+            "share": 0.009
+          },
+          "number_unit": {
+            "n": 13,
+            "share": 0.0583
+          },
+          "long": {
+            "n": 31,
+            "share": 0.139
+          },
+          "hard": {
+            "n": 41,
+            "share": 0.1839
+          }
+        },
+        "negations": {
+          "n_queries": 689,
+          "negation": {
+            "n": 582,
+            "share": 0.8447
+          },
+          "number_unit": {
+            "n": 119,
+            "share": 0.1727
+          },
+          "long": {
+            "n": 286,
+            "share": 0.4151
+          },
+          "hard": {
+            "n": 646,
+            "share": 0.9376
+          }
+        },
+        "nlqec": {
+          "n_queries": 30,
+          "negation": {
+            "n": 2,
+            "share": 0.0667
+          },
+          "number_unit": {
+            "n": 1,
+            "share": 0.0333
+          },
+          "long": {
+            "n": 30,
+            "share": 1.0
+          },
+          "hard": {
+            "n": 30,
+            "share": 1.0
+          }
+        },
+        "other": {
+          "n_queries": 7233,
+          "negation": {
+            "n": 40,
+            "share": 0.0055
+          },
+          "number_unit": {
+            "n": 576,
+            "share": 0.0796
+          },
+          "long": {
+            "n": 748,
+            "share": 0.1034
+          },
+          "hard": {
+            "n": 1177,
+            "share": 0.1627
+          }
+        },
+        "parse_pattern": {
+          "n_queries": 781,
+          "negation": {
+            "n": 7,
+            "share": 0.009
+          },
+          "number_unit": {
+            "n": 62,
+            "share": 0.0794
+          },
+          "long": {
+            "n": 145,
+            "share": 0.1857
+          },
+          "hard": {
+            "n": 182,
+            "share": 0.233
+          }
+        }
+      },
+      "negation_cue_queries": {
+        "without": 502,
+        "not": 90,
+        "free": 19,
+        "no": 16,
+        "non": 9
+      },
+      "negation_vs_esci_source": {
+        "flagged_and_source_negations": 582,
+        "flagged_other_sources": 51,
+        "source_negations_not_flagged": 107,
+        "source_negations": 689
+      }
+    }
+  },
+  "timing": {
+    "query_slices_train_seconds": 0.251,
+    "train_queries": 16820,
+    "note": "one process on DONG; machine-dependent"
+  },
+  "long_rule": {
+    "min_tokens": 6,
+    "rule": "ceil of the dev 90% quantile of n_tokens (numpy linear)",
+    "dev_quantile_value": 6.0,
+    "derived_min_tokens": 6,
+    "dev_quantiles": {
+      "q50": 4.0,
+      "q75": 5.0,
+      "q90": 6.0,
+      "q95": 7.0,
+      "q99": 9.0
+    },
+    "dev_mean": 3.9002,
+    "dev_share_at_least": {
+      "4": 0.543,
+      "5": 0.294,
+      "6": 0.1418,
+      "7": 0.0649,
+      "8": 0.0315,
+      "9": 0.015
+    },
+    "phrased": {
+      "definition": "a parse token in PHRASING_WORDS: the module's function words (stopwords, articles, pronouns, auxiliaries, prepositions, conjunctions) minus the negation cues",
+      "dev_by_n_tokens": {
+        "1": {
+          "n": 133,
+          "phrased_share": 0.0451
+        },
+        "2": {
+          "n": 669,
+          "phrased_share": 0.0209
+        },
+        "3": {
+          "n": 1057,
+          "phrased_share": 0.0766
+        },
+        "4": {
+          "n": 1013,
+          "phrased_share": 0.306
+        },
+        "5": {
+          "n": 619,
+          "phrased_share": 0.4766
+        },
+        "6": {
+          "n": 313,
+          "phrased_share": 0.6486
+        },
+        "7": {
+          "n": 136,
+          "phrased_share": 0.6691
+        },
+        "8": {
+          "n": 67,
+          "phrased_share": 0.7313
+        },
+        "9": {
+          "n": 30,
+          "phrased_share": 0.8
+        },
+        "10+": {
+          "n": 31,
+          "phrased_share": 0.9032
+        }
+      },
+      "dev_share_long": 0.6846,
+      "dev_share_not_long": 0.2022
+    }
+  },
+  "negation_metric": {
+    "split": "dev",
+    "template": "tbc",
+    "definition": "share of negation queries with a checkable term whose top-1 product mentions one (text.negation_violated on doc_text(template))",
+    "negation_queries": 320,
+    "scored_queries": 308,
+    "queries_without_checkable_term": 12,
+    "judged_pairs": 9809,
+    "scored_pairs": 9407,
+    "violating_pairs": 3209,
+    "label_mix": {
+      "violating": {
+        "n": 3209,
+        "shares": {
+          "E": 0.2465,
+          "S": 0.3771,
+          "C": 0.0262,
+          "I": 0.3503
+        }
+      },
+      "clean": {
+        "n": 6198,
+        "shares": {
+          "E": 0.4919,
+          "S": 0.2472,
+          "C": 0.0287,
+          "I": 0.2322
+        }
+      }
+    },
+    "top1_violation_rate": {
+      "random": 0.3253,
+      "label_perfect_expected": 0.2334,
+      "label_perfect_best_order": 0.0357,
+      "label_perfect_worst_order": 0.6201
+    },
+    "gain_table": "linear_corrected"
+  },
+  "negation_metric_ablation": {
+    "tbcb": {
+      "split": "dev",
+      "template": "tbcb",
+      "definition": "share of negation queries with a checkable term whose top-1 product mentions one (text.negation_violated on doc_text(template))",
+      "negation_queries": 320,
+      "scored_queries": 308,
+      "queries_without_checkable_term": 12,
+      "judged_pairs": 9809,
+      "scored_pairs": 9407,
+      "violating_pairs": 4508,
+      "label_mix": {
+        "violating": {
+          "n": 4508,
+          "shares": {
+            "E": 0.313,
+            "S": 0.3547,
+            "C": 0.0271,
+            "I": 0.3052
+          }
+        },
+        "clean": {
+          "n": 4899,
+          "shares": {
+            "E": 0.4958,
+            "S": 0.2333,
+            "C": 0.0286,
+            "I": 0.2423
+          }
+        }
+      },
+      "top1_violation_rate": {
+        "random": 0.4589,
+        "label_perfect_expected": 0.3765,
+        "label_perfect_best_order": 0.0877,
+        "label_perfect_worst_order": 0.7922
+      },
+      "gain_table": "linear_corrected"
+    },
+    "tbcd": {
+      "split": "dev",
+      "template": "tbcd",
+      "definition": "share of negation queries with a checkable term whose top-1 product mentions one (text.negation_violated on doc_text(template))",
+      "negation_queries": 320,
+      "scored_queries": 308,
+      "queries_without_checkable_term": 12,
+      "judged_pairs": 9809,
+      "scored_pairs": 9407,
+      "violating_pairs": 3866,
+      "label_mix": {
+        "violating": {
+          "n": 3866,
+          "shares": {
+            "E": 0.2926,
+            "S": 0.3611,
+            "C": 0.0256,
+            "I": 0.3207
+          }
+        },
+        "clean": {
+          "n": 5541,
+          "shares": {
+            "E": 0.4889,
+            "S": 0.2429,
+            "C": 0.0294,
+            "I": 0.2388
+          }
+        }
+      },
+      "top1_violation_rate": {
+        "random": 0.3907,
+        "label_perfect_expected": 0.3038,
+        "label_perfect_best_order": 0.0455,
+        "label_perfect_worst_order": 0.7208
+      },
+      "gain_table": "linear_corrected"
+    }
+  }
+}

@@ -1,0 +1,4594 @@
+{
+  "format": "esci-grid-quality-execution-v1",
+  "updated_utc": "2026-10-31T16:27:14.451056+00:00",
+  "staging": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+  "staging_sha256": "49be58ff850f9af7da910bd468cde7af5a204e45d1022238f7143558a3974a9c",
+  "plan_sha256": "81966185c93ec9811ee9c3bb52a4f066022a78a2323624a59e3079202a63ff62",
+  "maximum_model_children": 3,
+  "admission_free_gib": {
+    "first": 5,
+    "second": 10,
+    "third": 12
+  },
+  "lane_states": {
+    "A": {
+      "next": 9,
+      "state": "complete",
+      "total": 9,
+      "active_job": null
+    },
+    "B-ltr": {
+      "next": 6,
+      "state": "refused",
+      "total": 9,
+      "active_job": null
+    },
+    "B-no_ltr": {
+      "next": 9,
+      "state": "complete",
+      "total": 9,
+      "active_job": null
+    }
+  },
+  "records": [
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k10-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\bdff962e36919b571c86e078\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\bdff962e36919b571c86e078\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 28212,
+      "started_utc": "2026-10-31T12:50:34.575981+00:00",
+      "ended_utc": "2026-10-31T12:54:21.654029+00:00",
+      "process_wall_seconds": 227.0789999999979,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k10-l32.attempt-001.log",
+      "log_sha256": "2d757e3dd8d91efd39aba73bf86a20dfba1b7eaa72846ae750678dd6a69e2fce",
+      "prelaunch_physical_free_bytes": 14041464832,
+      "admission_required_free_gib": 10,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l32.json",
+      "result_sha256": "1ae9564c7b696fe70f997bb996a6a6456b402e7908f90739c786aa6a04ce6810",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 366206976,
+            "peak_working_set_bytes": 560787456,
+            "private_commit_bytes": 469467136,
+            "peak_commit_bytes": 642531328
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k10-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\6f7e0b0ea77ed610588c6c71\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\6f7e0b0ea77ed610588c6c71\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 6060,
+      "started_utc": "2026-10-31T12:50:54.589270+00:00",
+      "ended_utc": "2026-10-31T12:54:55.685427+00:00",
+      "process_wall_seconds": 241.0940000000046,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k10-l32.attempt-001.log",
+      "log_sha256": "60a4982b2a74aca1b9fcdc2388285a31a4385fb03f53fc2fd3dbb31052e550e8",
+      "prelaunch_physical_free_bytes": 13757878272,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l32.json",
+      "result_sha256": "f3fe4a85ab9056c3dddb878f9bb1e4b785cf8578511eba338b5d858b7a0a7890",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 366465024,
+            "peak_working_set_bytes": 542900224,
+            "private_commit_bytes": 473427968,
+            "peak_commit_bytes": 639590400
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "d693e9e10db648fe9158a101",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "d693e9e10db648fe9158a101",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 38740,
+      "started_utc": "2026-10-31T12:50:14.565309+00:00",
+      "ended_utc": "2026-10-31T12:58:18.772511+00:00",
+      "process_wall_seconds": 484.20299999999406,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l32.attempt-001.log",
+      "log_sha256": "a5f9c9a18e03a1e377516800aaff50070abf9e4967f76e63f3a4627b98a7ecfb",
+      "prelaunch_physical_free_bytes": 14514352128,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l32.attempt-001.result.json",
+      "result_sha256": "3044cd05b367be734cac7010d6fc1c93415d1b473938c05eaaad3d2e6d9ee5df",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 249581568,
+            "peak_working_set_bytes": 902848512,
+            "private_commit_bytes": 311672832,
+            "peak_commit_bytes": 1078775808
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k10-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e74180219c1c524a3a965a31\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e74180219c1c524a3a965a31\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 42228,
+      "started_utc": "2026-10-31T12:54:21.667030+00:00",
+      "ended_utc": "2026-10-31T12:59:37.817037+00:00",
+      "process_wall_seconds": 316.1560000000027,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k10-l64.attempt-001.log",
+      "log_sha256": "fe5c1394618f2efd24e9f9e17414aeaaf12dfffe5a965230c4c8ee86aa204db7",
+      "prelaunch_physical_free_bytes": 13231083520,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l64.json",
+      "result_sha256": "051226124421a57581f4b30a452e356826351643f9cd4dc93e9be8ae2a6257be",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 360873984,
+            "peak_working_set_bytes": 577601536,
+            "private_commit_bytes": 470589440,
+            "peak_commit_bytes": 697622528
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l32",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "d693e9e10db648fe9158a101",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "d693e9e10db648fe9158a101",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 36664,
+      "started_utc": "2026-10-31T12:58:28.790188+00:00",
+      "ended_utc": "2026-10-31T13:00:28.870653+00:00",
+      "process_wall_seconds": 120.09300000000076,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l32.attempt-002.log",
+      "log_sha256": "d1dc3e959f974084a4768411805f584c4e57aaeeeaa7383c15e6f0e6047a1bbf",
+      "prelaunch_physical_free_bytes": 12888395776,
+      "admission_required_free_gib": 12,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l32.attempt-002.result.json",
+      "result_sha256": "770a5be51fd0eb8dd96e0c4dff63982fe6cccca66fe53b027fbade162223060a",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 254656512,
+            "peak_working_set_bytes": 859430912,
+            "private_commit_bytes": 329383936,
+            "peak_commit_bytes": 1045946368
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k10-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\90e04f90bed8cf5bef562da2\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\90e04f90bed8cf5bef562da2\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 41976,
+      "started_utc": "2026-10-31T12:54:55.699927+00:00",
+      "ended_utc": "2026-10-31T13:00:30.893013+00:00",
+      "process_wall_seconds": 335.18799999999464,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k10-l64.attempt-001.log",
+      "log_sha256": "6586bc6e7ae08ab01428cced228f00859e29b981b6dd987374cee6cf34582f10",
+      "prelaunch_physical_free_bytes": 13201043456,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l64.json",
+      "result_sha256": "d21c9e09723dfc055d9fe71b00053d76ab44b8f9a1bf113c88c58b7fe77f9e23",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 303222784,
+            "peak_working_set_bytes": 577536000,
+            "private_commit_bytes": 383991808,
+            "peak_commit_bytes": 674119680
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k10-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\3840304be230d00166eccca2\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\3840304be230d00166eccca2\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 41628,
+      "started_utc": "2026-10-31T13:00:48.911384+00:00",
+      "ended_utc": "2026-10-31T13:06:21.067445+00:00",
+      "process_wall_seconds": 332.1560000000027,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k10-l128.attempt-001.log",
+      "log_sha256": "7782aff12a56a6bc0e24d550f9433a1d0a318e29d5da70c6f96980347f320469",
+      "prelaunch_physical_free_bytes": 12086493184,
+      "admission_required_free_gib": 10,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k10-l128.json",
+      "result_sha256": "db727d124bdec7e5ffebcadce1c7ca4f1da2a15bba1ea23c2cf93fea78aea324",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 355045376,
+            "peak_working_set_bytes": 640286720,
+            "private_commit_bytes": 458018816,
+            "peak_commit_bytes": 747159552
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k10-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\6520e7eeb3bd75079742e366\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k10",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\6520e7eeb3bd75079742e366\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 51780,
+      "started_utc": "2026-10-31T13:02:17.982153+00:00",
+      "ended_utc": "2026-10-31T13:08:27.152833+00:00",
+      "process_wall_seconds": 369.17199999999866,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k10-l128.attempt-001.log",
+      "log_sha256": "a71dc7affc8c015389361e011b2fe85433fb95e9946008465e8cee37753c7da5",
+      "prelaunch_physical_free_bytes": 14950297600,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k10-l128.json",
+      "result_sha256": "6e37db5734463134a4cecee60a4a6c9243e0165245739ce6aeec09c290c609ca",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 396603392,
+            "peak_working_set_bytes": 644513792,
+            "private_commit_bytes": 492703744,
+            "peak_commit_bytes": 740446208
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "816d0c0c9926a9d6698e8903",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "816d0c0c9926a9d6698e8903",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 41564,
+      "started_utc": "2026-10-31T13:00:28.883652+00:00",
+      "ended_utc": "2026-10-31T13:08:33.173526+00:00",
+      "process_wall_seconds": 484.29699999999866,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l64.attempt-001.log",
+      "log_sha256": "c5c60e95c6bb17ed4db3625d1402817cc69e2359fc8f5b139156ce1b3848d9a9",
+      "prelaunch_physical_free_bytes": 16731189248,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l64.attempt-001.result.json",
+      "result_sha256": "fe4d92cc40378be18aabc576f9b9bf45fc17aa103b4f992aabe9433a8b02b22f",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 210341888,
+            "peak_working_set_bytes": 893399040,
+            "private_commit_bytes": 284450816,
+            "peak_commit_bytes": 1086304256
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k20-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\7fef9abcd7c99e481270e169\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\7fef9abcd7c99e481270e169\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 33436,
+      "started_utc": "2026-10-31T13:06:22.083111+00:00",
+      "ended_utc": "2026-10-31T13:12:24.368391+00:00",
+      "process_wall_seconds": 362.28199999999924,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k20-l32.attempt-001.log",
+      "log_sha256": "8e037652e8b79153235a64da36b1f051e76db4906d69a8f4353567971a0e0f3a",
+      "prelaunch_physical_free_bytes": 13930479616,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l32.json",
+      "result_sha256": "681c8c43fa79a2366d02b9f27382fd68034a499c8b16563f2455eb65de1fa86f",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 319287296,
+            "peak_working_set_bytes": 598724608,
+            "private_commit_bytes": 399773696,
+            "peak_commit_bytes": 699211776
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "816d0c0c9926a9d6698e8903",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "816d0c0c9926a9d6698e8903",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 53136,
+      "started_utc": "2026-10-31T13:08:43.196372+00:00",
+      "ended_utc": "2026-10-31T13:16:31.646641+00:00",
+      "process_wall_seconds": 468.45299999999406,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l64.attempt-002.log",
+      "log_sha256": "6af5f9992794adfd6a3dc4a3cfa703f2d7530dfb55e5e591b7ede35aaa2858e8",
+      "prelaunch_physical_free_bytes": 10837446656,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l64.attempt-002.result.json",
+      "result_sha256": "6d9b6e20b78bd22453e058a36272c6838bc08fbdf1c56f5a29e28f82e5fd35e4",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 297603072,
+            "peak_working_set_bytes": 941637632,
+            "private_commit_bytes": 361070592,
+            "peak_commit_bytes": 1124642816
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "65a2d23b7b17a859d0978ec1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "65a2d23b7b17a859d0978ec1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 5528,
+      "started_utc": "2026-10-31T13:17:50.780055+00:00",
+      "ended_utc": "2026-10-31T13:25:56.177557+00:00",
+      "process_wall_seconds": 485.3899999999994,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l128.attempt-001.log",
+      "log_sha256": "3571bc7baacbe42ed5e3cfd0d01fd1b58940e4ef300dcfd037f230666ee7a5df",
+      "prelaunch_physical_free_bytes": 5565046784,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l128.attempt-001.result.json",
+      "result_sha256": "fb62ee997f1c7f4fe69bd1588bad77c470847c654b633c22d0fea475fe8942b0",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 53850112,
+            "peak_working_set_bytes": 893472768,
+            "private_commit_bytes": 287068160,
+            "peak_commit_bytes": 1104826368
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k20-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\d56004d8e4e825410b0e4866\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\d56004d8e4e825410b0e4866\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 13276,
+      "started_utc": "2026-10-31T13:20:15.946902+00:00",
+      "ended_utc": "2026-10-31T13:28:20.319091+00:00",
+      "process_wall_seconds": 484.375,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k20-l64.attempt-001.log",
+      "log_sha256": "88bc7e5c83e6763868711c26aceaff3e8e67957e8afca1ecf95d51300ba64973",
+      "prelaunch_physical_free_bytes": 10842062848,
+      "admission_required_free_gib": 10,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 397721600,
+            "peak_working_set_bytes": 516915200,
+            "private_commit_bytes": 513433600,
+            "peak_commit_bytes": 691130368
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k20-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9f4006589eed043ceee15e08\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9f4006589eed043ceee15e08\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 51504,
+      "started_utc": "2026-10-31T13:23:45.122841+00:00",
+      "ended_utc": "2026-10-31T13:30:10.456278+00:00",
+      "process_wall_seconds": 385.32800000000134,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k20-l32.attempt-001.log",
+      "log_sha256": "0bdb2a58284ae65380222ae1d64162ddf76f50c6f2e3f37f669f89ae8399459b",
+      "prelaunch_physical_free_bytes": 13590859776,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l32.json",
+      "result_sha256": "8a1177dc9bc5b3be8c53727ee1fe4d732709fdbe7b0d5072818524f9794dd634",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 423047168,
+            "peak_working_set_bytes": 611741696,
+            "private_commit_bytes": 506638336,
+            "peak_commit_bytes": 692895744
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k10-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "65a2d23b7b17a859d0978ec1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "65a2d23b7b17a859d0978ec1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 51956,
+      "started_utc": "2026-10-31T13:30:11.476591+00:00",
+      "ended_utc": "2026-10-31T13:37:41.992483+00:00",
+      "process_wall_seconds": 450.51600000000326,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l128.attempt-002.log",
+      "log_sha256": "7ef0e8b61b23559b8315ca77df4b414b46f489bb6a8bd65313a878cb2501607b",
+      "prelaunch_physical_free_bytes": 5371801600,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k10-l128.attempt-002.result.json",
+      "result_sha256": "5c229bda032047a61945fa9f1814e3f8a35fed863a24fc62307c63b6a942cfab",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 298258432,
+            "peak_working_set_bytes": 949800960,
+            "private_commit_bytes": 367366144,
+            "peak_commit_bytes": 1135587328
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "5e1cec5ca9b3efb3d80887d1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "5e1cec5ca9b3efb3d80887d1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 20508,
+      "started_utc": "2026-10-31T13:37:42.023162+00:00",
+      "ended_utc": "2026-10-31T13:45:48.050873+00:00",
+      "process_wall_seconds": 486.0149999999994,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l32.attempt-001.log",
+      "log_sha256": "c929b17a7a17f54650370af3d33031de15856ccc7c83f1289db0c7c24e2dca82",
+      "prelaunch_physical_free_bytes": 6368071680,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l32.attempt-001.result.json",
+      "result_sha256": "4603228af0c51cfedccf8ff41dcae7c68f80a59d853221ee1b2d40ef09f1cc5f",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 228007936,
+            "peak_working_set_bytes": 893423616,
+            "private_commit_bytes": 308424704,
+            "peak_commit_bytes": 1096417280
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l32",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "5e1cec5ca9b3efb3d80887d1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "5e1cec5ca9b3efb3d80887d1",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 11464,
+      "started_utc": "2026-10-31T13:45:48.062870+00:00",
+      "ended_utc": "2026-10-31T13:50:36.544574+00:00",
+      "process_wall_seconds": 288.48399999999674,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l32.attempt-002.log",
+      "log_sha256": "140415095cf87e8d6df8d3fccf2beb5ec948b689928c688464ad4af2f6f7267b",
+      "prelaunch_physical_free_bytes": 5895483392,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l32.attempt-002.result.json",
+      "result_sha256": "a349a5c4c55afdfae87eb91ba7e36ba9e02e5356a893c1f33f7dd7dba5004a7f",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 314998784,
+            "peak_working_set_bytes": 911237120,
+            "private_commit_bytes": 387739648,
+            "peak_commit_bytes": 1102917632
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k20-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\d56004d8e4e825410b0e4866\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\d56004d8e4e825410b0e4866\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 15408,
+      "started_utc": "2026-10-31T13:57:33.637187+00:00",
+      "ended_utc": "2026-10-31T14:00:37.745847+00:00",
+      "process_wall_seconds": 184.10900000000402,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k20-l64.attempt-002.log",
+      "log_sha256": "ab0d30265c14b2cf9ade87a8fb9163124f9ff30e73bc5d318247c592ec4d355f",
+      "prelaunch_physical_free_bytes": 11363622912,
+      "admission_required_free_gib": 10,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l64.json",
+      "result_sha256": "228c004b875b20be61b8eed58665a66718001d9291e14066afaebdbae28c09d0",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 412454912,
+            "peak_working_set_bytes": 656924672,
+            "private_commit_bytes": 509767680,
+            "peak_commit_bytes": 767262720
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "c61bccc98a220877ae050b2b",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "c61bccc98a220877ae050b2b",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 5592,
+      "started_utc": "2026-10-31T13:56:42.582932+00:00",
+      "ended_utc": "2026-10-31T14:04:47.871398+00:00",
+      "process_wall_seconds": 485.29699999999866,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l64.attempt-001.log",
+      "log_sha256": "58b84a90284cacf9ee4355d010739afa84e6d4cd64eeecc24575c12dade610b5",
+      "prelaunch_physical_free_bytes": 6194647040,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l64.attempt-001.result.json",
+      "result_sha256": "f95ed5af6af1753bd527d6504770615999e3cb71429cec12ae12c479196eed20",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 205139968,
+            "peak_working_set_bytes": 896126976,
+            "private_commit_bytes": 276799488,
+            "peak_commit_bytes": 1087356928
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k20-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\2287567a94c79fb67a856b83\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\2287567a94c79fb67a856b83\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 25960,
+      "started_utc": "2026-10-31T13:58:03.666785+00:00",
+      "ended_utc": "2026-10-31T14:06:07.933247+00:00",
+      "process_wall_seconds": 484.2810000000027,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k20-l64.attempt-001.log",
+      "log_sha256": "2e3fe2e34e0f6f52ae60a9650931ff5cf78ebb0efdff9175d64887e01a1956ad",
+      "prelaunch_physical_free_bytes": 13022326784,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 389840896,
+            "peak_working_set_bytes": 517156864,
+            "private_commit_bytes": 515317760,
+            "peak_commit_bytes": 647815168
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k20-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e21942213ab0736ef59b3752\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e21942213ab0736ef59b3752\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 48468,
+      "started_utc": "2026-10-31T14:00:37.763369+00:00",
+      "ended_utc": "2026-10-31T14:08:42.004419+00:00",
+      "process_wall_seconds": 484.234000000004,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k20-l128.attempt-001.log",
+      "log_sha256": "e125e76bb5b80ce81fa2181d140f8e8b99567cd0c8e2dc401d98c875b718e817",
+      "prelaunch_physical_free_bytes": 13345710080,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 379019264,
+            "peak_working_set_bytes": 619618304,
+            "private_commit_bytes": 501891072,
+            "peak_commit_bytes": 734420992
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k20-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\2287567a94c79fb67a856b83\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\2287567a94c79fb67a856b83\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 49752,
+      "started_utc": "2026-10-31T14:06:07.941755+00:00",
+      "ended_utc": "2026-10-31T14:09:47.063446+00:00",
+      "process_wall_seconds": 219.125,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k20-l64.attempt-002.log",
+      "log_sha256": "1c3c2cc0dc4d19fa3e0fe7250aa0fe928c81a59cb38ed2e748321baf6dc659c2",
+      "prelaunch_physical_free_bytes": 14953836544,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l64.json",
+      "result_sha256": "f30f5f76f5de66cf0025431580f737bb04f6c341b14db73ee217d378de9d533f",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 403537920,
+            "peak_working_set_bytes": 652374016,
+            "private_commit_bytes": 513679360,
+            "peak_commit_bytes": 771366912
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "c61bccc98a220877ae050b2b",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "c61bccc98a220877ae050b2b",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 17776,
+      "started_utc": "2026-10-31T14:04:47.886898+00:00",
+      "ended_utc": "2026-10-31T14:12:42.264548+00:00",
+      "process_wall_seconds": 474.375,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l64.attempt-002.log",
+      "log_sha256": "12ac071584929f004270a062fdbb78cc4af84495ade8bdd218abca1afa711e38",
+      "prelaunch_physical_free_bytes": 15016517632,
+      "admission_required_free_gib": 12,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l64.attempt-002.result.json",
+      "result_sha256": "0fe2a9a9133a84c300909d1f12cd4c9f5d5621c204e723580a14ee4fdf0b6f1d",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 297852928,
+            "peak_working_set_bytes": 920264704,
+            "private_commit_bytes": 378253312,
+            "peak_commit_bytes": 1124917248
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "47d91cb74096cd184af08a03",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "47d91cb74096cd184af08a03",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 47492,
+      "started_utc": "2026-10-31T14:12:42.279074+00:00",
+      "ended_utc": "2026-10-31T14:20:47.978036+00:00",
+      "process_wall_seconds": 485.6869999999981,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l128.attempt-001.log",
+      "log_sha256": "c6d9f3ba4e99097ec9cde8b4711dbe2a06befae54af04cf50f3cf395bf6f193c",
+      "prelaunch_physical_free_bytes": 6513242112,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l128.attempt-001.result.json",
+      "result_sha256": "fc5b4a8934d1eae9ee691590d86cf2a12028ca3e95ac1e4908df90770ad4f4e1",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 48484352,
+            "peak_working_set_bytes": 995606528,
+            "private_commit_bytes": 280141824,
+            "peak_commit_bytes": 1189961728
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k20-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e21942213ab0736ef59b3752\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\e21942213ab0736ef59b3752\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 63528,
+      "started_utc": "2026-10-31T14:56:40.825169+00:00",
+      "ended_utc": "2026-10-31T15:00:40.928092+00:00",
+      "process_wall_seconds": 240.09399999999732,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k20-l128.attempt-002.log",
+      "log_sha256": "4055d71eac86318682bf2e46bb8d693145c65156cd90c3522fa6a1b8dfad3f46",
+      "prelaunch_physical_free_bytes": 12513673216,
+      "admission_required_free_gib": 10,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k20-l128.json",
+      "result_sha256": "ee0c28ace2870cc6ade03c06ba3d7e785e857652c38b6a4ac6f888dcfc97f641",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 408236032,
+            "peak_working_set_bytes": 784347136,
+            "private_commit_bytes": 488501248,
+            "peak_commit_bytes": 912322560
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k20-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "47d91cb74096cd184af08a03",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "47d91cb74096cd184af08a03",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 52924,
+      "started_utc": "2026-10-31T14:56:15.805585+00:00",
+      "ended_utc": "2026-10-31T15:04:36.037170+00:00",
+      "process_wall_seconds": 500.2350000000006,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l128.attempt-002.log",
+      "log_sha256": "8a74f5b2f83a1578843d392e80a2fe126f3653a2d4f59f67464c205a64d61d8a",
+      "prelaunch_physical_free_bytes": 5447569408,
+      "admission_required_free_gib": 5,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k20-l128.attempt-002.result.json",
+      "result_sha256": "499154f51f2f7840398c336f433e947028ecd72a9d0c0f7c8cdfd4efc32bd728",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 308002816,
+            "peak_working_set_bytes": 997752832,
+            "private_commit_bytes": 368025600,
+            "peak_commit_bytes": 1220423680
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k20-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 30264,
+      "started_utc": "2026-10-31T14:57:00.841729+00:00",
+      "ended_utc": "2026-10-31T15:05:05.085576+00:00",
+      "process_wall_seconds": 484.23399999999674,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k20-l128.attempt-001.log",
+      "log_sha256": "193634f7c0e9849902da8f148419c9798e47e0a338f1facbd0070cf2c913528b",
+      "prelaunch_physical_free_bytes": 14177239040,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 397778944,
+            "peak_working_set_bytes": 619479040,
+            "private_commit_bytes": 529559552,
+            "peak_commit_bytes": 732413952
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k50-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 55088,
+      "started_utc": "2026-10-31T15:00:40.945744+00:00",
+      "ended_utc": "2026-10-31T15:08:45.174184+00:00",
+      "process_wall_seconds": 484.23399999999674,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k50-l32.attempt-001.log",
+      "log_sha256": "2cd41ab0fe7cfab64c6c8b4b0cc968dad99cb089b7fbae17bfd12d0b18e23215",
+      "prelaunch_physical_free_bytes": 14606237696,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 221540352,
+            "peak_working_set_bytes": 601640960,
+            "private_commit_bytes": 284991488,
+            "peak_commit_bytes": 719814656
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k20-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k20",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 60768,
+      "started_utc": "2026-10-31T15:05:05.092629+00:00",
+      "ended_utc": "2026-10-31T15:09:33.225684+00:00",
+      "process_wall_seconds": 268.125,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k20-l128.attempt-002.log",
+      "log_sha256": "1597dcfcc2ec9dec07ba168fd5152cfcf8953add8244133184bbc8493142ab06",
+      "prelaunch_physical_free_bytes": 14542741504,
+      "admission_required_free_gib": 12,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k20-l128.json",
+      "result_sha256": "96f4918e168290745755c64cdcfbfb3782752df06eaed8fd7b69d23d0d5b1d1e",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 417824768,
+            "peak_working_set_bytes": 787779584,
+            "private_commit_bytes": 520523776,
+            "peak_commit_bytes": 901967872
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-ltr",
+      "job_id": "B-ltr-k50-l32",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[4, 5, 6, 7]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "2768f8e845f6d66625cfbb03bb3f8ddcf8ba8ff579036a7b3dd7eda3e7b1f152",
+      "cpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "native_gib": 4,
+      "pid": 57384,
+      "started_utc": "2026-10-31T15:08:45.181746+00:00",
+      "ended_utc": "2026-10-31T15:11:08.323833+00:00",
+      "process_wall_seconds": 143.15600000000268,
+      "exit_code": 2,
+      "marker": null,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-ltr-k50-l32.attempt-002.log",
+      "log_sha256": "839fd00b5aeef3d7d73a7ffb820575990e62d6ed35f9dab5de4828cfc7b69f79",
+      "prelaunch_physical_free_bytes": 13094912000,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 276226048,
+            "peak_working_set_bytes": 616235008,
+            "private_commit_bytes": 332677120,
+            "peak_commit_bytes": 710348800
+          },
+          "affinity": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "613aa2b49b39bb8fb28297c6",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "613aa2b49b39bb8fb28297c6",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 57788,
+      "started_utc": "2026-10-31T15:04:36.065728+00:00",
+      "ended_utc": "2026-10-31T15:12:40.364487+00:00",
+      "process_wall_seconds": 484.2969999999914,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l32.attempt-001.log",
+      "log_sha256": "0c40ee4d7f87774f646fbb37a341a44a2653cdb0eb14707c3d88fb855f097ec1",
+      "prelaunch_physical_free_bytes": 14543052800,
+      "admission_required_free_gib": 12,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l32.attempt-001.result.json",
+      "result_sha256": "8eba5d4412f7ad88d7de2f47993ba842f73b00d88d2a3f6ec0722f61c898e90c",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 224653312,
+            "peak_working_set_bytes": 910856192,
+            "private_commit_bytes": 294739968,
+            "peak_commit_bytes": 1115832320
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l32",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "613aa2b49b39bb8fb28297c6",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "613aa2b49b39bb8fb28297c6",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 49384,
+      "started_utc": "2026-10-31T15:12:40.377604+00:00",
+      "ended_utc": "2026-10-31T15:13:57.410574+00:00",
+      "process_wall_seconds": 77.03200000000652,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l32.attempt-002.log",
+      "log_sha256": "3d38cda6ffb652045c8d290f9e20e94d292cbf4bbe4c18f3d3aae2adb11dd418",
+      "prelaunch_physical_free_bytes": 11610705920,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l32.attempt-002.result.json",
+      "result_sha256": "faa478d4bb5f44bf960e74edb439ea42199cfca38928537f2ddca261bb4e42dd",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 270815232,
+            "peak_working_set_bytes": 874250240,
+            "private_commit_bytes": 333058048,
+            "peak_commit_bytes": 1055469568
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l32",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\8c0b5ad1e4cd93bcf80fd33d\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\8c0b5ad1e4cd93bcf80fd33d\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 41640,
+      "started_utc": "2026-10-31T15:10:51.309227+00:00",
+      "ended_utc": "2026-10-31T15:18:55.531733+00:00",
+      "process_wall_seconds": 484.2189999999973,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l32.attempt-001.log",
+      "log_sha256": "05d53a33dc29a42c39812e8a7e8b9c70344854e659c6b9b5da52a4dbcac6e3d1",
+      "prelaunch_physical_free_bytes": 13986402304,
+      "admission_required_free_gib": 12,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 500228096,
+            "peak_working_set_bytes": 623337472,
+            "private_commit_bytes": 584790016,
+            "peak_commit_bytes": 760606720
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "8021289b6f3cca17e4962d94",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "8021289b6f3cca17e4962d94",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 15620,
+      "started_utc": "2026-10-31T15:13:57.426176+00:00",
+      "ended_utc": "2026-10-31T15:22:02.614591+00:00",
+      "process_wall_seconds": 485.18799999999464,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l64.attempt-001.log",
+      "log_sha256": "6c3e35e50e615465a96968dba63dba408c4e18b75355e2f4e0ad1a58b87c36cf",
+      "prelaunch_physical_free_bytes": 12782170112,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l64.attempt-001.result.json",
+      "result_sha256": "0ee7b79249987706a8d6a06a4926232837489e9dbd21edefe58475ad1fed2bf0",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 212418560,
+            "peak_working_set_bytes": 982413312,
+            "private_commit_bytes": 283877376,
+            "peak_commit_bytes": 1204551680
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l32",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\8c0b5ad1e4cd93bcf80fd33d\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\8c0b5ad1e4cd93bcf80fd33d\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l32.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 35456,
+      "started_utc": "2026-10-31T15:18:55.539781+00:00",
+      "ended_utc": "2026-10-31T15:25:08.714242+00:00",
+      "process_wall_seconds": 373.18700000000536,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l32.attempt-002.log",
+      "log_sha256": "4c7ceb020902317a001f54765dfc18455efbaf235e28c00b70828d1a3530056e",
+      "prelaunch_physical_free_bytes": 12885491712,
+      "admission_required_free_gib": 10,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l32.json",
+      "result_sha256": "539f99b28d9126aaf9c1c39870267cdd0d604cef83004e76bbfa50f3683f0c25",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 519680000,
+            "peak_working_set_bytes": 760221696,
+            "private_commit_bytes": 573390848,
+            "peak_commit_bytes": 850706432
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "8021289b6f3cca17e4962d94",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "8021289b6f3cca17e4962d94",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 62892,
+      "started_utc": "2026-10-31T15:22:14.641359+00:00",
+      "ended_utc": "2026-10-31T15:28:42.807003+00:00",
+      "process_wall_seconds": 388.1560000000027,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l64.attempt-002.log",
+      "log_sha256": "3a530ea3cb83123ea5f1315d745ccaab05f2120ea730ca6e9bf3360bd5468a17",
+      "prelaunch_physical_free_bytes": 11554263040,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l64.attempt-002.result.json",
+      "result_sha256": "3854e55893c39324bd2d04eae4b0365f00a886edb91c596886e10b1e9d31c00b",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 284942336,
+            "peak_working_set_bytes": 886415360,
+            "private_commit_bytes": 344784896,
+            "peak_commit_bytes": 1073475584
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l64",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 12380,
+      "started_utc": "2026-10-31T15:25:08.729886+00:00",
+      "ended_utc": "2026-10-31T15:33:12.947622+00:00",
+      "process_wall_seconds": 484.2030000000086,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l64.attempt-001.log",
+      "log_sha256": "da408e2a4c0e2c52ff0d7814562d5fbea228495ec42d3511e330f5f2413aa41b",
+      "prelaunch_physical_free_bytes": 11504156672,
+      "admission_required_free_gib": 10,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 496431104,
+            "peak_working_set_bytes": 728801280,
+            "private_commit_bytes": 560119808,
+            "peak_commit_bytes": 857128960
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "6e829fe0a876f3e065333b0d",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "6e829fe0a876f3e065333b0d",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 65456,
+      "started_utc": "2026-10-31T15:28:42.826318+00:00",
+      "ended_utc": "2026-10-31T15:36:48.006989+00:00",
+      "process_wall_seconds": 485.1719999999914,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l128.attempt-001.log",
+      "log_sha256": "f6060cf16abbc0bae412da6d088a0e0b4e65287d231b4d05a5ca72d12a1c53c6",
+      "prelaunch_physical_free_bytes": 12216709120,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l128.attempt-001.result.json",
+      "result_sha256": "14f07a83761909299a27308e3bb017ad07381c6e72e670a2844ee9cb205f5a16",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 212480000,
+            "peak_working_set_bytes": 1014054912,
+            "private_commit_bytes": 277340160,
+            "peak_commit_bytes": 1309085696
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l64",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 27340,
+      "started_utc": "2026-10-31T15:33:12.953619+00:00",
+      "ended_utc": "2026-10-31T15:41:17.115839+00:00",
+      "process_wall_seconds": 484.15699999999197,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l64.attempt-002.log",
+      "log_sha256": "c288a9e4c4fa0dc6115e879b5495ea9813bafdf718dd89bff1e8a22220b28fa1",
+      "prelaunch_physical_free_bytes": 14143799296,
+      "admission_required_free_gib": 10,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 377434112,
+            "peak_working_set_bytes": 706736128,
+            "private_commit_bytes": 569487360,
+            "peak_commit_bytes": 799420416
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "A",
+      "job_id": "A-k50-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[8, 9]\nIS_A=True\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "6e829fe0a876f3e065333b0d",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8",
+        "--cpus",
+        "8,9",
+        "--memory-gib",
+        "4"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "operating-grid",
+        "score-a",
+        "--manifest",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+        "--cell-id",
+        "6e829fe0a876f3e065333b0d",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "26472651d50f599026112dda55c09af121900a7bc48810cfe6ed3198c5bfbd56",
+      "cpus": [
+        8,
+        9
+      ],
+      "native_gib": 4,
+      "pid": 58928,
+      "started_utc": "2026-10-31T15:36:48.027989+00:00",
+      "ended_utc": "2026-10-31T15:44:50.300600+00:00",
+      "process_wall_seconds": 482.2649999999994,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l128.attempt-002.log",
+      "log_sha256": "4fbb3822db7ab684e2a707a0be5189ffaf8bc6feb1d550f717714f09882396b3",
+      "prelaunch_physical_free_bytes": 12828860416,
+      "admission_required_free_gib": 10,
+      "result_snapshot": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\A-k50-l128.attempt-002.result.json",
+      "result_sha256": "380957194e0e88cd4ae2fc762a0488515e7813e6274f42ab9a1a8a042d16107d",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            8,
+            9
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "operating-grid score-a CLI"
+        },
+        {
+          "memory": {
+            "working_set_bytes": 305164288,
+            "peak_working_set_bytes": 853704704,
+            "private_commit_bytes": 383668224,
+            "peak_commit_bytes": 1125408768
+          },
+          "affinity": [
+            8,
+            9
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l64",
+      "attempt": 3,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 25904,
+      "started_utc": "2026-10-31T15:49:41.542096+00:00",
+      "ended_utc": "2026-10-31T15:57:45.808726+00:00",
+      "process_wall_seconds": 484.2810000000027,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l64.attempt-003.log",
+      "log_sha256": "176ba58ae65f3578b7a482589b6a6915784f5092e030a5fd920e837ea05eefa4",
+      "prelaunch_physical_free_bytes": 5650751488,
+      "admission_required_free_gib": 5,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 512376832,
+            "peak_working_set_bytes": 721850368,
+            "private_commit_bytes": 574799872,
+            "peak_commit_bytes": 795324416
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l64",
+      "attempt": 4,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\494b761e9b05a104ffe5ba1f\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 46976,
+      "started_utc": "2026-10-31T15:57:45.826226+00:00",
+      "ended_utc": "2026-10-31T15:59:25.851208+00:00",
+      "process_wall_seconds": 100.01600000000326,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l64.attempt-004.log",
+      "log_sha256": "308120d69fc4778025e8631bfbd96153cefa6b18dec7a5f6dc11c4cd0ca6f62f",
+      "prelaunch_physical_free_bytes": 13964390400,
+      "admission_required_free_gib": 5,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l64.json",
+      "result_sha256": "5a4c57ef3389da1b5daa0783c0fee7e29f5c0467da5e90c4543c1848ff0d90ca",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 508944384,
+            "peak_working_set_bytes": 899764224,
+            "private_commit_bytes": 572338176,
+            "peak_commit_bytes": 987308032
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l128",
+      "attempt": 1,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 49776,
+      "started_utc": "2026-10-31T15:59:25.865208+00:00",
+      "ended_utc": "2026-10-31T16:07:29.007583+00:00",
+      "process_wall_seconds": 483.1399999999994,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l128.attempt-001.log",
+      "log_sha256": "a7cb30d54b7d1999f83a8b4115e25220f4fdd7aa6eb47d0fb743ad25d48899e4",
+      "prelaunch_physical_free_bytes": 14194302976,
+      "admission_required_free_gib": 5,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 498245632,
+            "peak_working_set_bytes": 992567296,
+            "private_commit_bytes": 602341376,
+            "peak_commit_bytes": 1125720064
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l128",
+      "attempt": 2,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 65044,
+      "started_utc": "2026-10-31T16:07:29.015342+00:00",
+      "ended_utc": "2026-10-31T16:15:33.183489+00:00",
+      "process_wall_seconds": 484.17200000000594,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l128.attempt-002.log",
+      "log_sha256": "294bb81b7fc11f6001d9289ed7c36cc7942d8cc64b6e8eb9ad57f3d8a272d525",
+      "prelaunch_physical_free_bytes": 16103567360,
+      "admission_required_free_gib": 5,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 503570432,
+            "peak_working_set_bytes": 993894400,
+            "private_commit_bytes": 583774208,
+            "peak_commit_bytes": 1075208192
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l128",
+      "attempt": 3,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 66048,
+      "started_utc": "2026-10-31T16:15:33.191043+00:00",
+      "ended_utc": "2026-10-31T16:23:36.354138+00:00",
+      "process_wall_seconds": 483.1560000000027,
+      "exit_code": 0,
+      "marker": "PARTIAL",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l128.attempt-003.log",
+      "log_sha256": "941d95b8dd239e7a50a7e5b71277c767d1e67fc7ec4768c5599157c0bc23b76d",
+      "prelaunch_physical_free_bytes": 15763931136,
+      "admission_required_free_gib": 5,
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 486707200,
+            "peak_working_set_bytes": 991133696,
+            "private_commit_bytes": 563912704,
+            "peak_commit_bytes": 1100566528
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    },
+    {
+      "lane": "B-no_ltr",
+      "job_id": "B-no_ltr-k50-l128",
+      "attempt": 4,
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-c",
+        "\nimport json,os,runpy\nfrom esci_search import loadtest\nCPUS=[10, 11, 12, 13]\nIS_A=False\nresources={\"requested_native_gib\":4,\"requested_cpus\":CPUS,\"numeric_threads\":2,\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\"),\"cap_applier\":\"operating-grid score-a CLI\" if IS_A else \"execution wrapper\"}\nif not IS_A:\n resources[\"cap\"]=loadtest.cap_memory(4)\n resources[\"affinity\"]=loadtest.pin(CPUS)\n if not resources[\"cap\"].get(\"enforced\") or resources[\"affinity\"]!=CPUS:raise RuntimeError(\"quality resource readback failed\")\nprint(\"QUALITY_RESOURCE \"+json.dumps(resources),flush=True)\ntry:\n runpy.run_module(\"esci_search.cli\",run_name=\"__main__\",alter_sys=True)\nfinally:\n print(\"QUALITY_MEMORY \"+json.dumps({\"memory\":loadtest.memory_usage(),\"affinity\":loadtest.affinity(),\"cuda_visible_devices\":os.environ.get(\"CUDA_VISIBLE_DEVICES\")}),flush=True)\n",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "original_generated_argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "-m",
+        "esci_search.cli",
+        "trace-prefix",
+        "gate",
+        "--trace",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr-k50",
+        "--export-dir",
+        "C:\\Users\\researcher\\esci-data\\bundles\\9cb1e9ce2ee7e3bc06c960eb\\scorer",
+        "--out",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+        "--raw-dcg-margin",
+        "0.0021558448029132538",
+        "--proxy-ndcg-margin",
+        "0.0006301695671486765",
+        "--B",
+        "10000",
+        "--threads",
+        "2",
+        "--max-minutes",
+        "8"
+      ],
+      "wrapper_sha256": "71b9461aaa7d0fd10276b988029ad3bf00a75723f30fbe6df3d7a3076deeaf44",
+      "cpus": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "native_gib": 4,
+      "pid": 9608,
+      "started_utc": "2026-10-31T16:23:36.362209+00:00",
+      "ended_utc": "2026-10-31T16:27:14.441009+00:00",
+      "process_wall_seconds": 218.07800000000861,
+      "exit_code": 0,
+      "marker": "DONE",
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\B-no_ltr-k50-l128.attempt-004.log",
+      "log_sha256": "970e08617ed1b3c7f3c6652fc55f7fc29ee84f0cc2121cd8291f99dd0317b643",
+      "prelaunch_physical_free_bytes": 15746732032,
+      "admission_required_free_gib": 5,
+      "result": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\paired-gates\\no_ltr\\k50-l128.json",
+      "result_sha256": "3363044295dec12be832871ec4690af3ce86410f30ab65985fa43f2ddab8a67d",
+      "resource_outputs": [
+        {
+          "requested_native_gib": 4,
+          "requested_cpus": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "numeric_threads": 2,
+          "cuda_visible_devices": "",
+          "cap_applier": "execution wrapper",
+          "cap": {
+            "bytes": 4294967296,
+            "kind": "Windows Job process commit limit",
+            "enforced": true
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "memory": {
+            "working_set_bytes": 375873536,
+            "peak_working_set_bytes": 1153220608,
+            "private_commit_bytes": 440881152,
+            "peak_commit_bytes": 1271029760
+          },
+          "affinity": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "cuda_visible_devices": ""
+        }
+      ]
+    }
+  ],
+  "scope": "CPU quality only; resource parallelism; no timing/ANN/index/GPU workers"
+}

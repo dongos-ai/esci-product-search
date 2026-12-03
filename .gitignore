@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.onnx
+# ONNX external-data files: ORT's quant_pre_process writes a UUID-named one into the cwd.
+*.data
+runs/
+
+# Data lives outside the repo (ESCI_DATA, default ~/esci-data). Never commit it.
+data/
+sealed/
+*.parquet
+
+# OS-released coordination files are not part of the committed evidence ledger.
+ledger/*.lock
+
+# Output-publication coordination files are not experimental evidence.
+results/**/*.lock

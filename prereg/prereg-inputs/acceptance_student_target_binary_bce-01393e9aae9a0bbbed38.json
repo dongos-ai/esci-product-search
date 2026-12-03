@@ -1,0 +1,89 @@
+{
+  "status": "verified",
+  "finished_utc": "2026-11-17T04:39:43.801364+00:00",
+  "wall_seconds": 1.2562826999983372,
+  "argv": [
+    "ablations",
+    "--name",
+    "student-target-binary-bce",
+    "--a",
+    "L7-label-twin-s{seed}-original-hybrid-binary-bce-cuda-fp32",
+    "--b",
+    "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32",
+    "--metric",
+    "ndcg",
+    "--B",
+    "10000",
+    "--recipes-tried",
+    "2"
+  ],
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "cap": {
+    "bytes": 2147483648,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpus": [
+    6,
+    7
+  ],
+  "threads": 2,
+  "admission": {
+    "physical": 20851339264,
+    "commit": 22858149888
+  },
+  "memory": {
+    "working_set_bytes": 249036800,
+    "peak_working_set_bytes": 260087808,
+    "private_commit_bytes": 290738176,
+    "peak_commit_bytes": 301936640
+  },
+  "test_judgments_read": false,
+  "source": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+  "inputs": {
+    "L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32": {
+      "parquet": "8bbc56046dd7755b852e8de04218f8d237a4d09e3180f759246f4e777322ffeb",
+      "sidecar": "c45a2aa9931a7f6bcbace3c157922b7ebe0a89ff6e986b59d97406a3bb733fb1"
+    },
+    "L7-label-twin-s1-original-hybrid-aug-cuda-fp32": {
+      "parquet": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+      "sidecar": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa"
+    },
+    "L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32": {
+      "parquet": "99069b9fc0896174f0cdfb0079314f8eee692f3e4d8e85bfce5b20fcfb6cad63",
+      "sidecar": "b7729ebe4089c29ec6152ca29559acc4d783cf5293b7c69528532388a1a29b6f"
+    },
+    "L7-label-twin-s2-original-hybrid-aug-cuda-fp32": {
+      "parquet": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+      "sidecar": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b"
+    },
+    "L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32": {
+      "parquet": "c101cdf54a4e00ccda98ffb0c007783f5394438226ed1e09b1534cdc54b93ab0",
+      "sidecar": "5c9470fd5d2931c0252f8fb37a8de92516dcbccb4b924c0c20defaa58078685e"
+    },
+    "L7-label-twin-s3-original-hybrid-aug-cuda-fp32": {
+      "parquet": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+      "sidecar": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a"
+    }
+  },
+  "prepared_dev_source_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+  "outputs": {
+    "results\\ablations\\student-target-binary-bce.json": "0e3aafdaaf02fb9867d3151a35fff0aa5e7defb0b182c78aa7427f5d456361a0",
+    "results\\ablations\\student-target-binary-bce.md": "31211d6573b155f86b96c9c12cce9d211b5ee457e8dd2e65f952ceb1f1502740"
+  },
+  "seed_summary": {
+    "values": {
+      "1": 0.005668619029412458,
+      "2": 0.0071106181173758096,
+      "3": 0.005922786651316857
+    },
+    "k": 3,
+    "mean": 0.006234007932701708,
+    "sd": 0.0007697300545723193,
+    "se": 0.0004444038542106739,
+    "min": 0.005668619029412458,
+    "max": 0.0071106181173758096,
+    "sign_consistent": true,
+    "claim": true
+  }
+}

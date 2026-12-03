@@ -1,0 +1,501 @@
+{
+  "format": "esci-grid-restart-recovery-audit-v1",
+  "generated_utc": "2026-10-31T22:27:54.004935+00:00",
+  "status": "audited_waiting_verification_and_resource_grant",
+  "scope": "Read-only metadata, raw source/proof/run pins and existing cache checksum audit; no empirical recovery yet.",
+  "git_head": "220d09d050d9310271649710fdc26b274066b886",
+  "sources": {
+    "captured_block": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\block.json",
+    "captured_block_sha256": "6ae1a25e02ddb93181b43c673bffb9d8ff706d0bd1300ea58443e3cd83358b07",
+    "expected_source_sha256": {
+      "results/operating_point_prospective_policy.json": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+      "results/retriever_prospective_selection.json": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+      "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+      "results/student_scoring_prospective_policy.json": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+      "scripts/audit_student_tokens.py": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+      "scripts/baseline_quality.py": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+      "scripts/build_results_page.py": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa",
+      "scripts/check_negation_fix.py": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+      "scripts/cost_attribution.py": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+      "scripts/precache_teacher_tokens.py": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+      "scripts/prepare_preregistration.py": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+      "scripts/profile_teacher_precision.py": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+      "scripts/report_campaign_status.py": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772",
+      "scripts/run_gpu_profiles.py": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+      "scripts/run_research_block.py": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+      "scripts/run_retriever_cpu_block.py": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+      "scripts/run_student_campaign.py": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+      "scripts/run_teacher_block.py": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+      "scripts/select_student_checkpoint.py": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc",
+      "scripts/write_random_reference.py": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+      "src/esci_search/__init__.py": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+      "src/esci_search/ablation_report.py": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+      "src/esci_search/audit.py": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+      "src/esci_search/augmented_ltr.py": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+      "src/esci_search/bm25.py": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+      "src/esci_search/catalog_rerank.py": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+      "src/esci_search/cli.py": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+      "src/esci_search/commands/__init__.py": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+      "src/esci_search/commands/ablations.py": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+      "src/esci_search/commands/anchor.py": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+      "src/esci_search/commands/anchor_read.py": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+      "src/esci_search/commands/audit.py": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+      "src/esci_search/commands/bm25.py": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+      "src/esci_search/commands/catalog_rerank.py": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+      "src/esci_search/commands/confirmatory.py": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+      "src/esci_search/commands/crossencoders.py": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+      "src/esci_search/commands/errors.py": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+      "src/esci_search/commands/evaluate.py": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+      "src/esci_search/commands/figures.py": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+      "src/esci_search/commands/funnel.py": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+      "src/esci_search/commands/fused_ltr.py": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+      "src/esci_search/commands/hybrid.py": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+      "src/esci_search/commands/l4.py": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+      "src/esci_search/commands/ladder.py": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+      "src/esci_search/commands/launch.py": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+      "src/esci_search/commands/legacy_ltr_score.py": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+      "src/esci_search/commands/lexical.py": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+      "src/esci_search/commands/loadtest.py": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+      "src/esci_search/commands/ltr.py": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+      "src/esci_search/commands/operating_grid.py": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7",
+      "src/esci_search/commands/power.py": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe",
+      "src/esci_search/commands/query_onnx.py": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3",
+      "src/esci_search/commands/reproduce.py": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+      "src/esci_search/commands/retriever.py": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+      "src/esci_search/commands/retriever_eval.py": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+      "src/esci_search/commands/runs_cmd.py": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+      "src/esci_search/commands/serve.py": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+      "src/esci_search/commands/serving_runs.py": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+      "src/esci_search/commands/serving_trace_prefix.py": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+      "src/esci_search/commands/student.py": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+      "src/esci_search/commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+      "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+      "src/esci_search/commands/text_cmd.py": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+      "src/esci_search/commands/train_b_ltr.py": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+      "src/esci_search/commands/zeroshot.py": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+      "src/esci_search/config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+      "src/esci_search/confirmatory.py": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+      "src/esci_search/crossencoders.py": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+      "src/esci_search/data.py": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+      "src/esci_search/dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+      "src/esci_search/error_analysis.py": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+      "src/esci_search/evaluation.py": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+      "src/esci_search/evaluator.py": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+      "src/esci_search/figures.py": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c",
+      "src/esci_search/finetune_l4.py": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+      "src/esci_search/funnel.py": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+      "src/esci_search/gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+      "src/esci_search/jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+      "src/esci_search/launch_design.py": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+      "src/esci_search/leakage.py": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+      "src/esci_search/legacy_ltr_score.py": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+      "src/esci_search/loadtest.py": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+      "src/esci_search/ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+      "src/esci_search/operating_grid.py": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9",
+      "src/esci_search/operating_grid_evidence.py": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6",
+      "src/esci_search/pipeline.py": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+      "src/esci_search/query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+      "src/esci_search/reporting.py": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020",
+      "src/esci_search/retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+      "src/esci_search/retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+      "src/esci_search/retriever_evaluation.py": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+      "src/esci_search/retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+      "src/esci_search/runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+      "src/esci_search/sealing.py": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+      "src/esci_search/serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+      "src/esci_search/serving_runs.py": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+      "src/esci_search/serving_trace_prefix.py": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+      "src/esci_search/smoke.py": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+      "src/esci_search/stats.py": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+      "src/esci_search/student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+      "src/esci_search/student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+      "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+      "src/esci_search/text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+      "src/esci_search/train_b_ltr.py": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+      "src/esci_search/zeroshot.py": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea"
+    },
+    "matched_source_count": 105,
+    "core_diff_empty": true
+  },
+  "quality_checkpoint": {
+    "progress_path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\progress.json",
+    "progress_sha256": "a9789b4bc572fa7d4b08e8926faeecfb833e3b64d727050d839af5c6506650c0",
+    "updated_utc": "2026-10-31T16:27:14.451056+00:00",
+    "complete_conditions": 24,
+    "planned_conditions": 27,
+    "completed_by_lane": {
+      "A": 9,
+      "B-no_ltr": 9,
+      "B-ltr": 6
+    },
+    "remaining": [
+      "B-ltr-k50-l32",
+      "B-ltr-k50-l64",
+      "B-ltr-k50-l128"
+    ],
+    "last_ltr32_attempt": 2,
+    "attempt003_present": false,
+    "all_recorded_log_and_result_snapshot_hashes_match": true,
+    "current_qc_processes_observed": 0
+  },
+  "protected_metadata": {
+    "staging": {
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\inputs-staging.json",
+      "sha256": "49be58ff850f9af7da910bd468cde7af5a204e45d1022238f7143558a3974a9c"
+    },
+    "quality_plan": {
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\commands.json",
+      "sha256": "81966185c93ec9811ee9c3bb52a4f066022a78a2323624a59e3079202a63ff62"
+    },
+    "prefix_receipt": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\v1-pre-ce-prefixes.json",
+      "sha256": "40d22e9442ae08d9a60c0b90dfb3d62156bbd743370ba2ae840d7ae3123c936b"
+    },
+    "original_ltr50_prefix": {
+      "upstream": "ltr",
+      "k": 50,
+      "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50",
+      "identity": "9f9387cdc3c436e2c95847dbbc31f5dcf600b98e9d9944a537d067541d4e175c",
+      "pairs_sha256": "fd9f24d8bff6ee479819edb9892c57819463c866b11d50cfcd5b7beabbecafda",
+      "manifest_sha256": "43c45e7bb4e6678ca3dc93f1d0da9509ccfd2f941cb32176225ea08faabca1a5",
+      "n_pairs": 203400,
+      "n_queries": 4068
+    },
+    "length32_export": {
+      "path": "C:\\Users\\researcher\\esci-data\\bundles\\38e8353c7e113ce8a5de02f9\\scorer\\manifest.json",
+      "sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+    }
+  },
+  "completed_a_conditions": [
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\47d91cb74096cd184af08a03.json",
+      "result_sha256_expected": "499154f51f2f7840398c336f433e947028ecd72a9d0c0f7c8cdfd4efc32bd728",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\proof.json",
+      "proof_sha256_expected": "d775ed48114d3b8625e36f58529965581e56dd559e11aa18bcccdeb97a61bfd9",
+      "proof_identity": "11e500efe7a067b68c36c5438960d389e3084340235e7cdec575fc6839b5d2b8",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "f5e1d5b423e5b3a3c05b34d56f7cb17c05d00182f93821bebdb351261b3bcbcc",
+          "sidecar_sha256": "6524ae5dea44b92708eb73c7678905a813ee616db7303c9edbf9281de2596d29",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\proof.json",
+          "proof_sha256": "d775ed48114d3b8625e36f58529965581e56dd559e11aa18bcccdeb97a61bfd9",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "6821190bd05bf317d9f70ae72be7a74c81926253376eb6cf19395dd5e3a388c2",
+          "sidecar_sha256": "4635745bd93644e1a3f8e64c7b675a9463112c3365bb40704044c91f87f6e68c",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\proof.json",
+          "proof_sha256": "d775ed48114d3b8625e36f58529965581e56dd559e11aa18bcccdeb97a61bfd9",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\5e1cec5ca9b3efb3d80887d1.json",
+      "result_sha256_expected": "a349a5c4c55afdfae87eb91ba7e36ba9e02e5356a893c1f33f7dd7dba5004a7f",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\521e4e2d5767bcfedffb\\proof.json",
+      "proof_sha256_expected": "dab763c0b8429f8f761c0aa1e9e7819520287cb8a6b29ed1f2193d6328bd06d1",
+      "proof_identity": "521e4e2d5767bcfedffbc4d9ea85e7dceeee97ca2788292863b5d51ba076635c",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b20-fp32-operating-grid-x831425e930e676481ce4",
+          "sha256": "a37222526f74afe0f376b4223b745c2487bbca96bd8ca298f8614fc483bfc411",
+          "sidecar_sha256": "e68ee0c4f25d3cb80428f758db4e3d45e4e5e0f661b222f6beb50cad01afb206",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\521e4e2d5767bcfedffb\\proof.json",
+          "proof_sha256": "dab763c0b8429f8f761c0aa1e9e7819520287cb8a6b29ed1f2193d6328bd06d1",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b20-int8-operating-grid-x831425e930e676481ce4",
+          "sha256": "1456afc53543f2699e0e9a4ebc55740f01a06894c977413c5e96c9ed264afa96",
+          "sidecar_sha256": "8d72e1d23d0ba0ea3a77c47c45d034ab26615ffda549423933e3c246a3fcece2",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\521e4e2d5767bcfedffb\\proof.json",
+          "proof_sha256": "dab763c0b8429f8f761c0aa1e9e7819520287cb8a6b29ed1f2193d6328bd06d1",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\613aa2b49b39bb8fb28297c6.json",
+      "result_sha256_expected": "faa478d4bb5f44bf960e74edb439ea42199cfca38928537f2ddca261bb4e42dd",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\155462a9b267bb2dd791\\proof.json",
+      "proof_sha256_expected": "93cb8c044237edeb4d3f1632a3847b00073c824c42ebfd258bbc0f4a0d3be26c",
+      "proof_identity": "155462a9b267bb2dd7912a7103a233fce62bd14d00068e825bc285dccd5bb13d",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b50-fp32-operating-grid-x831425e930e676481ce4",
+          "sha256": "a37222526f74afe0f376b4223b745c2487bbca96bd8ca298f8614fc483bfc411",
+          "sidecar_sha256": "8fc8a1ddb9097f213238e37d4d8c867c474e3d041a20fa3cafc7c3a82a0360b9",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\155462a9b267bb2dd791\\proof.json",
+          "proof_sha256": "93cb8c044237edeb4d3f1632a3847b00073c824c42ebfd258bbc0f4a0d3be26c",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b50-int8-operating-grid-x831425e930e676481ce4",
+          "sha256": "52cc09a1fff68162883c63143d4640f3eecdefca5aa8bdbcbfb4f9ea1a2495ad",
+          "sidecar_sha256": "593aa07cb3d2e3093fa320e980c0701ecbddfe16b2957278da9547fab379638b",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\155462a9b267bb2dd791\\proof.json",
+          "proof_sha256": "93cb8c044237edeb4d3f1632a3847b00073c824c42ebfd258bbc0f4a0d3be26c",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\65a2d23b7b17a859d0978ec1.json",
+      "result_sha256_expected": "5c229bda032047a61945fa9f1814e3f8a35fed863a24fc62307c63b6a942cfab",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+      "proof_sha256_expected": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+      "proof_identity": "d8092bbd708ded2d4ed94fb77312d2170c8123f8dffd7aeb1a09ab1bf44b9879",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b10-fp32-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "f5e1d5b423e5b3a3c05b34d56f7cb17c05d00182f93821bebdb351261b3bcbcc",
+          "sidecar_sha256": "757995121281bd8b8eaf4693a441a74c1c54d817d5f38f8bb60b7c15ed4be857",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+          "proof_sha256": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b10-int8-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "4c741b3390952598b40e5e23423c4283140894accf05e0f27d7b4c2c276c0e35",
+          "sidecar_sha256": "5403e347a59c2ab49c89b8033115ff189950b0fcc116185b10189a64c4ea3abb",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\d8092bbd708ded2d4ed9\\proof.json",
+          "proof_sha256": "8cac2c3f2ac48ddf8effc4af8055fddfe2d17fcafc0951710900c123f53ed906",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\6e829fe0a876f3e065333b0d.json",
+      "result_sha256_expected": "380957194e0e88cd4ae2fc762a0488515e7813e6274f42ab9a1a8a042d16107d",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\a955ae1064ba5bce54d9\\proof.json",
+      "proof_sha256_expected": "c03323ffe1e0fa0ec4dc42fe33b1b8af861fbbf0c37420d4334d8f1ebda7d62f",
+      "proof_identity": "a955ae1064ba5bce54d945f3e5ba384828b8680c77e08b7ecc9987bf5d6cccd4",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b50-fp32-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "f5e1d5b423e5b3a3c05b34d56f7cb17c05d00182f93821bebdb351261b3bcbcc",
+          "sidecar_sha256": "5f5b7a87b15baf0bc50a865d8c52f2da75e4b77cd707e20354783295e8ce5a0b",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\a955ae1064ba5bce54d9\\proof.json",
+          "proof_sha256": "c03323ffe1e0fa0ec4dc42fe33b1b8af861fbbf0c37420d4334d8f1ebda7d62f",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b50-int8-operating-grid-x7b47b796c60af9e0eb18",
+          "sha256": "5b5c75d01f90f5eff3440dcf38c901f11fba0c765eb5cb8b5ccd22898240debf",
+          "sidecar_sha256": "b0a18c52c845b98abea878340987b9a42e530c8b6e75e5c22467464e6c35c8e6",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\a955ae1064ba5bce54d9\\proof.json",
+          "proof_sha256": "c03323ffe1e0fa0ec4dc42fe33b1b8af861fbbf0c37420d4334d8f1ebda7d62f",
+          "export_manifest_sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\8021289b6f3cca17e4962d94.json",
+      "result_sha256_expected": "3854e55893c39324bd2d04eae4b0365f00a886edb91c596886e10b1e9d31c00b",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\584f1aa2d44cd08c70e6\\proof.json",
+      "proof_sha256_expected": "376397d243781adbf07d25dc6ed776b4dc8eabe98fa1bd1a762ada43c9f85fde",
+      "proof_identity": "584f1aa2d44cd08c70e65276609c3d21bd4999dfe14069398d087fbf9fcc2fe3",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b50-fp32-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "bde64fccc222a419f526a4fb772f86e928afeb5ca41cd178afda89e4098cb3ce",
+          "sidecar_sha256": "8a66dfb5c6cfa03f1ed68bb6b05a8cf939af762d7646492fda9bae8029b93c48",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\584f1aa2d44cd08c70e6\\proof.json",
+          "proof_sha256": "376397d243781adbf07d25dc6ed776b4dc8eabe98fa1bd1a762ada43c9f85fde",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b50-int8-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "5240faf1bf9f0a60600011fd997385151984e7705c51f4fe5d60bed2ed26a3ad",
+          "sidecar_sha256": "2327b82e18b9c8cd05e5ad0c15a1331c26ff75300ce5cb1be6204c9327943b1e",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\584f1aa2d44cd08c70e6\\proof.json",
+          "proof_sha256": "376397d243781adbf07d25dc6ed776b4dc8eabe98fa1bd1a762ada43c9f85fde",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\816d0c0c9926a9d6698e8903.json",
+      "result_sha256_expected": "6d9b6e20b78bd22453e058a36272c6838bc08fbdf1c56f5a29e28f82e5fd35e4",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\cfeed40e2402bd1057f8\\proof.json",
+      "proof_sha256_expected": "79b1d25000fecd6db82d92f1ea504031b045e3917ba0989fc49b61df274325b8",
+      "proof_identity": "cfeed40e2402bd1057f82e8b6952f0ac4a170daa0d09117c52dd7981f05d4bb9",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b10-fp32-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "bde64fccc222a419f526a4fb772f86e928afeb5ca41cd178afda89e4098cb3ce",
+          "sidecar_sha256": "a1e88a533c236ca95b14f41f62d20a95a7d968e1bdf4ead75a2e6b53d448fbd9",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\cfeed40e2402bd1057f8\\proof.json",
+          "proof_sha256": "79b1d25000fecd6db82d92f1ea504031b045e3917ba0989fc49b61df274325b8",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b10-int8-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "ac64d4c1b46bb9d3c93dc1a2f00b1b73965692a0bef747febb1b72b6579533e8",
+          "sidecar_sha256": "5e373a1a0b1f669be2e2b9324216c9c579d2d54121f2080e5707e5dabf1106b0",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\cfeed40e2402bd1057f8\\proof.json",
+          "proof_sha256": "79b1d25000fecd6db82d92f1ea504031b045e3917ba0989fc49b61df274325b8",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\c61bccc98a220877ae050b2b.json",
+      "result_sha256_expected": "0fe2a9a9133a84c300909d1f12cd4c9f5d5621c204e723580a14ee4fdf0b6f1d",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\23e6619e55042677f23a\\proof.json",
+      "proof_sha256_expected": "495e1208bb735ee665fce57474da5490340c0b76311dc6cb5b5f1a2330c5c586",
+      "proof_identity": "23e6619e55042677f23a578ece436965ec3c04ef9eda74a3c1ec33c186249ad7",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b20-fp32-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "bde64fccc222a419f526a4fb772f86e928afeb5ca41cd178afda89e4098cb3ce",
+          "sidecar_sha256": "ad1e14cd4c8dd39b93e692808aab43d9fc1f07c93989a1ea312bbb6fa2daf645",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\23e6619e55042677f23a\\proof.json",
+          "proof_sha256": "495e1208bb735ee665fce57474da5490340c0b76311dc6cb5b5f1a2330c5c586",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l64-b20-int8-operating-grid-x1b00d91b1dc4affd7ee3",
+          "sha256": "ada3c9bf68fd7693e7f75c9d7679ff859aab4ff89c77a401142049e8af1cfeb0",
+          "sidecar_sha256": "dd1b84e8a4c694391078685663a495c154317df24a1cfde19a8bdd46ba275156",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\23e6619e55042677f23a\\proof.json",
+          "proof_sha256": "495e1208bb735ee665fce57474da5490340c0b76311dc6cb5b5f1a2330c5c586",
+          "export_manifest_sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529"
+        }
+      }
+    },
+    {
+      "result_path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\quality\\a-scores\\d693e9e10db648fe9158a101.json",
+      "result_sha256_expected": "770a5be51fd0eb8dd96e0c4dff63982fe6cccca66fe53b027fbade162223060a",
+      "proof_path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\046a497bac2adb36881c\\proof.json",
+      "proof_sha256_expected": "d2cc2496b5812370780d442b86baa987aa1e74f8606d590c99921f02a45687aa",
+      "proof_identity": "046a497bac2adb36881c074b96d8e5208361fc74fcdf8783d77f02dfd0c8be4f",
+      "status": "complete",
+      "protected_source_count": 16460,
+      "run_expected_pins": {
+        "fp32": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b10-fp32-operating-grid-x831425e930e676481ce4",
+          "sha256": "a37222526f74afe0f376b4223b745c2487bbca96bd8ca298f8614fc483bfc411",
+          "sidecar_sha256": "c992f4894b0105c428992e8c79ba99bce171165e2e8184fd4dbe5241a4351359",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\046a497bac2adb36881c\\proof.json",
+          "proof_sha256": "d2cc2496b5812370780d442b86baa987aa1e74f8606d590c99921f02a45687aa",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        },
+        "int8": {
+          "system": "L7-distilled-s3-original-hybrid-aug-onnx-l32-b10-int8-operating-grid-x831425e930e676481ce4",
+          "sha256": "4c63728d4ce044df1aecd13505d354d1359457ea03020c65e9b11dacd9fae0cb",
+          "sidecar_sha256": "a94fff2ff44c3c8992237600ec7015e1db74ed4fc66e149fe372bd61c38bffce",
+          "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\046a497bac2adb36881c\\proof.json",
+          "proof_sha256": "d2cc2496b5812370780d442b86baa987aa1e74f8606d590c99921f02a45687aa",
+          "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+        }
+      }
+    }
+  ],
+  "recovery_cache": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\quantization-cache\\a3c9c66ebeee4b551fcc",
+    "expected_contract": {
+      "trace": "9f9387cdc3c436e2c95847dbbc31f5dcf600b98e9d9944a537d067541d4e175c",
+      "pairs": "fd9f24d8bff6ee479819edb9892c57819463c866b11d50cfcd5b7beabbecafda",
+      "fp32": "f4e435f980cf47f1d458210ffd0d4c0ed6dd8eca64a8aea8faaf346011b168fe",
+      "int8": "74f6bae833a9ba420307d90743cd15b6618c1a98e74e3c25a45e524b56f67143",
+      "max_length": 32,
+      "threads": 2
+    },
+    "expected_identity": "a3c9c66ebeee4b551fcca74d506c1c1b7549494892a59578e4acf198571bc4a1",
+    "gate_inputs_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\inputs.json",
+    "gate_inputs_sha256": "6693a6bfb4e11a94ee05c65223f04d5a86e402bd6f322b6c557b3d49e74bac5e",
+    "expected_gate_inputs_contract": {
+      "trace_identity": "9f9387cdc3c436e2c95847dbbc31f5dcf600b98e9d9944a537d067541d4e175c",
+      "trace_manifest_sha256": "43c45e7bb4e6678ca3dc93f1d0da9509ccfd2f941cb32176225ea08faabca1a5",
+      "pairs_sha256": "fd9f24d8bff6ee479819edb9892c57819463c866b11d50cfcd5b7beabbecafda",
+      "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c"
+    },
+    "original_private_trace_and_pairs_raw_hashes_match": true,
+    "original_private_export_manifests_byte_identical": true,
+    "n_queries": 4068,
+    "pairs_per_query": 50,
+    "existing_cache_json_count": 5866,
+    "tracked_shard_count": 5865,
+    "empty_metadata_count": 1,
+    "previous_full_raw_file_hash_inventory_count": 11733,
+    "previous_full_before_after_raw_hash_maps_equal": true,
+    "previous_all_tracked_shard_checksums_match": true,
+    "inventory_sha256": "7e59d8b0a967ce3820cd7cd603760b379cb263f2b71db651cfa0c9798344a70d",
+    "inventory_format": "sha256 of UTF-8 compact sorted-key JSON list, sorted by relative POSIX path, each row exactly path+sha256",
+    "inventory_digest_provenance": "Reconstructed after the earlier complete raw before/after hash check from freshly read unchanged cache.json bytes plus the already-verified tracked-shard checksums and preserved failure files. NPY contents were not all rehashed a second time for this digest.",
+    "cache_names_count_rechecked": 11733,
+    "unregistered_npy_count": 1,
+    "unregistered_npy_trusted_or_promoted": false
+  },
+  "preserved_failure_evidence": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\refusal-evidence\\B-ltr-k50-l32-attempt-002\\evidence.json",
+    "sha256": "e4e5f368b187b6b7647b4af85bc99ad6f738a5c9fd25a05f377cec66d78c639c",
+    "investigation_path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\refusal-B-ltr-k50-l32-attempt-002.json",
+    "investigation_sha256_expected": "724e54a1d7c83dd3e89db21350d181e477cc82efbcd7a44995f42c628be050f0",
+    "files": [
+      {
+        "origin": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\quantization-cache\\a3c9c66ebeee4b551fcc\\83587-int8\\cache.json",
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\refusal-evidence\\B-ltr-k50-l32-attempt-002\\cache.json",
+        "sha256": "4813c33d0888fbc54409df4135b45f92699db0c1ce6f286f728c1c3eb75f35ee",
+        "bytes": 141
+      },
+      {
+        "origin": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\quantization-cache\\a3c9c66ebeee4b551fcc\\83587-int8\\cache.json.part",
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\refusal-evidence\\B-ltr-k50-l32-attempt-002\\cache.json.part",
+        "sha256": "6cd305f8ff9a8a1882f77210d38b2964a960971cb63a30b3ad97441337e34ffc",
+        "bytes": 233
+      },
+      {
+        "origin": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr-k50\\prefix-gate-inputs\\7127ab5fe3a50c9effa5\\quantization-cache\\a3c9c66ebeee4b551fcc\\83587-int8\\00000000.npy",
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\quality\\refusal-evidence\\B-ltr-k50-l32-attempt-002\\00000000.npy",
+        "sha256": "78361db2265daebb19db30afd7a1978fdcb7ec124f877a58a8c1abdf02603819",
+        "bytes": 528
+      }
+    ],
+    "all_origin_and_copy_hashes_match_original": true
+  },
+  "validation_limits": [
+    "No ONNX graph/model-weight loading or inference performed; declared graph hashes bind the expected cache contract but actual model assets remain subject to frozen core export validation.",
+    "No tensor or NPY header/dtype/shape/finite-value validation performed in this audit; tracked shard byte checksums passed, and frozen cached_scores remains the authoritative array validator at execution.",
+    "No candidate Parquet or qrels decoded; current A run bytes/sidecars were hashed without relevance evaluation.",
+    "No cache, .part, unregistered NPY, original dispatcher progress, frozen source, policy or model asset was modified.",
+    "No new recovery, ANN/index, timing, CUDA, test-label read or metadata-only cache-creation call performed."
+  ],
+  "recovery_proposal": {
+    "first_child": "Exact original attempt002 argv/wrapper with only new attempt003 log/journal destination outside cache",
+    "native_cap_gib": 4,
+    "cpus": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "numeric_threads": 2,
+    "cuda_visible_devices": "",
+    "batching_cap_margins_bootstrap_precision": "Unchanged from original quality plan",
+    "first_worker_admission_free_gib": 5,
+    "launch_requires": "Root grant after post-restart CPU suite/Ruff and fresh resource checks",
+    "stop_on": "Any renewed access/cache/source/method refusal or other non-clean exit; no further operational-error retry",
+    "after_quality": "Notify root before finalizing NEW inputs-frozen.json; replan all36 timing calls against that exact new manifest, with separate root resource coordination"
+  }
+}

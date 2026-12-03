@@ -1,0 +1,793 @@
+{
+  "kind": "esci ladder",
+  "split": "dev",
+  "protocol": "A",
+  "generated_utc": "2026-11-17T15:45:44Z",
+  "git_head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "provenance": "agent-run (2026-10-28): src/esci_search/commands/ladder.py",
+  "gain_table": "linear_corrected",
+  "n_queries": 4068,
+  "n_clusters": 4068,
+  "n_judgments": 82360,
+  "bootstrap": {
+    "B": 10000,
+    "seed": 0,
+    "clusters": "query_norm (normalized query)",
+    "one_sample": "stats.cluster_bootstrap_mean, 95% percentile CI (descriptive)",
+    "paired": "stats.cluster_paired_bootstrap, 95% CI (shift and studentized hull), two-sided p for no difference"
+  },
+  "references": {
+    "L0": null,
+    "L1": null,
+    "best_L3": null,
+    "L4": null
+  },
+  "representatives": {
+    "L5-train-B": "L5-train-b-ltr-ce343cba2671764dda2b-s3"
+  },
+  "key_systems": [
+    "L5-train-b-ltr-ce343cba2671764dda2b-s3"
+  ],
+  "systems": {
+    "L5-train-b-ltr-ce343cba2671764dda2b-s1": {
+      "rung": "L5-train-B",
+      "group": "L5-train-b-ltr-ce343cba2671764dda2b-s*",
+      "seed": 1,
+      "sha256": "cd597e795d5528982e08600285f1271c0f6eac3a927e0c0c545e7cdf558443a9",
+      "sidecar_sha256": "cd597e795d5528982e08600285f1271c0f6eac3a927e0c0c545e7cdf558443a9",
+      "synthetic": false,
+      "created_utc": "2026-11-17T15:42:04Z",
+      "description": null,
+      "dev_configs": {
+        "n": null,
+        "source": "not recorded (sidecar has no n_dev_configs)"
+      },
+      "metrics": {
+        "ndcg": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.8251429649541062,
+          "ci_low": 0.8201238559201813,
+          "ci_high": 0.8300094630951437,
+          "se": 0.0025088553590945995,
+          "n_clusters": 4068
+        },
+        "ndcg@10": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.698140293069922,
+          "ci_low": 0.6912448147287983,
+          "ci_high": 0.7048853216159569,
+          "se": 0.003466808164025431,
+          "n_clusters": 4068
+        },
+        "irrelevant@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.2857125632455888,
+          "ci_low": 0.27204887164354746,
+          "ci_high": 0.29962890740790094,
+          "se": 0.007094901927525149,
+          "n_clusters": 4068
+        },
+        "exact_p@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.5716372747622748,
+          "ci_low": 0.5619444918328353,
+          "ci_high": 0.5811765193948546,
+          "se": 0.004936495429202366,
+          "n_clusters": 4068
+        }
+      },
+      "gain_tables": {
+        "ndcg": {
+          "linear_corrected": 0.8251429649541062,
+          "linear_swapped": 0.8047483162466128,
+          "exp_corrected": 0.8183171298261654,
+          "exp_swapped": 0.8027421124048281
+        },
+        "ndcg@10": {
+          "linear_corrected": 0.6981402930699219,
+          "linear_swapped": 0.6769084731572758,
+          "exp_corrected": 0.6907480860177662,
+          "exp_swapped": 0.6749275214406134
+        },
+        "gap_linear": {
+          "n": 4068,
+          "n_excluded": 0,
+          "diff": 0.02039464870749324,
+          "ci_low": 0.018962946787600406,
+          "ci_high": 0.02186192873314649,
+          "p_value": 0.00019998000199980003,
+          "se": 0.0007281534127755914,
+          "sd_d": 0.04705757254964291,
+          "skewness": 1.8410016954266217,
+          "mean_a": 0.8251429649541062,
+          "mean_b": 0.804748316246613,
+          "n_clusters": 4068
+        },
+        "gap_exp": 0.015575017421337378,
+        "gap_linear@10": 0.02123181991264611
+      }
+    },
+    "L5-train-b-ltr-ce343cba2671764dda2b-s2": {
+      "rung": "L5-train-B",
+      "group": "L5-train-b-ltr-ce343cba2671764dda2b-s*",
+      "seed": 2,
+      "sha256": "0b01520fa4d87c06ecd3217c6c2807b9f48d422a4b0b48c772949b05fe1a388b",
+      "sidecar_sha256": "0b01520fa4d87c06ecd3217c6c2807b9f48d422a4b0b48c772949b05fe1a388b",
+      "synthetic": false,
+      "created_utc": "2026-11-17T15:42:04Z",
+      "description": null,
+      "dev_configs": {
+        "n": null,
+        "source": "not recorded (sidecar has no n_dev_configs)"
+      },
+      "metrics": {
+        "ndcg": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.825611929829031,
+          "ci_low": 0.8205968341052634,
+          "ci_high": 0.8305582467890803,
+          "se": 0.00251302630281222,
+          "n_clusters": 4068
+        },
+        "ndcg@10": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.6985453505024699,
+          "ci_low": 0.6915025509692647,
+          "ci_high": 0.7053876606835898,
+          "se": 0.0034930362385565588,
+          "n_clusters": 4068
+        },
+        "irrelevant@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.28502938733395955,
+          "ci_low": 0.2712636598113184,
+          "ci_high": 0.29902463289400977,
+          "se": 0.007079731307613468,
+          "n_clusters": 4068
+        },
+        "exact_p@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.5727571860361315,
+          "ci_low": 0.5630851381774363,
+          "ci_high": 0.5822606100462617,
+          "se": 0.00494770762556955,
+          "n_clusters": 4068
+        }
+      },
+      "gain_tables": {
+        "ndcg": {
+          "linear_corrected": 0.825611929829031,
+          "linear_swapped": 0.8053666780816191,
+          "exp_corrected": 0.8188391843741494,
+          "exp_swapped": 0.803381167145049
+        },
+        "ndcg@10": {
+          "linear_corrected": 0.6985453505024699,
+          "linear_swapped": 0.6774288323421583,
+          "exp_corrected": 0.6911959684123823,
+          "exp_swapped": 0.6754666199869892
+        },
+        "gap_linear": {
+          "n": 4068,
+          "n_excluded": 0,
+          "diff": 0.020245251747411857,
+          "ci_low": 0.018816949607516814,
+          "ci_high": 0.021707257895805483,
+          "p_value": 0.00019998000199980003,
+          "se": 0.0007251954143322032,
+          "sd_d": 0.04688853072395308,
+          "skewness": 1.8765818671119106,
+          "mean_a": 0.825611929829031,
+          "mean_b": 0.8053666780816191,
+          "n_clusters": 4068
+        },
+        "gap_exp": 0.01545801722910034,
+        "gap_linear@10": 0.02111651816031157
+      }
+    },
+    "L5-train-b-ltr-ce343cba2671764dda2b-s3": {
+      "rung": "L5-train-B",
+      "group": "L5-train-b-ltr-ce343cba2671764dda2b-s*",
+      "seed": 3,
+      "sha256": "0081d1d487a848aafce7beef676086cfb6de10500c69dd76bb639910379f0f9e",
+      "sidecar_sha256": "0081d1d487a848aafce7beef676086cfb6de10500c69dd76bb639910379f0f9e",
+      "synthetic": false,
+      "created_utc": "2026-11-17T15:42:04Z",
+      "description": null,
+      "dev_configs": {
+        "n": null,
+        "source": "not recorded (sidecar has no n_dev_configs)"
+      },
+      "metrics": {
+        "ndcg": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.8253456583636639,
+          "ci_low": 0.8203183944498045,
+          "ci_high": 0.8302558081732726,
+          "se": 0.0025224174246218766,
+          "n_clusters": 4068
+        },
+        "ndcg@10": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.6980477144927447,
+          "ci_low": 0.6910493923979293,
+          "ci_high": 0.7048529525403564,
+          "se": 0.0034841132783552187,
+          "n_clusters": 4068
+        },
+        "irrelevant@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.281994498834309,
+          "ci_low": 0.26833287813933415,
+          "ci_high": 0.2958596459052564,
+          "se": 0.00705547111985734,
+          "n_clusters": 4068
+        },
+        "exact_p@4": {
+          "n": 4068,
+          "n_excluded": 0,
+          "mean": 0.5717588202931123,
+          "ci_low": 0.5620614496259777,
+          "ci_high": 0.5812653256784663,
+          "se": 0.004950459586838393,
+          "n_clusters": 4068
+        }
+      },
+      "gain_tables": {
+        "ndcg": {
+          "linear_corrected": 0.8253456583636639,
+          "linear_swapped": 0.804979145432271,
+          "exp_corrected": 0.8185322440138886,
+          "exp_swapped": 0.8029747547684049
+        },
+        "ndcg@10": {
+          "linear_corrected": 0.6980477144927448,
+          "linear_swapped": 0.6767778248530673,
+          "exp_corrected": 0.69065080316474,
+          "exp_swapped": 0.6747991688377626
+        },
+        "gap_linear": {
+          "n": 4068,
+          "n_excluded": 0,
+          "diff": 0.020366512931392845,
+          "ci_low": 0.01893384173102582,
+          "ci_high": 0.021830437877045666,
+          "p_value": 0.00019998000199980003,
+          "se": 0.0007262038363206113,
+          "sd_d": 0.046925665750121484,
+          "skewness": 1.8842019002002561,
+          "mean_a": 0.8253456583636639,
+          "mean_b": 0.804979145432271,
+          "n_clusters": 4068
+        },
+        "gap_exp": 0.015557489245483724,
+        "gap_linear@10": 0.021269889639677575
+      }
+    }
+  },
+  "seed_groups": {
+    "L5-train-b-ltr-ce343cba2671764dda2b-s*": {
+      "rung": "L5-train-B",
+      "seeds": {
+        "1": "L5-train-b-ltr-ce343cba2671764dda2b-s1",
+        "2": "L5-train-b-ltr-ce343cba2671764dda2b-s2",
+        "3": "L5-train-b-ltr-ce343cba2671764dda2b-s3"
+      },
+      "median_dev_seed": {
+        "seed": 3,
+        "system": "L5-train-b-ltr-ce343cba2671764dda2b-s3",
+        "rule": "the seed whose dev full-list nDCG (linear_corrected, tie-aware, all dev queries, unrounded) is the median of its group; an exact tie goes to the lower seed number; with an even number of seeds, the lower of the two middle values"
+      },
+      "recipe_consistent": true,
+      "recipe_issues": [],
+      "metrics": {
+        "ndcg": {
+          "values": {
+            "1": 0.8251429649541062,
+            "2": 0.825611929829031,
+            "3": 0.8253456583636639
+          },
+          "k": 3,
+          "mean": 0.8253668510489337,
+          "sd": 0.0002351996192811697,
+          "se": 0.00013579256350528083,
+          "min": 0.8251429649541062,
+          "max": 0.825611929829031,
+          "sign_consistent": true,
+          "claim": true
+        },
+        "ndcg@10": {
+          "values": {
+            "1": 0.698140293069922,
+            "2": 0.6985453505024699,
+            "3": 0.6980477144927447
+          },
+          "k": 3,
+          "mean": 0.698244452688379,
+          "sd": 0.0002646645407522806,
+          "se": 0.0001528041438482779,
+          "min": 0.6980477144927447,
+          "max": 0.6985453505024699,
+          "sign_consistent": true,
+          "claim": true
+        },
+        "irrelevant@4": {
+          "values": {
+            "1": 0.2857125632455888,
+            "2": 0.28502938733395955,
+            "3": 0.281994498834309
+          },
+          "k": 3,
+          "mean": 0.28424548313795245,
+          "sd": 0.0019791109324629893,
+          "se": 0.001142640229613638,
+          "min": 0.281994498834309,
+          "max": 0.2857125632455888,
+          "sign_consistent": true,
+          "claim": true
+        },
+        "exact_p@4": {
+          "values": {
+            "1": 0.5716372747622748,
+            "2": 0.5727571860361315,
+            "3": 0.5717588202931123
+          },
+          "k": 3,
+          "mean": 0.5720510936971729,
+          "sd": 0.0006145064054740825,
+          "se": 0.00035478543861921087,
+          "min": 0.5716372747622748,
+          "max": 0.5727571860361315,
+          "sign_consistent": true,
+          "claim": true
+        }
+      },
+      "effects_vs_references": {},
+      "effects_vs_groups_seed_matched": {},
+      "role": null
+    }
+  },
+  "paired": {},
+  "gain_table_ablation": {
+    "question": "how big is the S/C swap compared with the method deltas (plan 2.6, 10)",
+    "gap_linear_range": [
+      0.020245251747411857,
+      0.02039464870749324
+    ],
+    "rank_inversions": {
+      "linear": [],
+      "exp": []
+    },
+    "rank_inversions_key_systems": {
+      "linear": [],
+      "exp": []
+    },
+    "key_system_deltas": []
+  },
+  "slices": {
+    "definitions": {
+      "negation": "text.query_slices: negations(query) finds a negated content word",
+      "number_unit": "a number with a unit, a dimension, a price, a size or an age",
+      "long": "n_tokens(query) >= 6 (dev 90th percentile)",
+      "hard": "negation or number_unit or long (plan 2.1 hard-segment trigger)",
+      "not_hard": "complement of hard",
+      "source:*": "the ESCI query source tag (shopping_queries_dataset_sources)"
+    },
+    "sizes": {
+      "negation": 320,
+      "number_unit": 393,
+      "long": 577,
+      "hard": 1006,
+      "not_hard": 3062,
+      "source:behavioral": 104,
+      "source:negations": 334,
+      "source:nlqec": 14,
+      "source:other": 3266,
+      "source:parse_pattern": 350
+    },
+    "systems": {
+      "L5-train-b-ltr-ce343cba2671764dda2b-s3": {
+        "negation": {
+          "ndcg": {
+            "n": 320,
+            "n_excluded": 0,
+            "mean": 0.8006819055180852,
+            "ci_low": 0.781997316678236,
+            "ci_high": 0.8184633430952825,
+            "se": 0.009301699265104081,
+            "n_clusters": 320
+          },
+          "ndcg@10": {
+            "n": 320,
+            "n_excluded": 0,
+            "mean": 0.6322601982354181,
+            "ci_low": 0.6051777817581242,
+            "ci_high": 0.659177827298242,
+            "se": 0.013670927594873388,
+            "n_clusters": 320
+          },
+          "irrelevant@4": {
+            "n": 320,
+            "n_excluded": 0,
+            "mean": 0.45390625,
+            "ci_low": 0.39921875,
+            "ci_high": 0.5078125,
+            "se": 0.02765571712201685,
+            "n_clusters": 320
+          },
+          "exact_p@4": {
+            "n": 320,
+            "n_excluded": 0,
+            "mean": 0.5594401041666666,
+            "ci_low": 0.5242854817708333,
+            "ci_high": 0.594140625,
+            "se": 0.017838751730417282,
+            "n_clusters": 320
+          }
+        },
+        "number_unit": {
+          "ndcg": {
+            "n": 393,
+            "n_excluded": 0,
+            "mean": 0.8349410205708999,
+            "ci_low": 0.8190814368415084,
+            "ci_high": 0.8502015044698303,
+            "se": 0.008014931819619278,
+            "n_clusters": 393
+          },
+          "ndcg@10": {
+            "n": 393,
+            "n_excluded": 0,
+            "mean": 0.7219577619615791,
+            "ci_low": 0.6989592670831507,
+            "ci_high": 0.7438390276865934,
+            "se": 0.011480081121121592,
+            "n_clusters": 393
+          },
+          "irrelevant@4": {
+            "n": 393,
+            "n_excluded": 0,
+            "mean": 0.20737913486005088,
+            "ci_low": 0.16793893129770993,
+            "ci_high": 0.24809160305343514,
+            "se": 0.0204928509496499,
+            "n_clusters": 393
+          },
+          "exact_p@4": {
+            "n": 393,
+            "n_excluded": 0,
+            "mean": 0.5784714649218466,
+            "ci_low": 0.5459083060705198,
+            "ci_high": 0.6106862656003877,
+            "se": 0.016364837123187388,
+            "n_clusters": 393
+          }
+        },
+        "long": {
+          "ndcg": {
+            "n": 577,
+            "n_excluded": 0,
+            "mean": 0.8159446650260571,
+            "ci_low": 0.8021517013366449,
+            "ci_high": 0.8292902642329568,
+            "se": 0.006907286706329498,
+            "n_clusters": 577
+          },
+          "ndcg@10": {
+            "n": 577,
+            "n_excluded": 0,
+            "mean": 0.6886400927165889,
+            "ci_low": 0.6696329359404457,
+            "ci_high": 0.70709640239523,
+            "se": 0.009571828464554807,
+            "n_clusters": 577
+          },
+          "irrelevant@4": {
+            "n": 577,
+            "n_excluded": 0,
+            "mean": 0.27175043327556325,
+            "ci_low": 0.23604852686308492,
+            "ci_high": 0.30831889081455804,
+            "se": 0.018439216364680964,
+            "n_clusters": 577
+          },
+          "exact_p@4": {
+            "n": 577,
+            "n_excluded": 0,
+            "mean": 0.5440323829838561,
+            "ci_low": 0.5177852516489865,
+            "ci_high": 0.5700647651741673,
+            "se": 0.013306299775074987,
+            "n_clusters": 577
+          }
+        },
+        "hard": {
+          "ndcg": {
+            "n": 1006,
+            "n_excluded": 0,
+            "mean": 0.8228001981559309,
+            "ci_low": 0.812565349406783,
+            "ci_high": 0.832831496418273,
+            "se": 0.0051309871748181895,
+            "n_clusters": 1006
+          },
+          "ndcg@10": {
+            "n": 1006,
+            "n_excluded": 0,
+            "mean": 0.6940720288930347,
+            "ci_low": 0.6794138667998083,
+            "ci_high": 0.708729528763514,
+            "se": 0.007324077868632558,
+            "n_clusters": 1006
+          },
+          "irrelevant@4": {
+            "n": 1006,
+            "n_excluded": 0,
+            "mean": 0.28682902584493036,
+            "ci_low": 0.2596421471172962,
+            "ci_high": 0.3150571570576541,
+            "se": 0.014201340408837268,
+            "n_clusters": 1006
+          },
+          "exact_p@4": {
+            "n": 1006,
+            "n_excluded": 0,
+            "mean": 0.5679424824678304,
+            "ci_low": 0.5479446387153271,
+            "ci_high": 0.5873387502366751,
+            "se": 0.01009938337174365,
+            "n_clusters": 1006
+          }
+        },
+        "not_hard": {
+          "ndcg": {
+            "n": 3062,
+            "n_excluded": 0,
+            "mean": 0.8261819526056559,
+            "ci_low": 0.820542626096397,
+            "ci_high": 0.8318181308640302,
+            "se": 0.002857221902839822,
+            "n_clusters": 3062
+          },
+          "ndcg@10": {
+            "n": 3062,
+            "n_excluded": 0,
+            "mean": 0.6993538998987894,
+            "ci_low": 0.6917136465803595,
+            "ci_high": 0.7070655014563234,
+            "se": 0.003916971597200138,
+            "n_clusters": 3062
+          },
+          "irrelevant@4": {
+            "n": 3062,
+            "n_excluded": 0,
+            "mean": 0.28040614672043407,
+            "ci_low": 0.2647573927384473,
+            "ci_high": 0.2964871799631689,
+            "se": 0.008109480652094854,
+            "n_clusters": 3062
+          },
+          "exact_p@4": {
+            "n": 3062,
+            "n_excluded": 0,
+            "mean": 0.573012653033881,
+            "ci_low": 0.5619923313394186,
+            "ci_high": 0.5841896045353242,
+            "se": 0.005688756519188979,
+            "n_clusters": 3062
+          }
+        },
+        "source:behavioral": {
+          "ndcg": {
+            "n": 104,
+            "n_excluded": 0,
+            "mean": 0.8508990775525022,
+            "ci_low": 0.8280238683546127,
+            "ci_high": 0.8724365171772203,
+            "se": 0.011365179638534612,
+            "n_clusters": 104
+          },
+          "ndcg@10": {
+            "n": 104,
+            "n_excluded": 0,
+            "mean": 0.6807146665714925,
+            "ci_low": 0.6415360765713712,
+            "ci_high": 0.7183675188180637,
+            "se": 0.019662964396950255,
+            "n_clusters": 104
+          },
+          "irrelevant@4": {
+            "n": 104,
+            "n_excluded": 0,
+            "mean": 0.27669251038816256,
+            "ci_low": 0.1923076923076923,
+            "ci_high": 0.3653846153846154,
+            "se": 0.04385411318805274,
+            "n_clusters": 104
+          },
+          "exact_p@4": {
+            "n": 104,
+            "n_excluded": 0,
+            "mean": 0.6595619658119657,
+            "ci_low": 0.6050487446581196,
+            "ci_high": 0.7119097222222223,
+            "se": 0.02759421580541317,
+            "n_clusters": 104
+          }
+        },
+        "source:negations": {
+          "ndcg": {
+            "n": 334,
+            "n_excluded": 0,
+            "mean": 0.785545317714068,
+            "ci_low": 0.7663621348347401,
+            "ci_high": 0.8039441295870481,
+            "se": 0.009572213540994662,
+            "n_clusters": 334
+          },
+          "ndcg@10": {
+            "n": 334,
+            "n_excluded": 0,
+            "mean": 0.6106872615567158,
+            "ci_low": 0.5823898245650911,
+            "ci_high": 0.6375989799946057,
+            "se": 0.01397296204772104,
+            "n_clusters": 334
+          },
+          "irrelevant@4": {
+            "n": 334,
+            "n_excluded": 0,
+            "mean": 0.5023096663815226,
+            "ci_low": 0.4495300470487596,
+            "ci_high": 0.5569487810094097,
+            "se": 0.02744979066697442,
+            "n_clusters": 334
+          },
+          "exact_p@4": {
+            "n": 334,
+            "n_excluded": 0,
+            "mean": 0.5314326703735386,
+            "ci_low": 0.4961861990305104,
+            "ci_high": 0.5655157319289992,
+            "se": 0.017808888679757138,
+            "n_clusters": 334
+          }
+        },
+        "source:nlqec": {
+          "ndcg": {
+            "n": 14,
+            "n_excluded": 0,
+            "mean": 0.5968900905483977,
+            "ci_low": 0.4863628877773183,
+            "ci_high": 0.7077244931844356,
+            "se": 0.056626385582068194,
+            "n_clusters": 14
+          },
+          "ndcg@10": {
+            "n": 14,
+            "n_excluded": 0,
+            "mean": 0.43742892030190017,
+            "ci_low": 0.30476895909362456,
+            "ci_high": 0.5628720931667889,
+            "se": 0.06587222066453996,
+            "n_clusters": 14
+          },
+          "irrelevant@4": {
+            "n": 14,
+            "n_excluded": 0,
+            "mean": 0.7142857142857143,
+            "ci_low": 0.49999999999999994,
+            "ci_high": 0.9285714285714285,
+            "se": 0.12016956192471387,
+            "n_clusters": 14
+          },
+          "exact_p@4": {
+            "n": 14,
+            "n_excluded": 0,
+            "mean": 0.32142857142857145,
+            "ci_low": 0.16071428571428567,
+            "ci_high": 0.5,
+            "se": 0.08602542848175918,
+            "n_clusters": 14
+          }
+        },
+        "source:other": {
+          "ndcg": {
+            "n": 3266,
+            "n_excluded": 0,
+            "mean": 0.8270223612460044,
+            "ci_low": 0.8215417489041318,
+            "ci_high": 0.8325533942079092,
+            "se": 0.002813387055147306,
+            "n_clusters": 3266
+          },
+          "ndcg@10": {
+            "n": 3266,
+            "n_excluded": 0,
+            "mean": 0.7108504753323271,
+            "ci_low": 0.703576278031454,
+            "ci_high": 0.7180939787467209,
+            "se": 0.003716031748995073,
+            "n_clusters": 3266
+          },
+          "irrelevant@4": {
+            "n": 3266,
+            "n_excluded": 0,
+            "mean": 0.2634681947296767,
+            "ci_low": 0.24869692756212966,
+            "ci_high": 0.2787303713585863,
+            "se": 0.007679443551173578,
+            "n_clusters": 3266
+          },
+          "exact_p@4": {
+            "n": 3266,
+            "n_excluded": 0,
+            "mean": 0.563501814024242,
+            "ci_low": 0.5528469891699951,
+            "ci_high": 0.5746371310656752,
+            "se": 0.005527165261896713,
+            "n_clusters": 3266
+          }
+        },
+        "source:parse_pattern": {
+          "ndcg": {
+            "n": 350,
+            "n_excluded": 0,
+            "mean": 0.8492257284122791,
+            "ci_low": 0.8358292742612218,
+            "ci_high": 0.8619727867652777,
+            "se": 0.006640186174892204,
+            "n_clusters": 350
+          },
+          "ndcg@10": {
+            "n": 350,
+            "n_excluded": 0,
+            "mean": 0.67752164158143,
+            "ci_low": 0.6540334973254411,
+            "ci_high": 0.7005224585187119,
+            "se": 0.011937977585245639,
+            "n_clusters": 350
+          },
+          "irrelevant@4": {
+            "n": 350,
+            "n_excluded": 0,
+            "mean": 0.22891156462585036,
+            "ci_low": 0.18605442176870748,
+            "ci_high": 0.2727200680272109,
+            "se": 0.022282181601206184,
+            "n_clusters": 350
+          },
+          "exact_p@4": {
+            "n": 350,
+            "n_excluded": 0,
+            "mean": 0.6712142857142858,
+            "ci_low": 0.6397392857142857,
+            "ci_high": 0.7025,
+            "se": 0.015994283776114886,
+            "n_clusters": 350
+          }
+        }
+      }
+    },
+    "paired_vs_L1": null
+  },
+  "negation_violation": {
+    "skipped": "--no-negation"
+  },
+  "warnings": [],
+  "cache": {
+    "new_results": 4
+  },
+  "timing_seconds": 4.3
+}

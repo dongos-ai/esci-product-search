@@ -1,0 +1,58 @@
+[project]
+name = "esci-search"
+version = "0.1.0"
+description = "Hard-query product search on Amazon ESCI: hybrid retrieval, LambdaMART and a distilled CPU reranker, with a corrected, sealed evaluation."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "pyarrow",
+    "polars",
+]
+
+[project.optional-dependencies]
+# Retrieval and ranking.
+ir = ["bm25s>=0.3.15", "PyStemmer", "faiss-cpu>=1.15", "lightgbm"]
+# trec_eval cross-check for the hand-written evaluator.
+eval = ["pytrec-eval-terrier>=0.5.11"]
+# Training and zero-shot scoring. PyPI torch is CPU-only on Windows, so Windows pulls the CUDA 13.0
+# build from the PyTorch index below (DONG's RTX 5070 Ti is sm_120); Linux keeps PyPI's CUDA build.
+ml = ["torch>=2.7", "transformers>=5,<6", "sentence-transformers>=6.2,<7"]
+# CPU serving. No optimum: PyPI metadata (checked 2026-10-28) shows its onnx extra
+# pinning transformers<4.58, which conflicts with transformers 5.
+serve = ["onnx", "onnxruntime", "tokenizers", "fastapi", "uvicorn"]
+reports = [
+    "matplotlib>=3.10,<4",
+]
+
+[project.scripts]
+esci = "esci_search.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'win32'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/esci_search"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "data: needs the downloaded ESCI files; skipped when they are missing",
+    "gpu: needs CUDA; skipped when it is unavailable",
+]
+
+[tool.ruff]
+line-length = 100

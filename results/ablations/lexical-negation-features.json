@@ -1,0 +1,155 @@
+{
+  "metric": "ndcg",
+  "n_queries_common": 4068,
+  "n_excluded": 0,
+  "n_training_seeds": 3,
+  "paired_query_comparisons_by_seed": {
+    "1": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.004741244430104543,
+      "ci_low": 0.0033696702059422805,
+      "ci_high": 0.006154467410594023,
+      "p_value": 0.00019998000199980003,
+      "se": 0.0007058894387241482,
+      "sd_d": 0.04491367695549729,
+      "skewness": 2.0595963709996434,
+      "mean_a": 0.8421316824227063,
+      "mean_b": 0.8373904379926016,
+      "n_clusters": 4068
+    },
+    "2": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.005296668006535347,
+      "ci_low": 0.0039395099968471455,
+      "ci_high": 0.006694705256548938,
+      "p_value": 0.00019998000199980003,
+      "se": 0.0006918585039452333,
+      "sd_d": 0.04365135369253435,
+      "skewness": 2.6657572843595037,
+      "mean_a": 0.8423848801862589,
+      "mean_b": 0.8370882121797236,
+      "n_clusters": 4068
+    },
+    "3": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.004409632512888455,
+      "ci_low": 0.003056813038564912,
+      "ci_high": 0.005796214614237114,
+      "p_value": 0.00019998000199980003,
+      "se": 0.0006950634692803589,
+      "sd_d": 0.04423761962475282,
+      "skewness": 1.8899410358822302,
+      "mean_a": 0.8417059165409154,
+      "mean_b": 0.837296284028027,
+      "n_clusters": 4068
+    }
+  },
+  "seed_summary": {
+    "values": {
+      "1": 0.004741244430104543,
+      "2": 0.005296668006535347,
+      "3": 0.004409632512888455
+    },
+    "k": 3,
+    "mean": 0.004815848316509448,
+    "sd": 0.0004481989476196741,
+    "se": 0.00025876778305872585,
+    "min": 0.004409632512888455,
+    "max": 0.005296668006535347,
+    "sign_consistent": true,
+    "claim": true
+  },
+  "procedure_effect_supported_by_seed_rule": true,
+  "seed_rule": "all three effect signs agree and absolute mean exceeds two training-seed SEs; exploratory dev criterion",
+  "conditional_query_interval_for_three_fit_mean": {
+    "n": 4068,
+    "n_excluded": 0,
+    "mean": 0.004815848316509447,
+    "ci_low": 0.0036534036185487733,
+    "ci_high": 0.005993033365049624,
+    "se": 0.0006015155992579502,
+    "n_clusters": 4068
+  },
+  "interval_scope": "query uncertainty conditional on these three fits, not an ensemble ranking and not uncertainty over retraining",
+  "inference": "selection-affected development analysis; no held-out or multiplicity-adjusted claim",
+  "name": "lexical-negation-features",
+  "a_pattern": "L5-lambdamart-s{seed}",
+  "b_pattern": "L5-lambdamart-noneg-s{seed}",
+  "split": "dev",
+  "gain_table": "linear_corrected",
+  "recipes_tried_in_this_analysis": 6,
+  "seeds_are_replicates_not_tuning_configs": true,
+  "input_runs": {
+    "L5-lambdamart-s1": {
+      "sha256": "6ec301c495ac53fb39433d627c6e43933ef2debd63925f568cea0e686c17a817",
+      "model_sha256": "249627a5aee63fd883e15a3814d2daa8788e0d19765520bc36585445aca86c81",
+      "seed": 1,
+      "config": {
+        "include_cosines": false,
+        "with_negation": true,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    },
+    "L5-lambdamart-noneg-s1": {
+      "sha256": "49f86c91c004726f113b9bc5e3da9def92f11eeaab4f7af34ea351ea049e495d",
+      "model_sha256": "08aaf163fc712c380f252230d6cff72c62369d5bc980a58166f05690d9e95f71",
+      "seed": 1,
+      "config": {
+        "include_cosines": false,
+        "with_negation": false,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    },
+    "L5-lambdamart-s2": {
+      "sha256": "d0dd2d76fa98c7fbcd3cccf4ced211ef77979315a848b06e099e7288ca4791f3",
+      "model_sha256": "834464e817414651dca523eee1f1c11a87bbf18406b265b20a41020a42275d26",
+      "seed": 2,
+      "config": {
+        "include_cosines": false,
+        "with_negation": true,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    },
+    "L5-lambdamart-noneg-s2": {
+      "sha256": "07ed8266f489d81dbbee40ee1aa59344c36b06ee42d0656a671466d5acff6133",
+      "model_sha256": "1c1b332227a07fa9c103dc0c57d1aac86de97a9df88443393499416793cca6e1",
+      "seed": 2,
+      "config": {
+        "include_cosines": false,
+        "with_negation": false,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    },
+    "L5-lambdamart-s3": {
+      "sha256": "0bdc9b27c69ec0637e39586a5ac019cac17edd09d257448229d0f18c57625e7a",
+      "model_sha256": "61e175e3669f292e34565af3495bd23656242cb606881ca38bcd0a9e164188cd",
+      "seed": 3,
+      "config": {
+        "include_cosines": false,
+        "with_negation": true,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    },
+    "L5-lambdamart-noneg-s3": {
+      "sha256": "b65bfacb87f951075d5da1a660f57aed5e761ed4a0b1c94a56a7424751a80f16",
+      "model_sha256": "144d8d0a1113df87773e61ae4a54c84ed604434175f29cced57428643939e27d",
+      "seed": 3,
+      "config": {
+        "include_cosines": false,
+        "with_negation": false,
+        "input_system": null,
+        "unjudged_training_policy": "not used"
+      }
+    }
+  },
+  "source_sha256": "30f05c238f38269a21786157bd1a22585091a764f06e821dac48c94630d6def9",
+  "bootstrap_replicates": 10000
+}

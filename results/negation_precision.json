@@ -1,0 +1,2156 @@
+{
+  "provenance": "agent-written and agent-judged (2026-10-28). The verdicts are the agent's (Claude's) reading of each query, not a human annotation; judge them yourself.",
+  "criteria": {
+    "correct": "the query excludes a product property and the extracted terms name what it excludes",
+    "partial": "the query excludes something, but the terms miss part of it or add a word that is not excluded",
+    "wrong": "no product exclusion (a title, slogan, name or sentence, or a typo read as a cue)"
+  },
+  "samples": {
+    "v1": {
+      "description": "The 30 dev queries judged for version 1 of the parser, which was written on train and frozen before dev was read. They were drawn as slice_table('dev') rows with negation true, polars sample(n=30, seed=0, shuffle=True), from the v1 slice of 323 queries. The slice has changed since, so that draw now returns other queries; the sample is pinned here by query_id. 'terms_judged' are the terms v1 extracted; 'terms' are the current parser's.",
+      "parser": "v1, frozen on train before dev",
+      "items": [
+        {
+          "query_id": 1432,
+          "query": "100 visa gift cards without fees",
+          "terms_judged": [
+            "fees"
+          ],
+          "terms": [
+            "fees"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1701,
+          "query": "11 oz stainless steel shaker without strainer",
+          "terms_judged": [
+            "strainer"
+          ],
+          "terms": [
+            "strainer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1595,
+          "query": "10m syringe for liquid without needle 100 pieces",
+          "terms_judged": [
+            "needle"
+          ],
+          "terms": [
+            "needle"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 97,
+          "query": "$4 worthy items not books",
+          "terms_judged": [
+            "books"
+          ],
+          "terms": [
+            "books"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 19847,
+          "query": "brita extra large 18-cup bpa free filtered water dispenser",
+          "terms_judged": [
+            "bpa"
+          ],
+          "terms": [
+            "bpa"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 172,
+          "query": "(hue2 lighting controller not included)",
+          "terms_judged": [
+            "controller"
+          ],
+          "terms": [
+            "controller"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 89080,
+          "query": "rug non slip pad 9x9 square",
+          "terms_judged": [
+            "slip"
+          ],
+          "terms": [
+            "slip"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 88659,
+          "query": "roses without chemicals",
+          "terms_judged": [
+            "chemicals"
+          ],
+          "terms": [
+            "chemicals"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1323,
+          "query": "10 x 5 x 13 inch polka dot party bags without handles",
+          "terms_judged": [
+            "handles"
+          ],
+          "terms": [
+            "handles"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 522,
+          "query": "05 colorado seats not covers",
+          "terms_judged": [
+            "covers"
+          ],
+          "terms": [
+            "covers"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1490,
+          "query": "100days without alcohol",
+          "terms_judged": [
+            "alcohol"
+          ],
+          "terms": [
+            "alcohol"
+          ],
+          "verdict": "wrong",
+          "note": "a sobriety journal's title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 490,
+          "query": "01 tahoe ac compressor with rear without clutch",
+          "terms_judged": [
+            "clutch"
+          ],
+          "terms": [
+            "clutch"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 631,
+          "query": "1 1/4 pop up drain without overflow",
+          "terms_judged": [
+            "overflow"
+          ],
+          "terms": [
+            "overflow"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 627,
+          "query": "1 1/4 bathroom sink drain without overflow",
+          "terms_judged": [
+            "overflow"
+          ],
+          "terms": [
+            "overflow"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 564,
+          "query": "07 volume eyelash extensions not easy fan",
+          "terms_judged": [
+            "easy"
+          ],
+          "terms": [
+            "easy"
+          ],
+          "verdict": "partial",
+          "note": "the excluded thing is \"easy fan\""
+        },
+        {
+          "query_id": 7243,
+          "query": "air bed without pump",
+          "terms_judged": [
+            "pump"
+          ],
+          "terms": [
+            "pump"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 50310,
+          "query": "heroes without capes shirt",
+          "terms_judged": [
+            "capes"
+          ],
+          "terms": [
+            "capes"
+          ],
+          "verdict": "wrong",
+          "note": "a slogan",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 724,
+          "query": "1 dooler figits not scam",
+          "terms_judged": [
+            "scam"
+          ],
+          "terms": [
+            "scam"
+          ],
+          "verdict": "wrong",
+          "note": "no product constraint",
+          "error": "no product constraint"
+        },
+        {
+          "query_id": 23,
+          "query": "#12 black boys chain necklace without baseball stitches",
+          "terms_judged": [
+            "baseball stitches"
+          ],
+          "terms": [
+            "baseball stitches"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 8887,
+          "query": "ammonia free windex refill",
+          "terms_judged": [
+            "ammonia"
+          ],
+          "terms": [
+            "ammonia"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1393,
+          "query": "100 foot led cuttable light without plug",
+          "terms_judged": [
+            "plug"
+          ],
+          "terms": [
+            "plug"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 853,
+          "query": "1 pcs cooking pots and pans without handle",
+          "terms_judged": [
+            "handle"
+          ],
+          "terms": [
+            "handle"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 218,
+          "query": "+dark +chocolate +peanuts not milk",
+          "terms_judged": [
+            "milk"
+          ],
+          "terms": [
+            "milk"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1439,
+          "query": "100 workouts without equipment",
+          "terms_judged": [
+            "equipment"
+          ],
+          "terms": [
+            "equipment"
+          ],
+          "verdict": "correct",
+          "note": "borderline: a workout book"
+        },
+        {
+          "query_id": 15236,
+          "query": "better eyesight without glasses by dr. bates",
+          "terms_judged": [
+            "glasses"
+          ],
+          "terms": [
+            "glasses"
+          ],
+          "verdict": "wrong",
+          "note": "a book title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 5667,
+          "query": "I want a jacket without a hood that is fairly slim-fitting, but warm.",
+          "terms_judged": [
+            "hood"
+          ],
+          "terms": [
+            "hood"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 909,
+          "query": "1 wine glasses without stems",
+          "terms_judged": [
+            "stems"
+          ],
+          "terms": [
+            "stems"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 59666,
+          "query": "lamborghini real car not toy",
+          "terms_judged": [
+            "toy"
+          ],
+          "terms": [
+            "toy"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 98137,
+          "query": "stickers without white outline",
+          "terms_judged": [
+            "white outline"
+          ],
+          "terms": [
+            "white outline"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 623,
+          "query": "1 1/2 sink without overflo pop up",
+          "terms_judged": [
+            "overflo pop"
+          ],
+          "terms": [
+            "overflo pop"
+          ],
+          "verdict": "partial",
+          "note": "\"pop\" is not excluded"
+        }
+      ]
+    },
+    "current": {
+      "description": "A fresh draw judged on 2026-10-28 for the current parser, whose rules were tuned on dev after v1 (docs/study/text.md, 5.3). The population is the current dev negation slice minus the v1 draw and every dev query cited in a review, a test or the docs, because those drove the post-freeze changes. The 70 extra queries judged for v1 (seed 1) were not recorded by query_id, so they could not be excluded: this estimate is not fully held out.",
+      "parser": "current (clean_version 3), tuned on dev",
+      "procedure": {
+        "population": "slice_table('dev') rows with negation true, minus 'excluded', sorted by query_id",
+        "draw": "polars.DataFrame({'query_id': population}).sample(n=100, seed=0, shuffle=True)",
+        "n": 100,
+        "seed": 0,
+        "population_query_ids": [
+          5,
+          14,
+          30,
+          57,
+          93,
+          98,
+          107,
+          192,
+          217,
+          265,
+          297,
+          329,
+          344,
+          360,
+          386,
+          400,
+          432,
+          441,
+          449,
+          452,
+          471,
+          483,
+          487,
+          542,
+          566,
+          575,
+          581,
+          582,
+          591,
+          619,
+          629,
+          633,
+          643,
+          647,
+          649,
+          662,
+          664,
+          693,
+          732,
+          736,
+          746,
+          802,
+          806,
+          817,
+          825,
+          864,
+          877,
+          879,
+          887,
+          906,
+          924,
+          940,
+          968,
+          1000,
+          1001,
+          1012,
+          1015,
+          1033,
+          1044,
+          1078,
+          1092,
+          1093,
+          1095,
+          1096,
+          1108,
+          1113,
+          1123,
+          1194,
+          1196,
+          1202,
+          1216,
+          1241,
+          1247,
+          1249,
+          1256,
+          1259,
+          1287,
+          1307,
+          1316,
+          1346,
+          1358,
+          1481,
+          1482,
+          1491,
+          1495,
+          1515,
+          1522,
+          1533,
+          1550,
+          1570,
+          1582,
+          1608,
+          1611,
+          1621,
+          1622,
+          1650,
+          1721,
+          1741,
+          1761,
+          1779,
+          2239,
+          2591,
+          2943,
+          2983,
+          4170,
+          4248,
+          4634,
+          7529,
+          7576,
+          9868,
+          9877,
+          12671,
+          13082,
+          13611,
+          13638,
+          13815,
+          14127,
+          14649,
+          15034,
+          16506,
+          17932,
+          19067,
+          19498,
+          19809,
+          22380,
+          23905,
+          23990,
+          24794,
+          26583,
+          28807,
+          28968,
+          30856,
+          30889,
+          31184,
+          31771,
+          32661,
+          33286,
+          33296,
+          33895,
+          34216,
+          34585,
+          34997,
+          37059,
+          38342,
+          38755,
+          39145,
+          39700,
+          39723,
+          40229,
+          41143,
+          41825,
+          42400,
+          43006,
+          43627,
+          44564,
+          45050,
+          45827,
+          47438,
+          47588,
+          48231,
+          48762,
+          51002,
+          52567,
+          53489,
+          54555,
+          54803,
+          58446,
+          58715,
+          59588,
+          60318,
+          60494,
+          60966,
+          62370,
+          62571,
+          63043,
+          63095,
+          63098,
+          64921,
+          65707,
+          66376,
+          66391,
+          67767,
+          68867,
+          69275,
+          69506,
+          70413,
+          71580,
+          71582,
+          71983,
+          72335,
+          74077,
+          74095,
+          74098,
+          74109,
+          74197,
+          74202,
+          74224,
+          75182,
+          76173,
+          76644,
+          77416,
+          77731,
+          78344,
+          80981,
+          81173,
+          82392,
+          82412,
+          82801,
+          83030,
+          83174,
+          83434,
+          84280,
+          85469,
+          85747,
+          86117,
+          87775,
+          87797,
+          88319,
+          88808,
+          88990,
+          89844,
+          90913,
+          91460,
+          92028,
+          92198,
+          92238,
+          92658,
+          93779,
+          93947,
+          94245,
+          94295,
+          95030,
+          95046,
+          95557,
+          95790,
+          95855,
+          96668,
+          97128,
+          98497,
+          98544,
+          98582,
+          98976,
+          99562,
+          102887,
+          102923,
+          103291,
+          104847,
+          104849,
+          105589,
+          105779,
+          107035,
+          108422,
+          108982,
+          109624,
+          109876,
+          110916,
+          112108,
+          112220,
+          112894,
+          113841,
+          114975
+        ],
+        "excluded": [
+          {
+            "query_id": 23,
+            "query": "#12 black boys chain necklace without baseball stitches",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 97,
+            "query": "$4 worthy items not books",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 112,
+            "query": "&#34;bed swing without stand&#34;",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 132,
+            "query": "'freeze dryer' machine not dehydrator",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 172,
+            "query": "(hue2 lighting controller not included)",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 218,
+            "query": "+dark +chocolate +peanuts not milk",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 328,
+            "query": ".05 ml plastic syringes without needles",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 440,
+            "query": "0.5 cc syringe without needle",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 490,
+            "query": "01 tahoe ac compressor with rear without clutch",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 522,
+            "query": "05 colorado seats not covers",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 564,
+            "query": "07 volume eyelash extensions not easy fan",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 623,
+            "query": "1 1/2 sink without overflo pop up",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 627,
+            "query": "1 1/4 bathroom sink drain without overflow",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 631,
+            "query": "1 1/4 pop up drain without overflow",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 724,
+            "query": "1 dooler figits not scam",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 853,
+            "query": "1 pcs cooking pots and pans without handle",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 909,
+            "query": "1 wine glasses without stems",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 958,
+            "query": "1-inch couplings without stops",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 1017,
+            "query": "1.7 cubic ft mini fridge without freezer",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 1055,
+            "query": "1/2 horsepower garbage disposal without power cord",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 1264,
+            "query": "10 micron fuel filter 6an without regulator",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 1323,
+            "query": "10 x 5 x 13 inch polka dot party bags without handles",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1393,
+            "query": "100 foot led cuttable light without plug",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1432,
+            "query": "100 visa gift cards without fees",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1439,
+            "query": "100 workouts without equipment",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1490,
+            "query": "100days without alcohol",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1595,
+            "query": "10m syringe for liquid without needle 100 pieces",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1665,
+            "query": "10” cast iron skillet without handle",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 1701,
+            "query": "11 oz stainless steel shaker without strainer",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 1720,
+            "query": "11' offset patio umbrella without base",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 5667,
+            "query": "I want a jacket without a hood that is fairly slim-fitting, but warm.",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 7243,
+            "query": "air bed without pump",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 8887,
+            "query": "ammonia free windex refill",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 14496,
+            "query": "bed frame without headboard queen",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 15236,
+            "query": "better eyesight without glasses by dr. bates",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 15762,
+            "query": "bike lights (batteries not included)",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 18931,
+            "query": "bounce house without blower",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 19847,
+            "query": "brita extra large 18-cup bpa free filtered water dispenser",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 30726,
+            "query": "cup holder for car without cup",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 33905,
+            "query": "disposable coffee cups without lids",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 36101,
+            "query": "dvd player without hdmi",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 37677,
+            "query": "energy drinks without caffeine",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 39224,
+            "query": "face shield without nose piece",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 43036,
+            "query": "full bed frame no box spring needed",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 47986,
+            "query": "guitar starter kit without guitar",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 50310,
+            "query": "heroes without capes shirt",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 58096,
+            "query": "kids without borders",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 59666,
+            "query": "lamborghini real car not toy",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 71457,
+            "query": "mug without handle",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 74506,
+            "query": "note cards without envelopes",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 78131,
+            "query": "patricia macdonald not guilty",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 80900,
+            "query": "plant pot without drainage hole",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 85862,
+            "query": "rc drone without camera",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 88659,
+            "query": "roses without chemicals",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 89080,
+            "query": "rug non slip pad 9x9 square",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 98137,
+            "query": "stickers without white outline",
+            "reason": "judged in the v1 draw"
+          },
+          {
+            "query_id": 98523,
+            "query": "street without a name",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 101735,
+            "query": "thank you note cards without envelopes",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          },
+          {
+            "query_id": 104756,
+            "query": "trail mix without almonds",
+            "reason": "cited in a review, a test or the docs (it may have driven a rule change)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "query_id": 1495,
+          "query": "100ft retractable air hose reel without hose",
+          "terms": [
+            "hose"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 2239,
+          "query": "16 inch ring light without stand",
+          "terms": [
+            "stand"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1650,
+          "query": "10x30 pool without pump and filter",
+          "terms": [
+            "pump",
+            "filter"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 98,
+          "query": "$40 bean bag chair for adults with bean not included",
+          "terms": [
+            "bean"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 30856,
+          "query": "curtain rods without drilling holes",
+          "terms": [
+            "drilling holes"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 297,
+          "query": "-10an with 1/8 not hole",
+          "terms": [
+            "hole"
+          ],
+          "verdict": "wrong",
+          "note": "\"not\" is a typo for NPT (pipe thread): \"-10an with 1/8 npt hole\"",
+          "error": "typo read as a cue"
+        },
+        {
+          "query_id": 92198,
+          "query": "shaker bottle without ball",
+          "terms": [
+            "ball"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 90913,
+          "query": "scholar without magic",
+          "terms": [
+            "magic"
+          ],
+          "verdict": "wrong",
+          "note": "a title, not a product constraint",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 1482,
+          "query": "100%silk pillowcase 2 pack without zipper",
+          "terms": [
+            "zipper"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 582,
+          "query": "09 kia rio front bumper cover without fog lights",
+          "terms": [
+            "fog lights"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1550,
+          "query": "10an oil catch can without filter",
+          "terms": [
+            "filter"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 265,
+          "query": ",usical not necklae pendant",
+          "terms": [
+            "necklae"
+          ],
+          "verdict": "wrong",
+          "note": "\"not\" is a typo for \"note\": \"musical note necklace pendant\"",
+          "error": "typo read as a cue"
+        },
+        {
+          "query_id": 693,
+          "query": "1 can of pumpkin for dogs without sugar",
+          "terms": [
+            "sugar"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 664,
+          "query": "1 7/8 wood hole saw without arbor",
+          "terms": [
+            "arbor"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 629,
+          "query": "1 1/4 mini metal rustic barn star without hole for the",
+          "terms": [
+            "hole"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 13611,
+          "query": "bath drops for toddlers non toxic",
+          "terms": [
+            "toxic"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 60318,
+          "query": "latex free powder free gloves size medium",
+          "terms": [
+            "latex",
+            "powder"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 825,
+          "query": "1 ml syringes without the needle with caps",
+          "terms": [
+            "needle"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1741,
+          "query": "110 laptop charger cable without brick",
+          "terms": [
+            "brick"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 14127,
+          "query": "be prepared not scared",
+          "terms": [
+            "scared"
+          ],
+          "verdict": "wrong",
+          "note": "a slogan or title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 1522,
+          "query": "101 exercises without equipment",
+          "terms": [
+            "equipment"
+          ],
+          "verdict": "correct",
+          "note": "borderline: a workout book, as in the v1 judging"
+        },
+        {
+          "query_id": 968,
+          "query": "1.00 rimless without nose reading glass for men",
+          "terms": [
+            "nose"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 633,
+          "query": "1 1/4 sink drain without overflow",
+          "terms": [
+            "overflow"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 57,
+          "query": "$0.00 not kindleunlimited",
+          "terms": [
+            "kindleunlimited"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 23990,
+          "query": "catnip free cat toys",
+          "terms": [
+            "catnip"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 13638,
+          "query": "bath rugs without latex backing",
+          "terms": [
+            "latex backing"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1033,
+          "query": "1.9 fridge without freezer",
+          "terms": [
+            "freezer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 65707,
+          "query": "marble run without marbles",
+          "terms": [
+            "marbles"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 98544,
+          "query": "stress without tears",
+          "terms": [
+            "tears"
+          ],
+          "verdict": "wrong",
+          "note": "a title, not a product constraint",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 736,
+          "query": "1 foot long hinge without holes",
+          "terms": [
+            "holes"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1533,
+          "query": "104 key mechanical keyboard without arrow keys",
+          "terms": [
+            "arrow keys"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 17932,
+          "query": "body scrub without oil",
+          "terms": [
+            "oil"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 13082,
+          "query": "bar sign without lights",
+          "terms": [
+            "lights"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 94245,
+          "query": "skype phone without computer",
+          "terms": [
+            "computer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 95046,
+          "query": "smart switch no neutral required",
+          "terms": [
+            "neutral"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1481,
+          "query": "100%cotton teen girl without paddi bra",
+          "terms": [
+            "paddi bra"
+          ],
+          "verdict": "partial",
+          "note": "the excluded thing is the padding; \"bra\" is the product"
+        },
+        {
+          "query_id": 42400,
+          "query": "frames without glass",
+          "terms": [
+            "glass"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1249,
+          "query": "10 lb weighted blanket without beads",
+          "terms": [
+            "beads"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 74224,
+          "query": "non slip shoes for womens. on sale sneakers shoes",
+          "terms": [
+            "slip"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1346,
+          "query": "10-port usb hub aluminum for laptop without charger",
+          "terms": [
+            "charger"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 54555,
+          "query": "iphone x not unlocked",
+          "terms": [
+            "unlocked"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 4634,
+          "query": "50 inch tv not smart",
+          "terms": [
+            "smart"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 14649,
+          "query": "beef chili without beans",
+          "terms": [
+            "beans"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1012,
+          "query": "1.6 cu. ft mini fridge in black without freezer by danby",
+          "terms": [
+            "freezer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 940,
+          "query": "1-1/2 inch black sink drain without overflow -pop",
+          "terms": [
+            "overflow pop"
+          ],
+          "verdict": "partial",
+          "note": "\"pop\" is not excluded: \"without overflow, pop-up\""
+        },
+        {
+          "query_id": 5,
+          "query": "# 10 self-seal envelopes without window",
+          "terms": [
+            "window"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1611,
+          "query": "10oz mason jars without lid with handle",
+          "terms": [
+            "lid"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 217,
+          "query": "+crunchy peanuts not butter",
+          "terms": [
+            "butter"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 14,
+          "query": "#1 selling shoes for men without shoeleases",
+          "terms": [
+            "shoeleases"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 34216,
+          "query": "doctors without borders",
+          "terms": [
+            "borders"
+          ],
+          "verdict": "wrong",
+          "note": "an organization's name",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 62571,
+          "query": "limitless mind learn, lead, and live without barriers",
+          "terms": [
+            "barriers"
+          ],
+          "verdict": "wrong",
+          "note": "a book title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 48762,
+          "query": "hammock without stand",
+          "terms": [
+            "stand"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 88319,
+          "query": "rolling pin without handles",
+          "terms": [
+            "handles"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 662,
+          "query": "1 52 by 84 thermal drape not blackout",
+          "terms": [
+            "blackout"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1078,
+          "query": "1/2 shank router bit without bearing",
+          "terms": [
+            "bearing"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 85747,
+          "query": "raw vegan not gross",
+          "terms": [
+            "gross"
+          ],
+          "verdict": "wrong",
+          "note": "a cookbook title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 82392,
+          "query": "portable air conditioner without window vent",
+          "terms": [
+            "window vent"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 47438,
+          "query": "greg olsen worlds without end framed",
+          "terms": [
+            "end framed"
+          ],
+          "verdict": "wrong",
+          "note": "an art print's title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 487,
+          "query": "01 g scale without auto off",
+          "terms": [
+            "auto"
+          ],
+          "verdict": "partial",
+          "note": "the excluded thing is \"auto off\"; \"off\" ends the scope"
+        },
+        {
+          "query_id": 71983,
+          "query": "n95 mask without earloop",
+          "terms": [
+            "earloop"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 68867,
+          "query": "microphone without headset",
+          "terms": [
+            "headset"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 84280,
+          "query": "pump membranes bpa free",
+          "terms": [
+            "bpa"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1108,
+          "query": "1/4 headphones without mic",
+          "terms": [
+            "mic"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 38755,
+          "query": "exterior door knob without lock",
+          "terms": [
+            "lock"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 103291,
+          "query": "tinted moisturizer without spf",
+          "terms": [
+            "spf"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 87797,
+          "query": "rinse free car engine restoration cleaner",
+          "terms": [
+            "rinse"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 39700,
+          "query": "fashion glasses for women non prescription",
+          "terms": [
+            "prescription"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 19498,
+          "query": "bras without underwire",
+          "terms": [
+            "underwire"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 81173,
+          "query": "platform bed without headboard",
+          "terms": [
+            "headboard"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 99562,
+          "query": "sushi rolls not gender roles",
+          "terms": [
+            "gender"
+          ],
+          "verdict": "wrong",
+          "note": "a slogan",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 107,
+          "query": "$80 golf cart without roof",
+          "terms": [
+            "roof"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 452,
+          "query": "0.5mm gel pens ballpoint refill not retractable pens",
+          "terms": [
+            "retractable"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 92238,
+          "query": "shampoo without water",
+          "terms": [
+            "water"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 69506,
+          "query": "mini refrigerator without freezer",
+          "terms": [
+            "freezer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1113,
+          "query": "1/4 lb jump rope without handles",
+          "terms": [
+            "handles"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 58715,
+          "query": "kitten collar without a bell",
+          "terms": [
+            "bell"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 76173,
+          "query": "organic wine without sulfites",
+          "terms": [
+            "sulfites"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1256,
+          "query": "10 liter water container without cap",
+          "terms": [
+            "cap"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 74202,
+          "query": "non firework - rockets",
+          "terms": [
+            "firework"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1015,
+          "query": "1.6 refrigerator without freezer",
+          "terms": [
+            "freezer"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 732,
+          "query": "1 female to 3/8 male not adapter",
+          "terms": [
+            "adapter"
+          ],
+          "verdict": "wrong",
+          "note": "\"not\" is a typo for NPT: \"3/8 male npt adapter\"",
+          "error": "typo read as a cue"
+        },
+        {
+          "query_id": 45827,
+          "query": "glass butter dish without lid",
+          "terms": [
+            "lid"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 76644,
+          "query": "outdoor pillows not covers",
+          "terms": [
+            "covers"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 12671,
+          "query": "baking without sugar",
+          "terms": [
+            "sugar"
+          ],
+          "verdict": "correct",
+          "note": "borderline: a cookbook"
+        },
+        {
+          "query_id": 643,
+          "query": "1 14 brown leather belt without buckle",
+          "terms": [
+            "buckle"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 108982,
+          "query": "vitamins without zinc",
+          "terms": [
+            "zinc"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 74109,
+          "query": "no steam iron without holes",
+          "terms": [
+            "steam",
+            "holes"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 647,
+          "query": "1 2” bronze pop up drain for sink without overflow",
+          "terms": [
+            "overflow"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 19809,
+          "query": "bright not broken",
+          "terms": [
+            "broken"
+          ],
+          "verdict": "wrong",
+          "note": "a book title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 89844,
+          "query": "salt substitute without potassium",
+          "terms": [
+            "potassium"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 71580,
+          "query": "multivitamin without vitamin d",
+          "terms": [
+            "vitamin d"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 105779,
+          "query": "turmeric without curcumin",
+          "terms": [
+            "curcumin"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 441,
+          "query": "0.5 cc syringes without needle",
+          "terms": [
+            "needle"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 879,
+          "query": "1 set of earbuds without microphone",
+          "terms": [
+            "microphone"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 1515,
+          "query": "100” cutain rod without center support",
+          "terms": [
+            "center support"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 95030,
+          "query": "smart plug without voice control",
+          "terms": [
+            "voice control"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 329,
+          "query": ".05 pen not gel",
+          "terms": [
+            "gel"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 13815,
+          "query": "bathtub mats non slip mildew resistant without suction cups",
+          "terms": [
+            "slip",
+            "suction cups"
+          ],
+          "verdict": "correct",
+          "note": ""
+        },
+        {
+          "query_id": 85469,
+          "query": "raise your kids without raising your voice",
+          "terms": [
+            "raising"
+          ],
+          "verdict": "wrong",
+          "note": "a book title",
+          "error": "title, slogan or name"
+        },
+        {
+          "query_id": 1093,
+          "query": "1/2oz amber bottle without lid",
+          "terms": [
+            "lid"
+          ],
+          "verdict": "correct",
+          "note": ""
+        }
+      ]
+    }
+  },
+  "recall_audit": {
+    "description": "Every dev query of ESCI's 'negations' source that the parser does not flag (results/slices.json, dev not_flagged_query_ids), judged: a missed exclusion, or no product exclusion at all.",
+    "items": [
+      {
+        "query_id": 50,
+        "query": "#i am not chinese",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 51,
+        "query": "#i may not look like diesel decals",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 82,
+        "query": "$2 pop tube not a pack",
+        "verdict": "missed exclusion",
+        "note": "wants one pop tube, not a pack"
+      },
+      {
+        "query_id": 95,
+        "query": "$35 bay casting left handed pole that does not do backlash",
+        "verdict": "missed exclusion",
+        "note": "a reel without backlash"
+      },
+      {
+        "query_id": 126,
+        "query": "'cause not everyone can get into lehigh",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 249,
+        "query": ", rotating extended fans not a ceiling fan",
+        "verdict": "missed exclusion",
+        "note": "excludes ceiling fans"
+      },
+      {
+        "query_id": 350,
+        "query": ".5 female not fitting plastic",
+        "verdict": "no exclusion",
+        "note": "\"not\" is a typo for NPT"
+      },
+      {
+        "query_id": 391,
+        "query": "/ wash cold with like do not dry remove prom",
+        "verdict": "no exclusion",
+        "note": "care-label text"
+      },
+      {
+        "query_id": 455,
+        "query": "0.7 lead us not into temptation",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 488,
+        "query": "01 maybe your heart’s not in it no more the wallflowers",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 572,
+        "query": "08 do not disturb",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 717,
+        "query": "1 day shipping fidgets not from china",
+        "verdict": "missed exclusion",
+        "note": "excludes products made in China"
+      },
+      {
+        "query_id": 6062,
+        "query": "abcdefghijklmnopqrstuvwxyz not for kids",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 11382,
+        "query": "ava max christmas without you",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 16190,
+        "query": "bite me not mosquito coil wristband",
+        "verdict": "no exclusion",
+        "note": "a brand name"
+      },
+      {
+        "query_id": 20807,
+        "query": "but not forewarned",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 21019,
+        "query": "c3po does not like sand",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 29548,
+        "query": "counseling in session do not disturb sign",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 29672,
+        "query": "cow boy is not a cowboy",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 33143,
+        "query": "die without you christine gray",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 34127,
+        "query": "do not give into the war within shirt",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 34651,
+        "query": "doing not doubting",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 42166,
+        "query": "forgiving is not forgetting, it's actually",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 44944,
+        "query": "george not found hoodie",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 47700,
+        "query": "grower not a shower",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 52374,
+        "query": "i cant tie the knot without you cards",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 52424,
+        "query": "i might not say it out loud",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 52935,
+        "query": "in but not of",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 55068,
+        "query": "it's not complicated katie lee",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 55117,
+        "query": "its not easy being santa",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 56552,
+        "query": "juliette has a gun not a perfume",
+        "verdict": "no exclusion",
+        "note": "a perfume's name"
+      },
+      {
+        "query_id": 66146,
+        "query": "mask not required sign",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 66881,
+        "query": "meditation is not what you think tshirt",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 67091,
+        "query": "memories do not open vinyl",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 70325,
+        "query": "mondays not coming by tiffany d. jackson",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 76499,
+        "query": "our like will not be there again gilbert alter-gilbert",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 78931,
+        "query": "pepsi is not ok",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 87811,
+        "query": "ripleys believe it or not mind blown",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 95975,
+        "query": "someday is not a day of the week shirt",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 101843,
+        "query": "the bible with and without jesus",
+        "verdict": "no exclusion",
+        "note": "a book title"
+      },
+      {
+        "query_id": 102255,
+        "query": "the not very merry pout pout fish",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 102274,
+        "query": "the one for whom food is not enough by amanda gorman",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 102434,
+        "query": "the suttle art of not giving a fuck",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 102791,
+        "query": "this is not your fight this is our fight shirt",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 103564,
+        "query": "today i will not worry",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 113842,
+        "query": "work would suck without you tumbler",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      },
+      {
+        "query_id": 115132,
+        "query": "you were not born to suffer",
+        "verdict": "no exclusion",
+        "note": "a title, slogan or sentence"
+      }
+    ]
+  }
+}

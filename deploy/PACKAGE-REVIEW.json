@@ -1,0 +1,65 @@
+{
+  "automatic_startup_files": [],
+  "bootstrap_only": "existing Ubuntu pip24.0, inspected and locally seeded in isolated WSL venv",
+  "container_run": false,
+  "cuda_used": false,
+  "docker_image_built": false,
+  "docker_image_pulled": false,
+  "format": "esci-cpu-packaging-review-v1",
+  "models_loaded": false,
+  "native_files_statically_reviewed": 192,
+  "pypi_attestation_status": {
+    "hf-xet": "returned expected Hugging Face publisher and exact digest; no independent Sigstore cryptographic verification",
+    "httpcore2": "HTTP404 for exact2.16.0 wheel; all Python source matched official Pydantic tag",
+    "httpx2": "HTTP404 for exact2.16.0 wheel; all Python source matched official Pydantic tag",
+    "opentelemetry-api": "HTTP404 for exact1.45.1 wheel; all Python source matched official upstream tag"
+  },
+  "record_verified_members": 6158,
+  "review_reports_sha256": {
+    "base-image.json": "ed2757c9e2fa64f039079615fff4577f44024408d5bf5697cdb7a11054c7816c",
+    "bootstrap-environment.json": "469550ff1d236f163eb948e0f28a17d9b22535f3f39b6c25d3a5a267a4951d9f",
+    "bootstrap-pip.json": "67d6ae1b41517057503ab605e351777ec4748fb318561d3eb41894d4bfcf7f1b",
+    "download.json": "ae5d2824105ede7029574938fc69a909d83891a5720b6e42935b56c5e99cf8be",
+    "native-linkage.json": "b3e946e78ac7d15bdc3b33ad3fe30021e9eddc96cf267964072bf85dba05bffa",
+    "runtime-lock.json": "a10a7afb92c6df6e270d86a2c36fb8f39508a210d606dca88c3d0dfb0bf40082",
+    "upstream-code-comparison.json": "36bc0e4d802cdfad9ec12eeef8219ec01f958025bf5c4fe1327b3a8f33c042d0",
+    "wheel-archives.json": "5106c8242048f040adba3c3f1bf5febe7ee8382bd3fc0996446f063d26720cb4"
+  },
+  "runtime_packages_installed": false,
+  "status": "downloaded_statically_reviewed_awaiting_install_grant",
+  "system_packages_services_drivers_changed": false,
+  "upstream_python_comparison": [
+    {
+      "matched_python_files": 31,
+      "mismatches": [],
+      "name": "httpcore2",
+      "not_in_tree": [],
+      "prefix": "src/httpcore2/",
+      "source_tree": "6bfbf296bd87891287b3b0335493c7317be4ef18",
+      "version": "2.16.0"
+    },
+    {
+      "matched_python_files": 31,
+      "mismatches": [],
+      "name": "httpx2",
+      "not_in_tree": [],
+      "prefix": "src/httpx2/",
+      "source_tree": "6bfbf296bd87891287b3b0335493c7317be4ef18",
+      "version": "2.16.0"
+    },
+    {
+      "matched_python_files": 30,
+      "mismatches": [],
+      "name": "opentelemetry-api",
+      "not_in_tree": [],
+      "prefix": "opentelemetry-api/src/",
+      "source_tree": "14971cef9c84c2354cbaf6871090896fad0f9a1a",
+      "version": "1.45.1"
+    }
+  ],
+  "utc": "2026-10-31T06:08:22.881927+00:00",
+  "validation_root": "C:\\Users\\researcher\\esci-data\\validation\\cpu-deploy-20261031",
+  "wheel_bytes": 231366772,
+  "wheel_count": 40,
+  "wheel_script_payloads": []
+}

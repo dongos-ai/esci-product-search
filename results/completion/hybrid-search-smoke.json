@@ -1,0 +1,56 @@
+{
+  "bundle_id": "2fce892909b2979795aa3cea",
+  "results": [
+    {
+      "rank": 1,
+      "product_id": "B082GV7LHN",
+      "title": "Haforever Women's Casual Sneakers Ultra Lightweight Breathable Mesh Athletic Walking Running Shoes Red",
+      "brand": "Haforever",
+      "color": "Red",
+      "score": 8.296427726745605
+    },
+    {
+      "rank": 2,
+      "product_id": "B072Q2PJFB",
+      "title": "Altra Men's ALU1812F Vanish-R Road Running Shoe, Red - 10.5 M US",
+      "brand": "ALTRA",
+      "color": "Red",
+      "score": 8.009746551513672
+    },
+    {
+      "rank": 3,
+      "product_id": "B07TLZ3MM8",
+      "title": "ASICS Men's Jolt 2 Running Shoes, 14, Black/Classic RED",
+      "brand": "ASICS",
+      "color": "Black/Classic Red",
+      "score": 7.763018608093262
+    },
+    {
+      "rank": 4,
+      "product_id": "B07TVNP452",
+      "title": "Feetmat Womens Sneakers Ultra Lightweight Breathable Mesh Athletic Non Slip Working Walking Running Jogging Shoes Agate Red 8",
+      "brand": "Feetmat",
+      "color": "Red",
+      "score": 7.7306318283081055
+    },
+    {
+      "rank": 5,
+      "product_id": "B07YDG9ZH9",
+      "title": "NEWTON Motion 9 Running Shoes - 12.5 - Red",
+      "brand": "NEWTON",
+      "color": "Red",
+      "score": 7.595271110534668
+    }
+  ],
+  "timing_ms": {
+    "lexical": 3.4955000010086223,
+    "dense_and_fusion": 50.99839999820688,
+    "hydration": 7.4906000008923,
+    "features": 31.649900000047637,
+    "ltr": 1.4112000026216265,
+    "cross_encoder": 78.230999999505,
+    "total": 173.48450000281446
+  },
+  "candidates": 200,
+  "fallbacks": []
+}

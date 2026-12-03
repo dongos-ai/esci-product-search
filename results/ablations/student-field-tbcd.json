@@ -1,0 +1,1397 @@
+{
+  "metric": "ndcg",
+  "n_queries_common": 4068,
+  "n_excluded": 0,
+  "n_training_seeds": 3,
+  "paired_query_comparisons_by_seed": {
+    "1": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.0008372623154417585,
+      "ci_low": -0.0003292373264648246,
+      "ci_high": 0.002003761957348342,
+      "p_value": 0.15728427157284272,
+      "se": 0.0005923838882892278,
+      "sd_d": 0.037498789504939456,
+      "skewness": 0.8315289686141799,
+      "mean_a": 0.8642532320104213,
+      "mean_b": 0.8634159696949796,
+      "n_clusters": 4068
+    },
+    "2": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.0015406827588711999,
+      "ci_low": 0.0003398762618182865,
+      "ci_high": 0.0027544306818168716,
+      "p_value": 0.013298670132986702,
+      "se": 0.0006101360189467742,
+      "sd_d": 0.03896351572624196,
+      "skewness": 0.5523079459295027,
+      "mean_a": 0.8639742487824031,
+      "mean_b": 0.8624335660235319,
+      "n_clusters": 4068
+    },
+    "3": {
+      "n": 4068,
+      "n_excluded": 0,
+      "diff": 0.0007740460502379315,
+      "ci_low": -0.00042580373489466334,
+      "ci_high": 0.0019881985266516494,
+      "p_value": 0.2131786821317868,
+      "se": 0.0006157498076357002,
+      "sd_d": 0.0393997673936052,
+      "skewness": 1.0208789216643932,
+      "mean_a": 0.8637027656789568,
+      "mean_b": 0.8629287196287186,
+      "n_clusters": 4068
+    }
+  },
+  "seed_summary": {
+    "values": {
+      "1": 0.0008372623154417585,
+      "2": 0.0015406827588711999,
+      "3": 0.0007740460502379315
+    },
+    "k": 3,
+    "mean": 0.0010506637081836299,
+    "sd": 0.0004255444472368786,
+    "se": 0.0002456882011643624,
+    "min": 0.0007740460502379315,
+    "max": 0.0015406827588711999,
+    "sign_consistent": true,
+    "claim": true
+  },
+  "procedure_effect_supported_by_seed_rule": true,
+  "seed_rule": "all three effect signs agree and absolute mean exceeds two training-seed SEs; exploratory dev criterion",
+  "conditional_query_interval_for_three_fit_mean": {
+    "n": 4068,
+    "n_excluded": 0,
+    "mean": 0.0010506637081836299,
+    "ci_low": 7.242373885201906e-05,
+    "ci_high": 0.002034010088563882,
+    "se": 0.0005054440975049899,
+    "n_clusters": 4068
+  },
+  "interval_scope": "query uncertainty conditional on these three fits, not an ensemble ranking and not uncertainty over retraining",
+  "inference": "selection-affected development analysis; no held-out or multiplicity-adjusted claim",
+  "name": "student-field-tbcd",
+  "a_pattern": "L7-distilled-s{seed}-original-hybrid-tbcd-cuda-fp32",
+  "b_pattern": "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32",
+  "split": "dev",
+  "gain_table": "linear_corrected",
+  "recipes_tried_in_this_analysis": 2,
+  "seeds_are_replicates_not_tuning_configs": true,
+  "input_runs": {
+    "L7-distilled-s1-original-hybrid-tbcd-cuda-fp32": {
+      "sha256": "9d92b076b6df01f73670b0ea1d1cb6e551a7f4007ce8a10a0720e12b300275f6",
+      "model_sha256": null,
+      "seed": 1,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "5506b901e618e1472ba3714f945558d6f5b77a4740f5e61fa3e92b994e42bb02",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-tbcd",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 1,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbcd",
+          "texts_sha256": "8445b09e7f90d88b722df4735840ba6210b33189e9f6c34bd84706b2825b3092",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbcd",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "cf3dd8372b1f577d8385c4f64945b30ae7c940622c8f5bbafe57bf7a531b4993",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    },
+    "L7-distilled-s1-original-hybrid-aug-cuda-fp32": {
+      "sha256": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+      "model_sha256": null,
+      "seed": 1,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "5506b901e618e1472ba3714f945558d6f5b77a4740f5e61fa3e92b994e42bb02",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-aug",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 1,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbc",
+          "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbc",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "a23c918756763dcb830675b46c763ff9dfd46421255002b5da3aaca913f10832",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    },
+    "L7-distilled-s2-original-hybrid-tbcd-cuda-fp32": {
+      "sha256": "bd06f76378682ccc4d50dccf8e8aee3d04f7aeeebc2d2ab42ceb46f87c95c3f9",
+      "model_sha256": null,
+      "seed": 2,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "ba6c37331801f408c26d5e50459375adb59c9212a0c363787292c3d6a8fd71ff",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-tbcd",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 2,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbcd",
+          "texts_sha256": "8445b09e7f90d88b722df4735840ba6210b33189e9f6c34bd84706b2825b3092",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbcd",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "04f9c4e35d404ebf35145e3664f3ecfa5f637c16a141da9471dce2937ac5c01e",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    },
+    "L7-distilled-s2-original-hybrid-aug-cuda-fp32": {
+      "sha256": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+      "model_sha256": null,
+      "seed": 2,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "ba6c37331801f408c26d5e50459375adb59c9212a0c363787292c3d6a8fd71ff",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-aug",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 2,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbc",
+          "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbc",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "dd8ac96a889eb5a2b1258b53c872b7571a4fefbdee753de1dfe9b99dc1c78e00",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    },
+    "L7-distilled-s3-original-hybrid-tbcd-cuda-fp32": {
+      "sha256": "5de5d7843e260392262660f56d54e4075a72ce25c6d6ff78bf2f8063fcc345bc",
+      "model_sha256": null,
+      "seed": 3,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "2a6a1f824256531b9d9faa1e55cc53c5465abc557230d15d62c3f695545690a0",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-tbcd",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 3,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbcd",
+          "texts_sha256": "8445b09e7f90d88b722df4735840ba6210b33189e9f6c34bd84706b2825b3092",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbcd",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "951f547c41a6f8b4a929fc14325c1360f4396e3b55fa1e129df6e816b6786722",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    },
+    "L7-distilled-s3-original-hybrid-aug-cuda-fp32": {
+      "sha256": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+      "model_sha256": null,
+      "seed": 3,
+      "config": {
+        "training": {
+          "alpha": 0.7,
+          "batch_order_sha256": "2a6a1f824256531b9d9faa1e55cc53c5465abc557230d15d62c3f695545690a0",
+          "batch_size_soft_cap": 32,
+          "candidate_pool": {
+            "contract": {
+              "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+              "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+              "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+              "top_k": 200,
+              "unjudged_label_assumption": {
+                "gain": 0.0,
+                "origin": "assumed_irrelevant; not a human judgment",
+                "weight": 0.1
+              }
+            },
+            "format": "esci-student-pool-v1",
+            "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "n_pairs": 3528804,
+            "n_queries": 16820,
+            "n_queries_without_retrieved_candidates": 0,
+            "n_unjudged_assumed": 3191511,
+            "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "preparation": {
+              "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "catalog_key": {
+                "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+                "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+              },
+              "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+              "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+              "query_shard_size": 100,
+              "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+              "system": "B-hybrid-rrf",
+              "top_k": 200,
+              "unjudged_weight": 0.1
+            },
+            "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+            "split": "train"
+          },
+          "classifier_initialization": "same pretrained scalar head for matched arms",
+          "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "epochs": 1,
+          "experiment": "original-hybrid-aug",
+          "loss": "margin-mse",
+          "lr": 2e-05,
+          "max_length": 64,
+          "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+          "seed": 3,
+          "smoke": false,
+          "source": {
+            "files": {
+              "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+              "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+              "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+              "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+              "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            },
+            "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+          },
+          "stop_at": 16820,
+          "teacher": {
+            "contract": {
+              "checkpoints": {
+                "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+                "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+              },
+              "epochs": 1,
+              "float32_matmul_precision": "highest",
+              "max_lengths": {
+                "f0": 320,
+                "f1": 320
+              },
+              "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+              "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+              "score": "fp32 four-class logits, float64 expected gain",
+              "shard_size": 8192,
+              "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+              "teacher_code_sha256": {
+                "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+                "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+              },
+              "teacher_fingerprints": {
+                "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+                "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+              }
+            },
+            "execution_profiles": {
+              "f0": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 308.57212926151385,
+                "n_distinct_inputs": 1773336,
+                "n_pairs": 1775010,
+                "pairs_per_second": 308.86341627332877,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21191486245147914,
+                "wall_seconds": 5746.9091724000245
+              },
+              "f1": {
+                "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+                "distinct_inputs_per_second": 310.99721646749106,
+                "n_distinct_inputs": 1752116,
+                "n_pairs": 1753794,
+                "pairs_per_second": 311.2950582366619,
+                "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+                "truncation_fraction": 0.21393675654039185,
+                "wall_seconds": 5633.863929399995
+              }
+            },
+            "format": "esci-student-pseudo-labels-v1",
+            "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+            "proof": {
+              "halves": {
+                "f0": {
+                  "scored": 8463,
+                  "shared": 0,
+                  "trained": 8357
+                },
+                "f1": {
+                  "scored": 8357,
+                  "shared": 0,
+                  "trained": 8463
+                }
+              },
+              "pairs": 3528804,
+              "shared": 0
+            },
+            "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "temperature": 2.0,
+          "template": "tbc",
+          "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+          "variant": "distilled",
+          "weight_decay": 0.01
+        },
+        "backend": "torch-cuda-fp32",
+        "runtime_identity": {
+          "sources_sha256": {
+            "student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+            "commands/student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+            "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+            "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+            "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+            "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+            "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+            "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+          },
+          "versions": {
+            "numpy": "2.5.4",
+            "polars": "2.1.0",
+            "pyarrow": "26.0.0",
+            "torch": "2.14.1+cu130",
+            "transformers": "5.21.0",
+            "tokenizers": "0.23.3",
+            "filelock": "4.2.4"
+          },
+          "python": "3.12.14",
+          "gpu": {
+            "device": "cuda:0",
+            "name": "NVIDIA GeForce RTX 5070 Ti",
+            "capability": [
+              12,
+              0
+            ],
+            "total_memory": 17066360832,
+            "torch_cuda": "13.0",
+            "cudnn": 92400
+          },
+          "backend": "torch-cuda-fp32",
+          "threads": 2,
+          "polars_threads": 2,
+          "numerical_settings": {
+            "dtype": "float32",
+            "attention": "eager",
+            "eval": true,
+            "inference_mode": true,
+            "float32_matmul_precision": "highest",
+            "matmul_tf32": false,
+            "cudnn_tf32": false,
+            "autocast": false,
+            "batch_size": 20,
+            "truncation": "longest_first",
+            "padding": "per-query chunk",
+            "max_length": 64
+          }
+        },
+        "scoring_closure_sha256": "28fcaa3cce70740cc426c80c6c5769765c3158072e340f24817270ab408294d3",
+        "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "parity_sha256": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+        "batch_size": 20,
+        "threads": 2,
+        "template": "tbc",
+        "max_length": 64,
+        "quantized": false,
+        "batching": "one query at a time, product_id order",
+        "score_kind": "raw_scalar",
+        "score_identity": "c01d1a3e218f954289306380e18c76f79ff495facc52913430667717be19d34e",
+        "score_inputs": {
+          "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+          "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+          "catalog_meta_sha256": "b1c4030bf43d7871717871b2d675414b5311c387777f71f5fd939624fa02a912"
+        }
+      }
+    }
+  },
+  "source_sha256": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+  "bootstrap_replicates": 10000
+}

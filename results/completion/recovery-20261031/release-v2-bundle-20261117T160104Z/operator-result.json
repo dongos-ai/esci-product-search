@@ -1,0 +1,51 @@
+{
+  "started_utc": "2026-11-17T16:01:04.343474+00:00",
+  "argv": [
+    "bundle",
+    "--lexical",
+    "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\lexical",
+    "--ltr",
+    "C:\\Users\\researcher\\esci-data\\models\\L5-train-b\\ce343cba2671764dda2b\\lexical-s3.txt",
+    "--dense",
+    "C:\\Users\\researcher\\esci-data\\artifacts\\dense\\trained-mined-s2-22d20f3e7faad9bf",
+    "--query-encoder",
+    "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2\\query-encoder-onnx-fp32",
+    "--fusion",
+    "results/completion/v2-learned-fusion-mined-s2-22d20f3e7faad9bf.json",
+    "--scorer",
+    "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f\\scorer",
+    "--retrieve-k",
+    "500",
+    "--fuse-k",
+    "200",
+    "--rerank-k",
+    "20",
+    "--fp32"
+  ],
+  "status": "original_command_exited",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "source_proof_sha256": "d81aabedba9203cd6e9b7024113b85947a0d7ddce30a4d61a9b9dc41cb6f0d31",
+  "cpus": [
+    6,
+    7
+  ],
+  "threads": 2,
+  "native_cap": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "host_admission": {
+    "physical": 21116915712,
+    "commit": 23304237056
+  },
+  "cli_exit_code": 0,
+  "process_memory": {
+    "working_set_bytes": 2381213696,
+    "peak_working_set_bytes": 6889680896,
+    "private_commit_bytes": 2713202688,
+    "peak_commit_bytes": 7243796480
+  },
+  "wall_seconds": 17.791044900004636,
+  "ended_utc": "2026-11-17T16:01:22.134453+00:00"
+}

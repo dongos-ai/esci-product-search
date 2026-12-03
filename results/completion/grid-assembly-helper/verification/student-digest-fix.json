@@ -1,0 +1,107 @@
+{
+  "format": "esci-grid-assembly-student-digest-fix-verification-v1",
+  "scope": "Completion-only producer-encoding correction; no real plan retry, model, Parquet, qrels or GPU job by this agent",
+  "actual_refusal": {
+    "provenance": "Root-reported real execution; not rerun or fabricated by this agent",
+    "selector": "results/student_checkpoint_selection.json",
+    "selector_sha256": "5b761b7dcec6843fc8caf129e2f45cf26055483458ac0782f1ae48118864f273",
+    "selected_variant": "distilled",
+    "selected_seed": 3,
+    "request_data_relative": "artifacts/operating-grid/v1/assembly-request.json",
+    "request_sha256": "c621589e48adf14b29d5ed337fca13c6ea8288375fbbbfed11e0ba1c42109a58",
+    "command": "assemble_grid.py plan",
+    "refusal": "selected summary differs from the receipt's complete original tbc/64 checkpoint",
+    "cause": "Default-spaced helper JSON digest was used for a compact frozen student recipe identity",
+    "correct_training_fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+    "wrong_spaced_digest_prefix": "059909ce",
+    "root_reported_other_selected_checks_matched": true,
+    "root_reported_actual_plan_artifacts_written": false,
+    "request_and_actual_receipts_modified": false
+  },
+  "fix": {
+    "separate_function": "student_digest",
+    "compact_boundaries": [
+      "student training recipe",
+      "student export contract",
+      "parent/prefix trace contract",
+      "prefix-gate private input contract"
+    ],
+    "changed_consumer_calls": 5,
+    "default_spaced_digest_unchanged": true,
+    "spaced_boundaries": [
+      "bundle",
+      "selector receipt",
+      "grid/upstream/cell",
+      "A-proof",
+      "assembly plan/build receipt"
+    ],
+    "strict_request_null_guards_unchanged": true,
+    "core_scripts_policies_modified": false,
+    "ann_helper_modified": false
+  },
+  "verification": {
+    "kind": "Actual bounded synthetic focused run, followed by metadata-only receipt save without rerun",
+    "python": ".venv/Scripts/python.exe",
+    "pytest_argv": [
+      "-q",
+      "results/completion/grid-assembly-helper/test_assemble_grid.py",
+      "results/completion/grid-assembly-helper/test_finalize_evidence.py",
+      "--tb=short"
+    ],
+    "native_memory_cap_bytes": 1073741824,
+    "native_memory_cap_enforced": true,
+    "affinity": [
+      6,
+      7
+    ],
+    "numeric_threads": 2,
+    "cuda_visible_devices": "",
+    "tests_passed": 63,
+    "pytest_seconds": 35.16,
+    "harness_wall_seconds": 35.4879660000006,
+    "peak_private_commit_bytes": 104865792,
+    "peak_working_set_bytes": 79601664,
+    "actual_test_start_utc": null,
+    "red_observations": [
+      "correct compact recipe refused",
+      "self-consistent wrong-spaced recipe accepted",
+      "compact prefix refused",
+      "compact export refused",
+      "compact finalizer trace refused",
+      "compact prefix-gate private input refused"
+    ],
+    "ruff_argv": [
+      "check",
+      "results/completion/grid-assembly-helper/assemble_grid.py",
+      "results/completion/grid-assembly-helper/finalize_evidence.py",
+      "results/completion/grid-assembly-helper/test_assemble_grid.py",
+      "results/completion/grid-assembly-helper/test_finalize_evidence.py",
+      "--output-format",
+      "concise"
+    ],
+    "ruff_status": "All checks passed!",
+    "git_diff_check": "clean",
+    "golden_test": "test_identity_encodings_match_frozen_producers_and_literal_input_bytes",
+    "golden_compact_sha256": "b2aafe0bd14a483139adcf7cde9c70c7f89b5a06ccc1e6d04edbafc6badb2eb2",
+    "golden_spaced_sha256": "e2e4e4b8c7e6485cbef388ab559337907df89a3e3465949692611bb470ce73b0"
+  },
+  "independent_reviews": {
+    "root": "No blocker; exact five consumer changes and separate compact helper reviewed",
+    "student": "No blocker; exact four source/test SHAs, golden producer binding and spaced identity separation reviewed"
+  },
+  "source_hashes": {
+    "results/completion/grid-assembly-helper/assemble_grid.py": "2ea8f8ddc69eca6c8874215ef1793049636e874100affaa519576e96509ca276",
+    "results/completion/grid-assembly-helper/finalize_evidence.py": "39055aa86aa0f3ce4c427574cfde38f9d5e22ddec479a5e56e8cb45ecd0baa3c",
+    "results/completion/grid-assembly-helper/test_assemble_grid.py": "0cf464d116ad0c675ff0413d4a533154dceb6bd4d640b8acd5ce2530030ac8ff",
+    "results/completion/grid-assembly-helper/test_finalize_evidence.py": "078bf6b6b219eb8eee357d56beb67f53296d702e3561834ffc3e7608f92201ab",
+    "results/completion/grid-assembly-helper/README.md": "5503eeb0335ef69fa3ed24bcc2850550ac495c27163b95eb836a22eed158b22f",
+    "results/completion/grid-assembly-helper/student-digest-red.log": "8022964ab4d141238e1576fa708115c5ded169b3828e13c538529ad7a66206b1",
+    "results/completion/grid-assembly-helper/prefix-digest-red.log": "5c9ca0138fd077d57cebf7464111ddb77b03237dd5f3c98df1e34327e9760463",
+    "results/completion/grid-assembly-helper/export-digest-red.log": "300e20983cb42abc267ff8c8ac4787c6c45eebde8dea9c0845d693e36f64a1fa",
+    "results/completion/grid-assembly-helper/finalizer-trace-digest-red.log": "98f8eff6e5018f3913f92e4a9d4e4d069e5c340fdd1410b9103f94a1a0fea300",
+    "results/completion/grid-assembly-helper/finalizer-private-digest-red.log": "9ec04f56c8887e549701f550f45bea12b4c30801a7e35e73273479003cc39b73",
+    "results/completion/grid-assembly-helper/student-digest-green.log": "96b8acde3cfb664c4ff49304b025bf27f3f8aaeaab6c545d60b2dfd4373d6581",
+    "results/completion/grid-assembly-helper/student-digest-ruff.log": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0",
+    "results/completion/grid-assembly-helper/verification/README.txt": "aaf0fa4fc874f6e5aa0e609eaad3c767db3ee3b5173d1051f82bf79df6ccf74b"
+  }
+}

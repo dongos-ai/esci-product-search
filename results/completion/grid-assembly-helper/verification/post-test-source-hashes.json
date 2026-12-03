@@ -1,0 +1,14 @@
+{
+  "source": "Existing machine-returned Get-FileHash output, exec chunk154af1; values copied without rerunning tests or Ruff",
+  "repository": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search",
+  "after_pytest_session": 73219,
+  "sha256": {
+    "results/completion/grid-assembly-helper/finalize_evidence.py": "0e964ba46dfa41f47c3153276d4c956bde0affe999931a0626d82c7efa94a2e6",
+    "results/completion/grid-assembly-helper/test_finalize_evidence.py": "752d7bf36bc9700952e98a9622693958978850bed8f4accdfe53f38c68f4d78e",
+    "results/completion/grid-assembly-helper/README.md": "9a6ab8ca5cbbf68b7658bde958b38dde6aed2737a7b0e399c508ffec94638273",
+    "src/esci_search/student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "src/esci_search/retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+    "src/esci_search/retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100"
+  }
+}
+

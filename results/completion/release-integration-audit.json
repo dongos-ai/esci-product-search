@@ -1,0 +1,451 @@
+{
+  "format": "esci-release-integration-audit-v1",
+  "as_of_utc": "2026-10-31T04:43:16.491618+00:00",
+  "scope": "small source, JSON metadata, logs and run-pair presence; separate BM25 audit checks actual output coverage/hash",
+  "no_final_family_read_invoked": true,
+  "no_test_judgments_read": true,
+  "no_test_metrics_computed": true,
+  "no_models_loaded_or_cuda_by_audit": true,
+  "source_scripts_edited": false,
+  "frozen_source_count": 94,
+  "frozen_sources_all_match": true,
+  "pinned_metadata_hashes": {
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_research_block.py": "ee3865c2052b135986593865b029ed3d988d0f6b7a60893fcabd2cb3cc2f8c0d",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\prepare_preregistration.py": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\retriever_prospective_selection.json": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\docs\\remaining-experiments.md": "05ab1871afadd8b766cc84c3d8d9db120a57ffffbc2f5c0c18e2dc63a5790076",
+    "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\profile-mined-s1\\training.json": "bfd036270c361b85c61fad1c134300e4c51cd23a0f05c5efb4a2c1d2c974e798",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug\\progress.json": "f46247c19ae5d8dd6a329b83f98aca1146effe06898e45f3ac61935e6040c22e",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug\\train_summary.json": "f6884bf769975b5f5ff7f05cc947352d9286d13863bdab77e83136712ad10cc0",
+    "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200\\pool.json": "02fb303e47c99690d0d19c11d52152d18056d2a687e1a194836e8d9e973172e4"
+  },
+  "research_block": {
+    "directory": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T042350Z-48064",
+    "status": "running",
+    "requested_minutes": 360.0,
+    "stage_counts": {
+      "retriever-profile": 1,
+      "label-twins": 3,
+      "pool-targets": 1,
+      "student-matrix": 21,
+      "retriever-fits": 9,
+      "catalog-embeddings": 9
+    },
+    "student_fit_count": 24,
+    "student_fits": [
+      "label-s1-original-hybrid-aug",
+      "label-s2-original-hybrid-aug",
+      "label-s3-original-hybrid-aug",
+      "distilled-s1-original-hybrid-aug",
+      "distilled-s2-original-hybrid-aug",
+      "distilled-s3-original-hybrid-aug",
+      "distilled-s1-original-judged",
+      "distilled-s2-original-judged",
+      "distilled-s3-original-judged",
+      "label-s1-original-hybrid-binary-bce",
+      "label-s2-original-hybrid-binary-bce",
+      "label-s3-original-hybrid-binary-bce",
+      "label-s1-original-hybrid-gain-mse",
+      "label-s2-original-hybrid-gain-mse",
+      "label-s3-original-hybrid-gain-mse",
+      "label-s1-original-hybrid-class-ce",
+      "label-s2-original-hybrid-class-ce",
+      "label-s3-original-hybrid-class-ce",
+      "distilled-s1-original-hybrid-tbcb",
+      "distilled-s2-original-hybrid-tbcb",
+      "distilled-s3-original-hybrid-tbcb",
+      "distilled-s1-original-hybrid-tbcd",
+      "distilled-s2-original-hybrid-tbcd",
+      "distilled-s3-original-hybrid-tbcd"
+    ],
+    "completion_scope": "declared checked training/profile/embedding artifacts only; no held-label reads, evaluation, ANN or ONNX jobs; not final-project completion"
+  },
+  "student_policy": {
+    "schema_version": 1,
+    "phase": "selection_clarification_before_full_student_fits",
+    "declared_utc": "2026-10-31T04:14:38+00:00",
+    "scope": "Original 24-fit campaign; diagnostics and prior KL recipe excluded",
+    "planned_fits": 24,
+    "full_fits_complete_at_declaration": 0,
+    "student_source_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "campaign_runner_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+    "primary_checkpoint": "Original augmented distilled tbc/64 checkpoint: median development full-list nDCG among seeds 1, 2, 3; sort(value,seed), take middle",
+    "matched_test_twin": "Use the same selected primary distilled seed S for its label MarginMSE twin, preserving initialization/query/pair/order/optimizer matching. This control is not called the label arm's own median.",
+    "judged_only_control": "All 3 matched seeds reported on dev; any conditional test control uses primary distilled seed S",
+    "other_seeded_references": "Independent recipe references use their own predeclared median-dev seed, except fixed targeted-fix seed 1",
+    "compression_pair": "Served A run is exactly the selected FP32 or int8 export run. The paired export comparison shares trained weights, inference cap, per-query batch cap and scoretag.",
+    "operating_choice": "Choose and record the deployment operating point and any label fallback using development evidence only; freeze exact choices/trial counts before any final family read",
+    "procedure_effect_rule": "All 3 matched seed differences share sign and abs(mean)>2*seed SE; query intervals do not replace training-seed variation",
+    "test_claims": "Conditional on prospectively frozen checkpoints; no final test family read at declaration"
+  },
+  "retriever_policy_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+  "retriever_profile": {
+    "status": "profile-complete",
+    "global_step": 10,
+    "planned_steps": 10,
+    "fingerprint": "93419958f75fbc260bc9b883e31b12653cd3c64cb3d4bd1d062a955cb302bd35",
+    "checkpoint_identity": "a11e077d812bb3b9df878bb3786d61334860fda708e4f98ee15ef409924c5f56",
+    "registered_recipe_metadata_checks_pass": true,
+    "model_file_hashes_rechecked_by_this_audit": false
+  },
+  "first_student": {
+    "progress": {
+      "execution_sessions": [
+        {
+          "device": "cuda",
+          "ended_step": 8394,
+          "gpu_peak_allocated_bytes": 3277541888,
+          "gpu_peak_reserved_bytes": 5817499648,
+          "loop_wall_seconds": 467.95215800000005,
+          "n_pairs": 1761516,
+          "pairs_per_second": 3764.307888927397,
+          "scope": "loop includes tokenization, transfers, optimization and intervening checkpoints; setup includes input validation/model/checkpoint loading; final serialization excluded",
+          "setup_wall_seconds": 12.064282600000297,
+          "started_step": 0,
+          "started_utc": "2026-10-31T04:26:27Z",
+          "steps_per_second": 17.937731147293906,
+          "threads": 2
+        },
+        {
+          "device": "cuda",
+          "ended_step": 16820,
+          "gpu_peak_allocated_bytes": 2901332480,
+          "gpu_peak_reserved_bytes": 6931087360,
+          "loop_wall_seconds": 452.67318250000244,
+          "n_pairs": 1767288,
+          "pairs_per_second": 3904.11464235567,
+          "scope": "loop includes tokenization, transfers, optimization and intervening checkpoints; setup includes input validation/model/checkpoint loading; final serialization excluded",
+          "setup_wall_seconds": 12.24675759999809,
+          "started_step": 8394,
+          "started_utc": "2026-10-31T04:34:29Z",
+          "steps_per_second": 18.613870504687902,
+          "threads": 2
+        }
+      ],
+      "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+      "smoke": false,
+      "status": "complete",
+      "step": 16820,
+      "stop_at": 16820
+    },
+    "final_summary": {
+      "created_utc": "2026-10-31T04:42:14Z",
+      "execution_sessions": [
+        {
+          "device": "cuda",
+          "ended_step": 8394,
+          "gpu_peak_allocated_bytes": 3277541888,
+          "gpu_peak_reserved_bytes": 5817499648,
+          "loop_wall_seconds": 467.95215800000005,
+          "n_pairs": 1761516,
+          "pairs_per_second": 3764.307888927397,
+          "scope": "loop includes tokenization, transfers, optimization and intervening checkpoints; setup includes input validation/model/checkpoint loading; final serialization excluded",
+          "setup_wall_seconds": 12.064282600000297,
+          "started_step": 0,
+          "started_utc": "2026-10-31T04:26:27Z",
+          "steps_per_second": 17.937731147293906,
+          "threads": 2
+        },
+        {
+          "device": "cuda",
+          "ended_step": 16820,
+          "gpu_peak_allocated_bytes": 2901332480,
+          "gpu_peak_reserved_bytes": 6931087360,
+          "loop_wall_seconds": 452.67318250000244,
+          "n_pairs": 1767288,
+          "pairs_per_second": 3904.11464235567,
+          "scope": "loop includes tokenization, transfers, optimization and intervening checkpoints; setup includes input validation/model/checkpoint loading; final serialization excluded",
+          "setup_wall_seconds": 12.24675759999809,
+          "started_step": 8394,
+          "started_utc": "2026-10-31T04:34:29Z",
+          "steps_per_second": 18.613870504687902,
+          "threads": 2
+        }
+      ],
+      "experiment": "original-hybrid-aug",
+      "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+      "mean_loss": 0.3947819944652319,
+      "provenance": "agent-written",
+      "recipe": {
+        "alpha": 0,
+        "batch_order_sha256": "5506b901e618e1472ba3714f945558d6f5b77a4740f5e61fa3e92b994e42bb02",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 1,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": null,
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "label",
+        "weight_decay": 0.01
+      },
+      "seed": 1,
+      "smoke": false,
+      "source_final": {
+        "files": {
+          "config.json": "1e2aa7f2aba7c61b00b023d1d628af8dc939f43e3b09fdafcebae459b5614bb3",
+          "model.safetensors": "9fdac970e270017c9694d4a49b773fcc8bf59a03fb9a69dbcaee9e22b8f859f5",
+          "tokenizer.json": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+          "tokenizer_config.json": "c5c44853f33057f246b865bd4a6acecd7f4b6b6f5bf8251ec60c949cec3f00b8"
+        },
+        "sha256": "de587982b76dc7b038a504670181fb33fd1e815f68b6875c900f9e0a144e3b4f"
+      },
+      "status": "complete",
+      "steps": 16820,
+      "train_pairs": 3528804,
+      "train_queries": 16820,
+      "variant": "label"
+    },
+    "full_recipe_metadata_checks_pass": true,
+    "observed_partial_resume": {
+      "first_session_end": 8394,
+      "second_session_start": 8394,
+      "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd"
+    }
+  },
+  "augmented_teacher_targets_present": false,
+  "roles": {
+    "served": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "teacher": {
+      "reference": "A/L6-teacher",
+      "status": "dev_test_files_present",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "best_l3": {
+      "reference": "A/L3-bge-reranker-v2-m3",
+      "status": "dev_test_files_present",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "readme": {
+      "reference": "A/L4-readme-s2",
+      "status": "dev_test_files_present",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "distilled": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "label_twin": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "fp32_student": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "int8_student": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "bm25_A": {
+      "reference": "A/L1-bm25-tuned",
+      "status": "dev_test_files_present",
+      "selection_status": "fixed"
+    },
+    "fix": {
+      "reference": "A/L5-lambdamart-s1",
+      "status": "dev_test_files_present",
+      "selection_status": "fixed"
+    },
+    "no_fix": {
+      "reference": "A/L5-lambdamart-noneg-s1",
+      "status": "dev_test_files_present",
+      "selection_status": "fixed"
+    },
+    "fused": {
+      "reference": "B/B-hybrid-rrf",
+      "status": "dev_test_files_present",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "bm25_B": {
+      "reference": "B/B-bm25",
+      "status": "dev_test_files_present",
+      "selection_status": "fixed"
+    },
+    "finetuned_dense": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    },
+    "base_dense": {
+      "reference": "B/B-dense",
+      "status": "dev_test_files_present",
+      "selection_status": "fixed"
+    },
+    "final_pipeline": {
+      "reference": null,
+      "status": "pending_selection_or_artifact",
+      "selection_status": "current_candidate_needs_final_semantic_review"
+    }
+  },
+  "readme_dev_ndcg": {
+    "1": 0.8518879570971369,
+    "2": 0.8528466249280391,
+    "3": 0.8529441171630886
+  },
+  "inventory": {
+    "A": {
+      "both": [
+        "L0-expected-random",
+        "L1-bm25-tuned",
+        "L1-bm25-untuned",
+        "L2-bge-small-zs",
+        "L2-minilm-l12-zs",
+        "L3-bge-reranker-v2-m3",
+        "L3-msmarco-minilm-l12",
+        "L3-msmarco-minilm-l6",
+        "L4-readme-h400-s1",
+        "L4-readme-h400-s2",
+        "L4-readme-h400-s3",
+        "L4-readme-s1",
+        "L4-readme-s2",
+        "L4-readme-s3",
+        "L5-fused-lambdamart-s1",
+        "L5-fused-lambdamart-s2",
+        "L5-fused-lambdamart-s3",
+        "L5-lambdamart-cosine-s3",
+        "L5-lambdamart-noneg-s1",
+        "L5-lambdamart-noneg-s2",
+        "L5-lambdamart-noneg-s3",
+        "L5-lambdamart-s1",
+        "L5-lambdamart-s2",
+        "L5-lambdamart-s3",
+        "L6-teacher"
+      ],
+      "dev_only": [
+        "L3-minilm-l6-tbc-l128-onnx-fp32",
+        "L3-minilm-l6-tbc-l128-onnx-int8",
+        "L3-minilm-l6-tbc-l32-onnx-fp32",
+        "L3-minilm-l6-tbc-l32-onnx-int8",
+        "L3-minilm-l6-tbc-l64-onnx-fp32",
+        "L3-minilm-l6-tbc-l64-onnx-int8",
+        "L5-lambdamart-cosine-s1",
+        "L5-lambdamart-cosine-s2",
+        "L6-teacher-f0",
+        "L6-teacher-f1"
+      ],
+      "test_only": [
+        "L4-readme-full-s1",
+        "L4-readme-full-s2",
+        "L4-readme-full-s3"
+      ]
+    },
+    "B": {
+      "both": [
+        "B-bm25",
+        "B-dense",
+        "B-fused-ltr-s1",
+        "B-fused-ltr-s2",
+        "B-fused-ltr-s3",
+        "B-hybrid-rrf"
+      ],
+      "dev_only": [
+        "B-hybrid-rrf-w0.25-dedup",
+        "B-hybrid-rrf-w0.25-keep",
+        "B-hybrid-rrf-w0.5-dedup",
+        "B-hybrid-rrf-w0.5-keep",
+        "B-hybrid-rrf-w1-dedup",
+        "B-hybrid-rrf-w1-keep",
+        "B-hybrid-rrf-w2-dedup",
+        "B-hybrid-rrf-w2-keep",
+        "B-hybrid-rrf-w4-dedup",
+        "B-hybrid-rrf-w4-keep",
+        "B-ltr-lexical-s1"
+      ],
+      "test_only": []
+    }
+  },
+  "bm25_gap_closure": "results/completion/bm25-test-runs.json",
+  "hypothesis_tests": {
+    "F1.1": "superiority lower irrelevant@4",
+    "F1.2": "superiority higher ndcg",
+    "F1.3": "superiority higher ndcg",
+    "F1.4": "noninferiority ndcg delta_total",
+    "F1.5": "noninferiority ndcg delta_total",
+    "F1.6": "two_sided ndcg",
+    "F1.7": "tost ndcg delta_int8",
+    "F1.8": "two_sided clustered dcg@10_lower",
+    "F2.1": "two_sided clustered dcg@10_lower",
+    "F2.2": "two_sided clustered dcg@10_lower"
+  },
+  "registration_generated_by_this_audit": false,
+  "checklist": "docs/release-integration-checklist.md",
+  "remaining_actions": [
+    "complete registered fits and OOF targets",
+    "complete learned ANN selection and separate paired fold1 LTR branch",
+    "complete full-population canonical L7 and learned/final B dev,test runs",
+    "choose dev-only operating point and matched compression exports",
+    "freeze all intended descriptive references before final family read",
+    "prepare and semantically review joint registration with real trial counts and evidence",
+    "run final immutable-bundle HTTP and refresh closed-ledger cost report"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "format": "esci-grid-assembly-request-v1",
+  "runtime_repo": "REQUIRED_ABSOLUTE_INTEGRATED_REPOSITORY",
+  "data_root": "C:/Users/researcher/esci-data",
+  "python": "REQUIRED_ABSOLUTE_EXISTING_VENV/Scripts/python.exe",
+  "selection": {
+    "path": "REQUIRED_ACTUAL_student_checkpoint_selection.json",
+    "sha256": "REQUIRED_ACTUAL_SHA256"
+  },
+  "parents": {
+    "path": "REQUIRED_ACTUAL_v1-pre-ce-parents.json",
+    "sha256": "REQUIRED_ACTUAL_SHA256"
+  },
+  "prefixes": {
+    "path": "REQUIRED_ACTUAL_v1-pre-ce-prefixes.json",
+    "sha256": "REQUIRED_ACTUAL_SHA256"
+  },
+  "exports": {
+    "32": {
+      "path": "REQUIRED_ACTUAL_PAIRED_EXPORT_DIRECTORY_L32",
+      "manifest_sha256": "REQUIRED_ACTUAL_SHA256"
+    },
+    "64": {
+      "path": "REQUIRED_ACTUAL_PAIRED_EXPORT_DIRECTORY_L64",
+      "manifest_sha256": "REQUIRED_ACTUAL_SHA256"
+    },
+    "128": {
+      "path": "REQUIRED_ACTUAL_PAIRED_EXPORT_DIRECTORY_L128",
+      "manifest_sha256": "REQUIRED_ACTUAL_SHA256"
+    }
+  },
+  "references": {
+    "teacher": {
+      "system": "L6-teacher",
+      "sha256": "REQUIRED_ACTUAL_DEV_PARQUET_SHA256",
+      "sidecar_sha256": "REQUIRED_ACTUAL_DEV_SIDECAR_SHA256"
+    },
+    "l4": {
+      "system": "L4-readme-s2",
+      "sha256": "REQUIRED_ACTUAL_DEV_PARQUET_SHA256",
+      "sidecar_sha256": "REQUIRED_ACTUAL_DEV_SIDECAR_SHA256"
+    },
+    "bm25_b": {
+      "system": "B-bm25",
+      "sha256": "REQUIRED_ACTUAL_DEV_PARQUET_SHA256",
+      "sidecar_sha256": "REQUIRED_ACTUAL_DEV_SIDECAR_SHA256"
+    }
+  },
+  "bundle_output": "REQUIRED_ABSOLUTE_REVIEWED_BUNDLE_OUTPUT_DIRECTORY",
+  "gate_output": "REQUIRED_ABSOLUTE_FUTURE_PAIRED_GATE_REPORT_DIRECTORY"
+}

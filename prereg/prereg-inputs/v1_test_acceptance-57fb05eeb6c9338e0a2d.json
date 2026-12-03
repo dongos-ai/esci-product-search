@@ -1,0 +1,40 @@
+{
+  "status": "verified",
+  "verified_utc": "2026-11-17T03:17:47.214963+00:00",
+  "format": "esci-original-v1-test-numerical-acceptance-v1",
+  "scoring_evidence": "selected-v1-test-publication-20261116.json",
+  "bundle_id": "0c0a26f9a7e8c7c3d928061f",
+  "test_result": {
+    "run_sha256": "7f606a9fe7bd34f09f2e08bbe3d46c1f0533a592c6368bb7a8a4ff6a4390108b",
+    "sidecar_sha256": "7bfafa5888491d3723edf915c38271a1b30de7083b67f661370e8eeffefde169"
+  },
+  "test_queries": 8956,
+  "rows": 179120,
+  "max_rank": 20,
+  "legitimate_empty_queries": 0,
+  "fallback_queries": 0,
+  "test_judgments_read": false,
+  "matched_dev_test_provenance": true,
+  "raw_inputs_sha256": {
+    "C:\\Users\\researcher\\esci-data\\prepared\\us_test_candidates.parquet": "5f6e46c4105c8f9a9028d6e86e78d6ff32ee91c4d28dbb157600f645be3078d3",
+    "C:\\Users\\researcher\\esci-data\\runs\\B\\test\\B-final-v1-0c0a26f9a7e8c7c3d928061f.parquet": "7f606a9fe7bd34f09f2e08bbe3d46c1f0533a592c6368bb7a8a4ff6a4390108b",
+    "C:\\Users\\researcher\\esci-data\\runs\\B\\test\\B-final-v1-0c0a26f9a7e8c7c3d928061f.json": "7bfafa5888491d3723edf915c38271a1b30de7083b67f661370e8eeffefde169",
+    "C:\\Users\\researcher\\esci-data\\runs\\B\\dev\\B-final-v1-0c0a26f9a7e8c7c3d928061f.json": "a7d2994203c6f2982257acb93aed89718995ebb590a7f0606db76c9faea8653b",
+    "C:\\Users\\researcher\\esci-data\\artifacts\\serving-runs\\test\\B-final-v1-0c0a26f9a7e8c7c3d928061f\\progress.json": "9db22c539271fa3130406dbc304ab83ef54cdaba3471c399349752ace33db727"
+  },
+  "cap": {
+    "bytes": 2147483648,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpus": [
+    6,
+    7
+  ],
+  "memory": {
+    "working_set_bytes": 191737856,
+    "peak_working_set_bytes": 195264512,
+    "private_commit_bytes": 279527424,
+    "peak_commit_bytes": 282824704
+  }
+}

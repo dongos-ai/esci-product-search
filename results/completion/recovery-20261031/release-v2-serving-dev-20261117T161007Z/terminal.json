@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-17T16:10:07.9640885+00:00",
+  "ended_utc": "2026-11-17T16:12:57.7580876+00:00",
+  "window_end_utc": "2026-11-17T17:26:00.0000000+00:00",
+  "exit_code": 0,
+  "stdout_sha256": "6421bf980ffcc3bb2783200d2d067a5eabeec2eca3e500a4916c3b5f2a02c85a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "request_sha256": "29f0410a794f26a087786f754014fde482c9bfe688bf6da91b9aa2e38c092e7d",
+  "operator_sha256": "831b45ba8b5ba62d8a5525e09c8143c612715cb3ba7e2cef56b672f7c5a65e76"
+}

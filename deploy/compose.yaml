@@ -1,0 +1,31 @@
+services:
+  search:
+    image: esci-search-cpu:reviewed
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    platform: linux/amd64
+    cpus: 2.0
+    cpuset: "${ESCI_CPUSET:?set exactly two supported logical CPU IDs}"
+    mem_limit: 12g
+    memswap_limit: 12g
+    pids_limit: 128
+    read_only: true
+    user: "10001:10001"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=128m
+    environment:
+      ESCI_EXPECTED_BUNDLE_ID: "${ESCI_EXPECTED_BUNDLE_ID:?set frozen 24-character bundle ID}"
+    volumes:
+      - type: bind
+        source: "${ESCI_BUNDLE_HOST:?set absolute immutable bundle directory}"
+        target: /bundle
+        read_only: true
+    ports:
+      - "127.0.0.1:8080:8080"
+    networks: [private]
+networks:
+  private:
+    internal: true

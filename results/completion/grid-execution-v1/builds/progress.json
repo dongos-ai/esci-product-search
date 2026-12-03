@@ -1,0 +1,1039 @@
+{
+  "plan_sha256": "db803a85d9f3edc545a9aa2fe9d9970f66f9b723c037784d3711ee064b3b5383",
+  "format": "esci-grid-build-execution-v1",
+  "records": [
+    {
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l32-fp32"
+      ],
+      "receipt_sha256": null,
+      "started_utc": "2026-10-31T11:43:14.7113584Z",
+      "exit_code": 3,
+      "process_wall_seconds": 0.3611039,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l32-fp32.log",
+      "ended_utc": "2026-10-31T11:43:15.0724623Z",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l32-fp32.json",
+      "log_sha256": "6a27b007a3154e5488db0e62836585efb1b42ce95615066326424038c015d9e9",
+      "task_id": "ltr-k10-l32-fp32"
+    },
+    {
+      "task_id": "ltr-k10-l32-fp32",
+      "receipt_sha256": "87868be396f6751be5835f3c71a39ca70f5cc207e1ecffc04b092791e0a1f9eb",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T11:46:45Z",
+        "physical_free_bytes": 17605005312,
+        "physical_free_gib": 16.395938873291016,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 2,
+      "ended_utc": "2026-10-31T11:47:10.8236379Z",
+      "process_wall_seconds": 25.8015397,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l32-fp32.attempt-002.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T11:46:45.0220982Z"
+    },
+    {
+      "task_id": "ltr-k10-l32-int8",
+      "receipt_sha256": "494fd81fe400229df07936abc8316bcbc798b9b9ecf1b1b985d99cd22297fc1e",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T11:47:10Z",
+        "physical_free_bytes": 16855818240,
+        "physical_free_gib": 15.698204040527344,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T11:47:35.9938217Z",
+      "process_wall_seconds": 25.0464463,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T11:47:10.9473754Z"
+    },
+    {
+      "task_id": "ltr-k10-l64-fp32",
+      "receipt_sha256": "636eb37c49e3a5bb46b1ab2cba8f7082a8ef59e9fe256dd331848e4f0d88fb43",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T11:47:36Z",
+        "physical_free_bytes": 16997171200,
+        "physical_free_gib": 15.829849243164062,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T11:48:00.5634975Z",
+      "process_wall_seconds": 24.4751012,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T11:47:36.0883963Z"
+    },
+    {
+      "task_id": "ltr-k10-l64-int8",
+      "receipt_sha256": "720b2377729d9e1dd7377c8a0fe4ec567883768684821c155b4be54928359919",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T11:48:00Z",
+        "physical_free_bytes": 15750946816,
+        "physical_free_gib": 14.669212341308594,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T11:48:25.2326649Z",
+      "process_wall_seconds": 24.5791064,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T11:48:00.6535585Z"
+    },
+    {
+      "task_id": "ltr-k10-l128-fp32",
+      "receipt_sha256": "a1b40bae34289e8053c39e050b62e8d94fbcda2021a7d648d9c6cd432d4e5a02",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T11:55:56Z",
+        "physical_free_bytes": 16351367168,
+        "physical_free_gib": 15.228397369384766,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T11:56:21.5374561Z",
+      "process_wall_seconds": 24.8404461,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T11:55:56.6970100Z"
+    },
+    {
+      "task_id": "ltr-k10-l128-int8",
+      "receipt_sha256": "999179518b5c7a2866015deabf9bde075e937d85c0b3958324723da38b226b9e",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:02:22Z",
+        "physical_free_bytes": 18337046528,
+        "physical_free_gib": 17.07770538330078,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:02:46.8641324Z",
+      "process_wall_seconds": 24.2479827,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k10-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k10-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k10-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:02:22.6161497Z"
+    },
+    {
+      "task_id": "ltr-k20-l32-fp32",
+      "receipt_sha256": "3a11430b2fae5056158a46b28d48bffe16bb4b4c80d2b76bcd05f2ef29896594",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:02:46Z",
+        "physical_free_bytes": 17007009792,
+        "physical_free_gib": 15.839012145996094,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:03:12.2528579Z",
+      "process_wall_seconds": 25.2974403,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l32-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:02:46.9554176Z"
+    },
+    {
+      "task_id": "ltr-k20-l32-int8",
+      "receipt_sha256": "a8b2ecce3d9067b591978408d2445e42de8d534ba33a1bd06605e712894c23b7",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:03:12Z",
+        "physical_free_bytes": 17099853824,
+        "physical_free_gib": 15.925479888916016,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:03:37.8707808Z",
+      "process_wall_seconds": 25.5228073,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:03:12.3479735Z"
+    },
+    {
+      "task_id": "ltr-k20-l64-fp32",
+      "receipt_sha256": "5396fb534e353640b5893991d82b76cc289b8f204f98a2490fdafd3713182734",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:03:37Z",
+        "physical_free_bytes": 17247268864,
+        "physical_free_gib": 16.06277084350586,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:04:03.0939072Z",
+      "process_wall_seconds": 25.1276323,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:03:37.9662749Z"
+    },
+    {
+      "task_id": "ltr-k20-l64-int8",
+      "receipt_sha256": "8d247c5bc7d0df79d0a62c23dc167dc50cb61f0a01f75fdd2caf183fecc12b37",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:04:03Z",
+        "physical_free_bytes": 17244467200,
+        "physical_free_gib": 16.060161590576172,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:04:28.4901760Z",
+      "process_wall_seconds": 25.3031545,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:04:03.1870215Z"
+    },
+    {
+      "task_id": "ltr-k20-l128-fp32",
+      "receipt_sha256": "332a3a64d1a7471bc684a0d8a529b616dfc70e2aff0a61a8c38232c5949661a4",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:04:28Z",
+        "physical_free_bytes": 17075855360,
+        "physical_free_gib": 15.903129577636719,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:04:53.7386192Z",
+      "process_wall_seconds": 25.1516248,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:04:28.5869944Z"
+    },
+    {
+      "task_id": "ltr-k20-l128-int8",
+      "receipt_sha256": "9ec0fab119299b8cafd71394ce68137f21ea9a68ccd886db82f0cf52752099ca",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:04:53Z",
+        "physical_free_bytes": 17128280064,
+        "physical_free_gib": 15.951953887939453,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:05:18.9184724Z",
+      "process_wall_seconds": 25.0875831,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k20-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k20-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k20-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:04:53.8308893Z"
+    },
+    {
+      "task_id": "ltr-k50-l32-fp32",
+      "receipt_sha256": "fa88b9898fea9d5b227682b38d5f5f8ca81b154052302b2d13a906a68e5e0336",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:05:19Z",
+        "physical_free_bytes": 17132359680,
+        "physical_free_gib": 15.955753326416016,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:05:44.2024958Z",
+      "process_wall_seconds": 25.1904825,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l32-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:05:19.0120133Z"
+    },
+    {
+      "task_id": "ltr-k50-l32-int8",
+      "receipt_sha256": "7282f0f10f10dbeb803a47169288794598f6dbf937af2c559aa12cebb715a8b2",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:05:44Z",
+        "physical_free_bytes": 15841185792,
+        "physical_free_gib": 14.753253936767578,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:06:09.2290485Z",
+      "process_wall_seconds": 24.9392811,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:05:44.2897674Z"
+    },
+    {
+      "task_id": "ltr-k50-l64-fp32",
+      "receipt_sha256": "32b8ecf3cd9fcdcbcc99d81fd0e81edfa31a337b2ee4fe09c271b6b34541527e",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:13:40Z",
+        "physical_free_bytes": 18534019072,
+        "physical_free_gib": 17.261150360107422,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:14:05.5969261Z",
+      "process_wall_seconds": 24.9947995,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:13:40.6021266Z"
+    },
+    {
+      "task_id": "ltr-k50-l64-int8",
+      "receipt_sha256": "47e1109cb76f8983e6efa807c9d652c10009bb6d6a2404bd6a9884e352da7a47",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:21:06Z",
+        "physical_free_bytes": 18461331456,
+        "physical_free_gib": 17.19345474243164,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:21:31.2151913Z",
+      "process_wall_seconds": 24.3191639,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:21:06.8960274Z"
+    },
+    {
+      "task_id": "ltr-k50-l128-fp32",
+      "receipt_sha256": "ef924b69ff5619e82a97257b473a9c34f50b7704bf60036d410ab34813f3abc1",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:21:31Z",
+        "physical_free_bytes": 17012838400,
+        "physical_free_gib": 15.844440460205078,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:21:56.3481438Z",
+      "process_wall_seconds": 25.0435236,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:21:31.3046202Z"
+    },
+    {
+      "task_id": "ltr-k50-l128-int8",
+      "receipt_sha256": "69088e79a30fc0306792d259a2c12e4b824494e8255876f2e318a5d68a613774",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:21:56Z",
+        "physical_free_bytes": 17015734272,
+        "physical_free_gib": 15.847137451171875,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:22:21.3459347Z",
+      "process_wall_seconds": 24.904927,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\ltr-k50-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "ltr-k50-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\ltr-k50-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:21:56.4410077Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l32-fp32",
+      "receipt_sha256": "b10f0b2920925f8d22f91b2c6acc162713019c16cf29f42230013b2e32ca4178",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:22:21Z",
+        "physical_free_bytes": 17021018112,
+        "physical_free_gib": 15.852058410644531,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:22:47.7886134Z",
+      "process_wall_seconds": 26.3525613,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l32-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:22:21.4360521Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l32-int8",
+      "receipt_sha256": "f418ca7e93a70eaecfbd10a0b849dc45c6943bc3e57a7d033ec27c1f8717271c",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:22:47Z",
+        "physical_free_bytes": 17426194432,
+        "physical_free_gib": 16.229408264160156,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:23:12.1775451Z",
+      "process_wall_seconds": 24.2968707,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:22:47.8806744Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l64-fp32",
+      "receipt_sha256": "4a0443b6781508ee96c7b3ade15dba0385bab5c2ddd63739a833c574669843d7",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:23:12Z",
+        "physical_free_bytes": 17293918208,
+        "physical_free_gib": 16.106216430664062,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:23:40.0205994Z",
+      "process_wall_seconds": 27.7478735,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:23:12.2727259Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l64-int8",
+      "receipt_sha256": "ca5d38b63dc1b8f6e49d93597a82f8ba65986a94d2a398f920d9e117452f9654",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:23:40Z",
+        "physical_free_bytes": 17225531392,
+        "physical_free_gib": 16.042526245117188,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:24:05.8051984Z",
+      "process_wall_seconds": 25.6954818,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:23:40.1097166Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l128-fp32",
+      "receipt_sha256": "3cf9cb1732aad3c1f1abe68512be529ec7eb3acc223ac8c519a821179cad70e3",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:24:05Z",
+        "physical_free_bytes": 17285980160,
+        "physical_free_gib": 16.09882354736328,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:24:32.8115530Z",
+      "process_wall_seconds": 26.9118425,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:24:05.8997105Z"
+    },
+    {
+      "task_id": "no_ltr-k10-l128-int8",
+      "receipt_sha256": "e3b6764b2046d7f0285c40687e1606afe2bfcb0c1ee1abc32225dac20e3d4728",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:24:32Z",
+        "physical_free_bytes": 17530716160,
+        "physical_free_gib": 16.326751708984375,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:25:01.8062602Z",
+      "process_wall_seconds": 28.904953,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k10-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k10-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k10-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:24:32.9013072Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l32-fp32",
+      "receipt_sha256": "52f5bd852dea955b35721c861cf8a8132f1f768f5bbe4e905cd1d88108ca74af",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:25:01Z",
+        "physical_free_bytes": 15962992640,
+        "physical_free_gib": 14.866695404052734,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:25:28.7388389Z",
+      "process_wall_seconds": 26.8470257,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l32-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:25:01.8918132Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l32-int8",
+      "receipt_sha256": "e28a8260065ad5e21f098f8fa4e8b1f22edfa2a48c73feb55bdc2317fd16ff69",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:33:00Z",
+        "physical_free_bytes": 16056643584,
+        "physical_free_gib": 14.953914642333984,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:33:29.2864147Z",
+      "process_wall_seconds": 29.1579039,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:33:00.1285108Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l64-fp32",
+      "receipt_sha256": "73fdaf31c531ecea0e854ef4415e3f62286bca8b1325a98768e83935cbb47ae1",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:40:30Z",
+        "physical_free_bytes": 18573119488,
+        "physical_free_gib": 17.297565460205078,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:40:54.4957617Z",
+      "process_wall_seconds": 23.876543,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:40:30.6192187Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l64-int8",
+      "receipt_sha256": "a7da898ce1a1186be87c9cd193b5ad388f34dd44f3003f419b87ba45af0cad1f",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:40:54Z",
+        "physical_free_bytes": 17718095872,
+        "physical_free_gib": 16.501262664794922,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:41:19.6837073Z",
+      "process_wall_seconds": 25.0914476,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:40:54.5922597Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l128-fp32",
+      "receipt_sha256": "9420458e396b7194a9b4f190ab6f41ccb50f56227c86d855bbdfe46718547e36",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:41:19Z",
+        "physical_free_bytes": 17130508288,
+        "physical_free_gib": 15.954029083251953,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:41:46.9428086Z",
+      "process_wall_seconds": 27.1589372,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:41:19.7838714Z"
+    },
+    {
+      "task_id": "no_ltr-k20-l128-int8",
+      "receipt_sha256": "344943ffb018f3b21b2ac7e858a516db39f935c90b798166a7138e0b3873dc7d",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:41:47Z",
+        "physical_free_bytes": 17285971968,
+        "physical_free_gib": 16.09881591796875,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:42:12.7926865Z",
+      "process_wall_seconds": 25.7580539,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k20-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k20-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k20-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:41:47.0346326Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l32-fp32",
+      "receipt_sha256": "fc69b413a686cc2876262b73d346f1f2c35a32d85c210b9197133760c421f471",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:42:12Z",
+        "physical_free_bytes": 17327616000,
+        "physical_free_gib": 16.13759994506836,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:42:37.2299202Z",
+      "process_wall_seconds": 24.3442917,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l32-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l32-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l32-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:42:12.8856285Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l32-int8",
+      "receipt_sha256": "248c991d32ba1cd0248da120d19e8ce251f412ae26d68addad02e8261b4b91ba",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:42:37Z",
+        "physical_free_bytes": 17125580800,
+        "physical_free_gib": 15.949440002441406,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:43:07.0676826Z",
+      "process_wall_seconds": 29.7457764,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l32-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l32-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l32-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:42:37.3219062Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l64-fp32",
+      "receipt_sha256": "86c0733e65c3be3a1520eb909289b72a4f06a627e42a48bf25fdf5800522273c",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:43:07Z",
+        "physical_free_bytes": 16651153408,
+        "physical_free_gib": 15.50759506225586,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:43:33.7774594Z",
+      "process_wall_seconds": 26.5454935,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l64-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l64-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l64-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:43:07.2319659Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l64-int8",
+      "receipt_sha256": "8ecec93c7ad34f8eb40dc4248038db2d35e1b03af24afe574a37db2bb3518ce2",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:43:33Z",
+        "physical_free_bytes": 16955944960,
+        "physical_free_gib": 15.791454315185547,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:44:01.3683347Z",
+      "process_wall_seconds": 27.5008263,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l64-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l64-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l64-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:43:33.8675084Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l128-fp32",
+      "receipt_sha256": "eee313901d925af57ab754f778c519a17e3c6acb73ff8c5490004f96f96ca979",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:44:01Z",
+        "physical_free_bytes": 17125253120,
+        "physical_free_gib": 15.949134826660156,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:44:33.2435346Z",
+      "process_wall_seconds": 31.7752476,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l128-fp32.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l128-fp32"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l128-fp32.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:44:01.4682870Z"
+    },
+    {
+      "task_id": "no_ltr-k50-l128-int8",
+      "receipt_sha256": "28194f5025556ce5baaa53b981c1b3156077c0a5f8913cd926d78eb0c98c4b45",
+      "prelaunch_resource": {
+        "checked_utc": "2026-10-31T12:44:33Z",
+        "physical_free_bytes": 15902040064,
+        "physical_free_gib": 14.809928894042969,
+        "required_free_gib": 14,
+        "ready": true
+      },
+      "attempt": 1,
+      "ended_utc": "2026-10-31T12:44:58.1108670Z",
+      "process_wall_seconds": 24.7800927,
+      "log": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-execution-v1\\builds\\no_ltr-k50-l128-int8.attempt-001.log",
+      "argv": [
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\grid-assembly-helper\\assemble_grid.py",
+        "build-one",
+        "--plan",
+        "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\plan.json",
+        "--task-id",
+        "no_ltr-k50-l128-int8"
+      ],
+      "log_sha256": "0327df1e6d34606e8a97de7716bd8929f81975ff5ab6a147ee6c390a4a267444",
+      "receipt": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-v1\\receipts\\no_ltr-k50-l128-int8.json",
+      "exit_code": 0,
+      "started_utc": "2026-10-31T12:44:33.3307743Z"
+    }
+  ],
+  "active_task": null,
+  "completed_count": 36,
+  "plan_identity": "102278ebb55a10b6d9fa826f67aa974b73a067ad9c13931943f99b6817abdd42",
+  "plan": "C:/Users/researcher/esci-data/artifacts/operating-grid/v1/assembly-v1/plan.json",
+  "status": "complete"
+}

@@ -1,0 +1,32 @@
+{
+  "format": "esci-v1-pre-ce-parent-declaration-v1",
+  "scope": "actual upstream-only dev parent bundles/traces; no CE model, relevance metrics, test labels or latency/SLA claim; legacy dev candidate helper may decode unused dev label columns",
+  "sources_sha256": {
+    "query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+    "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f"
+  },
+  "parents": {
+    "ltr": {
+      "path": "C:\\Users\\researcher\\esci-data\\bundles\\24dab9acec858ac1cda1eba0",
+      "bundle_id": "24dab9acec858ac1cda1eba0",
+      "manifest_sha256": "98bed7a09423bb84a31e5d7b075c626eedb486f88038d34e24d38d97cc11ea18",
+      "trace_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\ltr"
+    },
+    "no_ltr": {
+      "path": "C:\\Users\\researcher\\esci-data\\bundles\\35ce775aee6cb696d0a10cdd",
+      "bundle_id": "35ce775aee6cb696d0a10cdd",
+      "manifest_sha256": "9b6414dcf82ed46061fbc8489b7afb8bc5c5ce48953c51b254056a363597604f",
+      "trace_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr"
+    }
+  },
+  "ltr_dev_evidence_sha256": "a7760e08785d4e69ba299379e972fb7280da56c546764ca04b903f038a4e1c40",
+  "ltr_median_seed": 2,
+  "selected_student": null,
+  "created_utc": "2026-10-31T06:57:20.498407+00:00"
+}

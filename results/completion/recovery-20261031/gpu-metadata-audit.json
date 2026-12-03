@@ -1,0 +1,1936 @@
+{
+  "format": "esci-gpu-recovery-metadata-audit-v1",
+  "observed_utc": "2026-10-31T22:24:58.301410+00:00",
+  "scope": "Read-only source, JSON, raw score checksum and checkpoint container/pickle metadata inspection; this audit is not fit/model validation or new relevance evidence.",
+  "git": {
+    "HEAD": "220d09d050d9310271649710fdc26b274066b886",
+    "branch": "agent-build"
+  },
+  "old_block": {
+    "directory": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688",
+    "block_json": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\block.json",
+      "sha256": "6ae1a25e02ddb93181b43c673bffb9d8ff706d0bd1300ea58443e3cd83358b07",
+      "bytes": 29467
+    },
+    "saved_status": "running",
+    "saved_completed_workers": 1,
+    "launch_resources": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\launch-resources.json",
+      "sha256": "e5ddc465ca1dea7c30e95a17416ea3103f246a7d3480648598efd28835c450df",
+      "bytes": 1102
+    },
+    "queued_sources": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\queued-sources.json",
+      "sha256": "315bcfc058fd57d92b0117855a200696f2e6dcc1904bf681d0a5640b2142aead",
+      "bytes": 11320
+    },
+    "archived_launcher": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\resource-launcher.py",
+      "sha256": "8c1a6ea441e89f0d819bf93ac8250f2add03ac7b192a03a7ab081f377506f854",
+      "bytes": 2975
+    },
+    "logs": [
+      {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\0000-student-scores-label-s1-original-hybrid-class-ce.log",
+        "sha256": "b10f706541d1319282f79dea50906e12d62b74add00f25ba2dfff8c0a1494c2c",
+        "bytes": 241
+      },
+      {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688\\0001-student-matrix-label-s2-original-hybrid-class-ce.log",
+        "sha256": "0ad4141211681d776c13fde2c01f64e9c4d8ad590166debaae8976faf19027e0",
+        "bytes": 2184
+      }
+    ],
+    "old_files_modified_by_audit": false,
+    "old_block_marked_complete": false
+  },
+  "source_verification": {
+    "count": 105,
+    "all_original_archive_HEAD_matches": true,
+    "method": "SHA256 original and captured bytes; one git cat-file --batch for raw HEAD blobs",
+    "files": [
+      {
+        "path": "results/operating_point_prospective_policy.json",
+        "expected_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+        "original_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+        "archive_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+        "HEAD_sha256": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03"
+      },
+      {
+        "path": "results/retriever_prospective_selection.json",
+        "expected_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+        "original_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+        "archive_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+        "HEAD_sha256": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618"
+      },
+      {
+        "path": "results/student_prospective_selection.json",
+        "expected_sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+        "original_sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+        "archive_sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+        "HEAD_sha256": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0"
+      },
+      {
+        "path": "results/student_scoring_prospective_policy.json",
+        "expected_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "original_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "archive_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+        "HEAD_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282"
+      },
+      {
+        "path": "scripts/audit_student_tokens.py",
+        "expected_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+        "original_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+        "archive_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+        "HEAD_sha256": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018"
+      },
+      {
+        "path": "scripts/baseline_quality.py",
+        "expected_sha256": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+        "original_sha256": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+        "archive_sha256": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+        "HEAD_sha256": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76"
+      },
+      {
+        "path": "scripts/build_results_page.py",
+        "expected_sha256": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa",
+        "original_sha256": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa",
+        "archive_sha256": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa",
+        "HEAD_sha256": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa"
+      },
+      {
+        "path": "scripts/check_negation_fix.py",
+        "expected_sha256": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+        "original_sha256": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+        "archive_sha256": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+        "HEAD_sha256": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0"
+      },
+      {
+        "path": "scripts/cost_attribution.py",
+        "expected_sha256": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+        "original_sha256": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+        "archive_sha256": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+        "HEAD_sha256": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe"
+      },
+      {
+        "path": "scripts/precache_teacher_tokens.py",
+        "expected_sha256": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+        "original_sha256": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+        "archive_sha256": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+        "HEAD_sha256": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed"
+      },
+      {
+        "path": "scripts/prepare_preregistration.py",
+        "expected_sha256": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+        "original_sha256": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+        "archive_sha256": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+        "HEAD_sha256": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9"
+      },
+      {
+        "path": "scripts/profile_teacher_precision.py",
+        "expected_sha256": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+        "original_sha256": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+        "archive_sha256": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+        "HEAD_sha256": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4"
+      },
+      {
+        "path": "scripts/report_campaign_status.py",
+        "expected_sha256": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772",
+        "original_sha256": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772",
+        "archive_sha256": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772",
+        "HEAD_sha256": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772"
+      },
+      {
+        "path": "scripts/run_gpu_profiles.py",
+        "expected_sha256": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+        "original_sha256": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+        "archive_sha256": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+        "HEAD_sha256": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5"
+      },
+      {
+        "path": "scripts/run_research_block.py",
+        "expected_sha256": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+        "original_sha256": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+        "archive_sha256": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+        "HEAD_sha256": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3"
+      },
+      {
+        "path": "scripts/run_retriever_cpu_block.py",
+        "expected_sha256": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+        "original_sha256": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+        "archive_sha256": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+        "HEAD_sha256": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924"
+      },
+      {
+        "path": "scripts/run_student_campaign.py",
+        "expected_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+        "original_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+        "archive_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+        "HEAD_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d"
+      },
+      {
+        "path": "scripts/run_teacher_block.py",
+        "expected_sha256": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+        "original_sha256": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+        "archive_sha256": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+        "HEAD_sha256": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f"
+      },
+      {
+        "path": "scripts/select_student_checkpoint.py",
+        "expected_sha256": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc",
+        "original_sha256": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc",
+        "archive_sha256": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc",
+        "HEAD_sha256": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc"
+      },
+      {
+        "path": "scripts/write_random_reference.py",
+        "expected_sha256": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+        "original_sha256": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+        "archive_sha256": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+        "HEAD_sha256": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598"
+      },
+      {
+        "path": "src/esci_search/__init__.py",
+        "expected_sha256": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+        "original_sha256": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+        "archive_sha256": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+        "HEAD_sha256": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54"
+      },
+      {
+        "path": "src/esci_search/ablation_report.py",
+        "expected_sha256": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+        "original_sha256": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+        "archive_sha256": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+        "HEAD_sha256": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c"
+      },
+      {
+        "path": "src/esci_search/audit.py",
+        "expected_sha256": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+        "original_sha256": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+        "archive_sha256": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+        "HEAD_sha256": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b"
+      },
+      {
+        "path": "src/esci_search/augmented_ltr.py",
+        "expected_sha256": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+        "original_sha256": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+        "archive_sha256": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+        "HEAD_sha256": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094"
+      },
+      {
+        "path": "src/esci_search/bm25.py",
+        "expected_sha256": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+        "original_sha256": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+        "archive_sha256": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+        "HEAD_sha256": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55"
+      },
+      {
+        "path": "src/esci_search/catalog_rerank.py",
+        "expected_sha256": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+        "original_sha256": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+        "archive_sha256": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+        "HEAD_sha256": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85"
+      },
+      {
+        "path": "src/esci_search/cli.py",
+        "expected_sha256": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+        "original_sha256": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+        "archive_sha256": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+        "HEAD_sha256": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2"
+      },
+      {
+        "path": "src/esci_search/commands/__init__.py",
+        "expected_sha256": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+        "original_sha256": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+        "archive_sha256": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+        "HEAD_sha256": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400"
+      },
+      {
+        "path": "src/esci_search/commands/ablations.py",
+        "expected_sha256": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+        "original_sha256": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+        "archive_sha256": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+        "HEAD_sha256": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc"
+      },
+      {
+        "path": "src/esci_search/commands/anchor.py",
+        "expected_sha256": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+        "original_sha256": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+        "archive_sha256": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+        "HEAD_sha256": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792"
+      },
+      {
+        "path": "src/esci_search/commands/anchor_read.py",
+        "expected_sha256": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+        "original_sha256": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+        "archive_sha256": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+        "HEAD_sha256": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774"
+      },
+      {
+        "path": "src/esci_search/commands/audit.py",
+        "expected_sha256": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+        "original_sha256": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+        "archive_sha256": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+        "HEAD_sha256": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a"
+      },
+      {
+        "path": "src/esci_search/commands/bm25.py",
+        "expected_sha256": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+        "original_sha256": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+        "archive_sha256": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+        "HEAD_sha256": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6"
+      },
+      {
+        "path": "src/esci_search/commands/catalog_rerank.py",
+        "expected_sha256": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+        "original_sha256": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+        "archive_sha256": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+        "HEAD_sha256": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf"
+      },
+      {
+        "path": "src/esci_search/commands/confirmatory.py",
+        "expected_sha256": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+        "original_sha256": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+        "archive_sha256": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+        "HEAD_sha256": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077"
+      },
+      {
+        "path": "src/esci_search/commands/crossencoders.py",
+        "expected_sha256": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+        "original_sha256": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+        "archive_sha256": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+        "HEAD_sha256": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3"
+      },
+      {
+        "path": "src/esci_search/commands/errors.py",
+        "expected_sha256": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+        "original_sha256": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+        "archive_sha256": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+        "HEAD_sha256": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385"
+      },
+      {
+        "path": "src/esci_search/commands/evaluate.py",
+        "expected_sha256": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+        "original_sha256": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+        "archive_sha256": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+        "HEAD_sha256": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe"
+      },
+      {
+        "path": "src/esci_search/commands/figures.py",
+        "expected_sha256": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+        "original_sha256": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+        "archive_sha256": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+        "HEAD_sha256": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961"
+      },
+      {
+        "path": "src/esci_search/commands/funnel.py",
+        "expected_sha256": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+        "original_sha256": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+        "archive_sha256": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+        "HEAD_sha256": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07"
+      },
+      {
+        "path": "src/esci_search/commands/fused_ltr.py",
+        "expected_sha256": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+        "original_sha256": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+        "archive_sha256": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+        "HEAD_sha256": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d"
+      },
+      {
+        "path": "src/esci_search/commands/hybrid.py",
+        "expected_sha256": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+        "original_sha256": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+        "archive_sha256": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+        "HEAD_sha256": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb"
+      },
+      {
+        "path": "src/esci_search/commands/l4.py",
+        "expected_sha256": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+        "original_sha256": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+        "archive_sha256": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+        "HEAD_sha256": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263"
+      },
+      {
+        "path": "src/esci_search/commands/ladder.py",
+        "expected_sha256": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+        "original_sha256": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+        "archive_sha256": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+        "HEAD_sha256": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195"
+      },
+      {
+        "path": "src/esci_search/commands/launch.py",
+        "expected_sha256": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+        "original_sha256": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+        "archive_sha256": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+        "HEAD_sha256": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501"
+      },
+      {
+        "path": "src/esci_search/commands/legacy_ltr_score.py",
+        "expected_sha256": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+        "original_sha256": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+        "archive_sha256": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+        "HEAD_sha256": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2"
+      },
+      {
+        "path": "src/esci_search/commands/lexical.py",
+        "expected_sha256": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+        "original_sha256": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+        "archive_sha256": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+        "HEAD_sha256": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce"
+      },
+      {
+        "path": "src/esci_search/commands/loadtest.py",
+        "expected_sha256": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+        "original_sha256": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+        "archive_sha256": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+        "HEAD_sha256": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41"
+      },
+      {
+        "path": "src/esci_search/commands/ltr.py",
+        "expected_sha256": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+        "original_sha256": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+        "archive_sha256": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+        "HEAD_sha256": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99"
+      },
+      {
+        "path": "src/esci_search/commands/operating_grid.py",
+        "expected_sha256": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7",
+        "original_sha256": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7",
+        "archive_sha256": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7",
+        "HEAD_sha256": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7"
+      },
+      {
+        "path": "src/esci_search/commands/power.py",
+        "expected_sha256": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe",
+        "original_sha256": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe",
+        "archive_sha256": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe",
+        "HEAD_sha256": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe"
+      },
+      {
+        "path": "src/esci_search/commands/query_onnx.py",
+        "expected_sha256": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3",
+        "original_sha256": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3",
+        "archive_sha256": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3",
+        "HEAD_sha256": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3"
+      },
+      {
+        "path": "src/esci_search/commands/reproduce.py",
+        "expected_sha256": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+        "original_sha256": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+        "archive_sha256": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+        "HEAD_sha256": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6"
+      },
+      {
+        "path": "src/esci_search/commands/retriever.py",
+        "expected_sha256": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+        "original_sha256": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+        "archive_sha256": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+        "HEAD_sha256": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486"
+      },
+      {
+        "path": "src/esci_search/commands/retriever_eval.py",
+        "expected_sha256": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+        "original_sha256": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+        "archive_sha256": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+        "HEAD_sha256": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86"
+      },
+      {
+        "path": "src/esci_search/commands/runs_cmd.py",
+        "expected_sha256": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+        "original_sha256": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+        "archive_sha256": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+        "HEAD_sha256": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96"
+      },
+      {
+        "path": "src/esci_search/commands/serve.py",
+        "expected_sha256": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+        "original_sha256": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+        "archive_sha256": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+        "HEAD_sha256": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880"
+      },
+      {
+        "path": "src/esci_search/commands/serving_runs.py",
+        "expected_sha256": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+        "original_sha256": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+        "archive_sha256": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+        "HEAD_sha256": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5"
+      },
+      {
+        "path": "src/esci_search/commands/serving_trace_prefix.py",
+        "expected_sha256": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+        "original_sha256": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+        "archive_sha256": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+        "HEAD_sha256": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2"
+      },
+      {
+        "path": "src/esci_search/commands/student.py",
+        "expected_sha256": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+        "original_sha256": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+        "archive_sha256": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+        "HEAD_sha256": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a"
+      },
+      {
+        "path": "src/esci_search/commands/student_gpu_scores.py",
+        "expected_sha256": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+        "original_sha256": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+        "archive_sha256": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+        "HEAD_sha256": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b"
+      },
+      {
+        "path": "src/esci_search/commands/teacher.py",
+        "expected_sha256": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+        "original_sha256": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+        "archive_sha256": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+        "HEAD_sha256": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693"
+      },
+      {
+        "path": "src/esci_search/commands/text_cmd.py",
+        "expected_sha256": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+        "original_sha256": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+        "archive_sha256": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+        "HEAD_sha256": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94"
+      },
+      {
+        "path": "src/esci_search/commands/train_b_ltr.py",
+        "expected_sha256": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+        "original_sha256": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+        "archive_sha256": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+        "HEAD_sha256": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175"
+      },
+      {
+        "path": "src/esci_search/commands/zeroshot.py",
+        "expected_sha256": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+        "original_sha256": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+        "archive_sha256": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+        "HEAD_sha256": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770"
+      },
+      {
+        "path": "src/esci_search/config.py",
+        "expected_sha256": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+        "original_sha256": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+        "archive_sha256": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+        "HEAD_sha256": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+      },
+      {
+        "path": "src/esci_search/confirmatory.py",
+        "expected_sha256": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+        "original_sha256": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+        "archive_sha256": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+        "HEAD_sha256": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59"
+      },
+      {
+        "path": "src/esci_search/crossencoders.py",
+        "expected_sha256": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+        "original_sha256": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+        "archive_sha256": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+        "HEAD_sha256": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60"
+      },
+      {
+        "path": "src/esci_search/data.py",
+        "expected_sha256": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+        "original_sha256": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+        "archive_sha256": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+        "HEAD_sha256": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f"
+      },
+      {
+        "path": "src/esci_search/dense_query.py",
+        "expected_sha256": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+        "original_sha256": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+        "archive_sha256": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+        "HEAD_sha256": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f"
+      },
+      {
+        "path": "src/esci_search/error_analysis.py",
+        "expected_sha256": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+        "original_sha256": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+        "archive_sha256": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+        "HEAD_sha256": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21"
+      },
+      {
+        "path": "src/esci_search/evaluation.py",
+        "expected_sha256": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+        "original_sha256": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+        "archive_sha256": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+        "HEAD_sha256": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb"
+      },
+      {
+        "path": "src/esci_search/evaluator.py",
+        "expected_sha256": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+        "original_sha256": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+        "archive_sha256": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+        "HEAD_sha256": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b"
+      },
+      {
+        "path": "src/esci_search/figures.py",
+        "expected_sha256": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c",
+        "original_sha256": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c",
+        "archive_sha256": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c",
+        "HEAD_sha256": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c"
+      },
+      {
+        "path": "src/esci_search/finetune_l4.py",
+        "expected_sha256": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+        "original_sha256": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+        "archive_sha256": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+        "HEAD_sha256": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61"
+      },
+      {
+        "path": "src/esci_search/funnel.py",
+        "expected_sha256": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+        "original_sha256": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+        "archive_sha256": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+        "HEAD_sha256": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5"
+      },
+      {
+        "path": "src/esci_search/gpu.py",
+        "expected_sha256": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+        "original_sha256": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+        "archive_sha256": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+        "HEAD_sha256": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b"
+      },
+      {
+        "path": "src/esci_search/jobs.py",
+        "expected_sha256": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+        "original_sha256": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+        "archive_sha256": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+        "HEAD_sha256": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56"
+      },
+      {
+        "path": "src/esci_search/launch_design.py",
+        "expected_sha256": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+        "original_sha256": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+        "archive_sha256": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+        "HEAD_sha256": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3"
+      },
+      {
+        "path": "src/esci_search/leakage.py",
+        "expected_sha256": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+        "original_sha256": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+        "archive_sha256": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+        "HEAD_sha256": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c"
+      },
+      {
+        "path": "src/esci_search/legacy_ltr_score.py",
+        "expected_sha256": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+        "original_sha256": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+        "archive_sha256": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+        "HEAD_sha256": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c"
+      },
+      {
+        "path": "src/esci_search/loadtest.py",
+        "expected_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+        "original_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+        "archive_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+        "HEAD_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110"
+      },
+      {
+        "path": "src/esci_search/ltr.py",
+        "expected_sha256": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+        "original_sha256": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+        "archive_sha256": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+        "HEAD_sha256": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2"
+      },
+      {
+        "path": "src/esci_search/operating_grid.py",
+        "expected_sha256": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9",
+        "original_sha256": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9",
+        "archive_sha256": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9",
+        "HEAD_sha256": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9"
+      },
+      {
+        "path": "src/esci_search/operating_grid_evidence.py",
+        "expected_sha256": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6",
+        "original_sha256": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6",
+        "archive_sha256": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6",
+        "HEAD_sha256": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6"
+      },
+      {
+        "path": "src/esci_search/pipeline.py",
+        "expected_sha256": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+        "original_sha256": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+        "archive_sha256": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+        "HEAD_sha256": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041"
+      },
+      {
+        "path": "src/esci_search/query_onnx.py",
+        "expected_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+        "original_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+        "archive_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+        "HEAD_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70"
+      },
+      {
+        "path": "src/esci_search/reporting.py",
+        "expected_sha256": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020",
+        "original_sha256": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020",
+        "archive_sha256": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020",
+        "HEAD_sha256": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020"
+      },
+      {
+        "path": "src/esci_search/retrieval_dense.py",
+        "expected_sha256": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+        "original_sha256": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+        "archive_sha256": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+        "HEAD_sha256": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100"
+      },
+      {
+        "path": "src/esci_search/retrieval_lexical.py",
+        "expected_sha256": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+        "original_sha256": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+        "archive_sha256": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+        "HEAD_sha256": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310"
+      },
+      {
+        "path": "src/esci_search/retriever_evaluation.py",
+        "expected_sha256": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+        "original_sha256": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+        "archive_sha256": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+        "HEAD_sha256": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea"
+      },
+      {
+        "path": "src/esci_search/retriever_finetune.py",
+        "expected_sha256": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+        "original_sha256": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+        "archive_sha256": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+        "HEAD_sha256": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee"
+      },
+      {
+        "path": "src/esci_search/runs.py",
+        "expected_sha256": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+        "original_sha256": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+        "archive_sha256": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+        "HEAD_sha256": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2"
+      },
+      {
+        "path": "src/esci_search/sealing.py",
+        "expected_sha256": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+        "original_sha256": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+        "archive_sha256": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+        "HEAD_sha256": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551"
+      },
+      {
+        "path": "src/esci_search/serving.py",
+        "expected_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+        "original_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+        "archive_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+        "HEAD_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750"
+      },
+      {
+        "path": "src/esci_search/serving_runs.py",
+        "expected_sha256": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+        "original_sha256": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+        "archive_sha256": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+        "HEAD_sha256": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016"
+      },
+      {
+        "path": "src/esci_search/serving_trace_prefix.py",
+        "expected_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+        "original_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+        "archive_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+        "HEAD_sha256": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f"
+      },
+      {
+        "path": "src/esci_search/smoke.py",
+        "expected_sha256": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+        "original_sha256": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+        "archive_sha256": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+        "HEAD_sha256": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0"
+      },
+      {
+        "path": "src/esci_search/stats.py",
+        "expected_sha256": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+        "original_sha256": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+        "archive_sha256": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+        "HEAD_sha256": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc"
+      },
+      {
+        "path": "src/esci_search/student.py",
+        "expected_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "original_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "archive_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "HEAD_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c"
+      },
+      {
+        "path": "src/esci_search/student_gpu_scores.py",
+        "expected_sha256": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+        "original_sha256": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+        "archive_sha256": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+        "HEAD_sha256": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a"
+      },
+      {
+        "path": "src/esci_search/teacher.py",
+        "expected_sha256": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+        "original_sha256": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+        "archive_sha256": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+        "HEAD_sha256": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+      },
+      {
+        "path": "src/esci_search/text.py",
+        "expected_sha256": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+        "original_sha256": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+        "archive_sha256": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+        "HEAD_sha256": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280"
+      },
+      {
+        "path": "src/esci_search/train_b_ltr.py",
+        "expected_sha256": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+        "original_sha256": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+        "archive_sha256": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+        "HEAD_sha256": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53"
+      },
+      {
+        "path": "src/esci_search/zeroshot.py",
+        "expected_sha256": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea",
+        "original_sha256": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea",
+        "archive_sha256": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea",
+        "HEAD_sha256": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea"
+      }
+    ],
+    "current_wrapper": {
+      "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\run-resource-guarded-research.py",
+      "sha256": "8c1a6ea441e89f0d819bf93ac8250f2add03ac7b192a03a7ab081f377506f854",
+      "bytes": 2975
+    }
+  },
+  "inventory_source": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\prospective-run-inventory.json",
+    "sha256": "949d839f7d8b3bbae65659465fcf8f57fd1d3b09e27e27e7702df4a88bc17132",
+    "bytes": 192003
+  },
+  "student_inventory": {
+    "planned": 24,
+    "metadata_complete_fits": 16,
+    "raw_checksum_and_metadata_checked_dev_test_pairs": 16,
+    "rows": [
+      {
+        "system": "A/L7-label-twin-s1-original-hybrid-aug-cuda-fp32",
+        "variant": "label",
+        "seed": 1,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+              "bytes": 858346
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa",
+              "bytes": 7272
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "8d66ed005ef24153262d5c425360cdc66575c0b804029e37f27b5f747f109e67",
+              "bytes": 1888728
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "28b4d7e46ac50e70d556f3bd733a19ab7856c7cbd35541c764cea63d2099a035",
+              "bytes": 7274
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug\\train_summary.json",
+          "sha256": "f6884bf769975b5f5ff7f05cc947352d9286d13863bdab77e83136712ad10cc0",
+          "bytes": 5803
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s2-original-hybrid-aug-cuda-fp32",
+        "variant": "label",
+        "seed": 2,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+              "bytes": 857821
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b",
+              "bytes": 7272
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "4f3b350628c258bd15c5d68a46e5076b99a03fcc5308419b28a12ceed2a893c0",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "dd5a0cbfe546d9118d6377ee955b88332624e2cf4d8297188dff5ea39be3839e",
+              "bytes": 1887487
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "0e1ddfc89962cbd842a80dd18017122fb3a10cee2116642689d8a294e7904077",
+              "bytes": 7274
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "4f3b350628c258bd15c5d68a46e5076b99a03fcc5308419b28a12ceed2a893c0",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-aug\\train_summary.json",
+          "sha256": "15fd4333c2d9d364039e65377228db81449f7483f750890682e03f5a3242deef",
+          "bytes": 6458
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "4f3b350628c258bd15c5d68a46e5076b99a03fcc5308419b28a12ceed2a893c0",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s3-original-hybrid-aug-cuda-fp32",
+        "variant": "label",
+        "seed": 3,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+              "bytes": 859109
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a",
+              "bytes": 7272
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "05fd3023f41954ad54ae6386c3283d1a0f73d02f9b669f3ef590f146a4a4a236",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "dea4ca059805aa3431e0ff5ac2418ddd0f522fd2bf0781c0dfeb4512cbd5fc92",
+              "bytes": 1890730
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "b2435e8de72125a9cecc1dc3dae16347ff338e554df8936f216652484db261a1",
+              "bytes": 7274
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "05fd3023f41954ad54ae6386c3283d1a0f73d02f9b669f3ef590f146a4a4a236",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-aug\\train_summary.json",
+          "sha256": "41c2126ff50788a859e6515218bf840ad4ca4a3e8196bac67ac1d16a4b41179c",
+          "bytes": 6461
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "05fd3023f41954ad54ae6386c3283d1a0f73d02f9b669f3ef590f146a4a4a236",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s1-original-hybrid-aug-cuda-fp32",
+        "variant": "distilled",
+        "seed": 1,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+              "bytes": 860916
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "1da21c0d8bfeb9f9e70569a715e03f5ee609e63fa48ffa339badcfb9fa44123e",
+              "bytes": 10676
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "0aaec7cd4a470fd2235ca6d8df7d2854a90d42e55884bde3ba844c21c61a8168",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "f0d30841dae84592456ddd42a518d08fdb2bab65a8268ab71535cbcf8a38199e",
+              "bytes": 1894301
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "fd0cdd6f4a336535087f6ec2673c75066b6746edd0a8de7a2b72bbef10b81abb",
+              "bytes": 10678
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "0aaec7cd4a470fd2235ca6d8df7d2854a90d42e55884bde3ba844c21c61a8168",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-aug\\train_summary.json",
+          "sha256": "45feb1458cd058c38b892e6f36da4f30dd18bd756f537edc32c1b565cccd02ef",
+          "bytes": 9068
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "0aaec7cd4a470fd2235ca6d8df7d2854a90d42e55884bde3ba844c21c61a8168",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s2-original-hybrid-aug-cuda-fp32",
+        "variant": "distilled",
+        "seed": 2,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+              "bytes": 860972
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "58befe67213af32498027d8918f8afb72426308664fb3ffc7225190c7400f2da",
+              "bytes": 10676
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "7a7cd791b49f7ca6b8ab280cb7bb3198d0dbd44962908943248ca16ecf68db5a",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "28943ec788c941c9a6ea941f7e36a4685da068fbdcec50cfa2dfe92a56af8f80",
+              "bytes": 1895088
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "3ac76587d84477230af78314102575c0b8b7a65b0cbd0c494e46acb1d09c5425",
+              "bytes": 10678
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "7a7cd791b49f7ca6b8ab280cb7bb3198d0dbd44962908943248ca16ecf68db5a",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-aug\\train_summary.json",
+          "sha256": "8bca13d79a55b648943dd933e33328525692ffb72029a4c11ec88a76d1f113ae",
+          "bytes": 9068
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "7a7cd791b49f7ca6b8ab280cb7bb3198d0dbd44962908943248ca16ecf68db5a",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s3-original-hybrid-aug-cuda-fp32",
+        "variant": "distilled",
+        "seed": 3,
+        "experiment": "original-hybrid-aug",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-aug",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+              "bytes": 861059
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "4c8b6389602f2acfbedf569766a6225c23751fb7bdd899a9bf7f56a4c4ed4bf1",
+              "bytes": 10676
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet",
+              "sha256": "e81a91c22a6420b946f44f82db3bc6cb0b7363db5bd535f97bdebc2c3014851b",
+              "bytes": 1894446
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.json",
+              "sha256": "2560f3325abfbb7fe279cee4b824671881d84ecc931b5ebec13255d519de5576",
+              "bytes": 10678
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-aug\\train_summary.json",
+          "sha256": "1f877bead1c4d60465d1d1d721d7ee1ab7d93385701278ae26aed27cf5c41dd4",
+          "bytes": 9066
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s1-original-judged-cuda-fp32",
+        "variant": "distilled",
+        "seed": 1,
+        "experiment": "original-judged",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-judged",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-judged-cuda-fp32.parquet",
+              "sha256": "57eb906c3090c62d1e3c18652a3bbb29ffe45923b2e055f441a199fb30a9a151",
+              "bytes": 855596
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-judged-cuda-fp32.json",
+              "sha256": "2ccc6a2f4c517554ef962a731517590777510ce6ad98fbc8cff4ba5ef3829351",
+              "bytes": 6160
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "cb93179cad7aee946529115b9946851399776ee5a98badd46c76cea087ccfcb8",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-judged-cuda-fp32.parquet",
+              "sha256": "b3708736af47a252efcfecb1d6f0484e9bb34194680888c9a06f60b5093b947a",
+              "bytes": 1883697
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-judged-cuda-fp32.json",
+              "sha256": "f8b827c13ce85f1883ccb5aad80ba8728fa163236e1da6c2288cfa8a54d7a0ac",
+              "bytes": 6162
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "cb93179cad7aee946529115b9946851399776ee5a98badd46c76cea087ccfcb8",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-judged\\train_summary.json",
+          "sha256": "b10e237ba73a4cb3c95191e268f57ecba4f50aab11fd816066cd82050e9e1812",
+          "bytes": 4063
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "cb93179cad7aee946529115b9946851399776ee5a98badd46c76cea087ccfcb8",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s2-original-judged-cuda-fp32",
+        "variant": "distilled",
+        "seed": 2,
+        "experiment": "original-judged",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-judged",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-judged-cuda-fp32.parquet",
+              "sha256": "8dae1aab069f69ad46e7354428714558f550b9e7da65337ce570685ca4462dd5",
+              "bytes": 852795
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-judged-cuda-fp32.json",
+              "sha256": "a4e387708dbdb3fdf64d0deb4483feb5fddd822bb377e9f7d2026055bd202ba5",
+              "bytes": 6160
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b4e26bad6193ca7082779975d38af394d76750e0ef8fd2f2ec2a17420fa8ce7c",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-judged-cuda-fp32.parquet",
+              "sha256": "c87d295dc7d5e89e606c2da14922ccea82b78b77513fca4dc18a55023da3ad8c",
+              "bytes": 1877413
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-judged-cuda-fp32.json",
+              "sha256": "315f3bea8e46cec3a34e7c6dad52afcfb8fe8bc2e5bb33c190c9b18927d3f286",
+              "bytes": 6162
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b4e26bad6193ca7082779975d38af394d76750e0ef8fd2f2ec2a17420fa8ce7c",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-judged\\train_summary.json",
+          "sha256": "8cde93cf9eb42e05ab0c55f863849918c57949b1682eb71c1e82d73484a8f4ab",
+          "bytes": 4065
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "b4e26bad6193ca7082779975d38af394d76750e0ef8fd2f2ec2a17420fa8ce7c",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-distilled-s3-original-judged-cuda-fp32",
+        "variant": "distilled",
+        "seed": 3,
+        "experiment": "original-judged",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-judged",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-judged-cuda-fp32.parquet",
+              "sha256": "26a657a4fc338164d3cb87919c0c818ae13a215a1cbc706548c1e06677f719de",
+              "bytes": 851945
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-judged-cuda-fp32.json",
+              "sha256": "d6f73f924789cdea529196ec1921355354f102ced901b29ba2999960db52a10b",
+              "bytes": 6160
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "1ac3abcf7ef87e17af693cfd9fd1456f5f83a3a4aabaa9520e9018b32f8da215",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-judged-cuda-fp32.parquet",
+              "sha256": "407bbc0979846d7db4bc9afdce7f5a828268777ca9746c6e209ac821b22c89e8",
+              "bytes": 1875413
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-judged-cuda-fp32.json",
+              "sha256": "d0df38aa9d99d2f185fc83c7ae2a32d3a013912a4d492ee9b4c4230eaccf022c",
+              "bytes": 6162
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "1ac3abcf7ef87e17af693cfd9fd1456f5f83a3a4aabaa9520e9018b32f8da215",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-judged\\train_summary.json",
+          "sha256": "17e028e9573dbec2467b866860456fe58690eb43540a1305999c1218063a899d",
+          "bytes": 4064
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "1ac3abcf7ef87e17af693cfd9fd1456f5f83a3a4aabaa9520e9018b32f8da215",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32",
+        "variant": "label",
+        "seed": 1,
+        "experiment": "original-hybrid-binary-bce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-binary-bce",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "8bbc56046dd7755b852e8de04218f8d237a4d09e3180f759246f4e777322ffeb",
+              "bytes": 860923
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "c45a2aa9931a7f6bcbace3c157922b7ebe0a89ff6e986b59d97406a3bb733fb1",
+              "bytes": 7284
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b3fdd36113c02037c271eea9cc977d4c157d203da6d6a61e433776db5f587670",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "df65f80b871cff0d816b72a9eb52d3e549311d9c248fd8a9b7ec1e5ad5edd3d6",
+              "bytes": 1894144
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "7715fec64bdebe0ebe575db7f2dfe08065b09f0c43e307447647a66a2b3ab1a2",
+              "bytes": 7286
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b3fdd36113c02037c271eea9cc977d4c157d203da6d6a61e433776db5f587670",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-binary-bce\\train_summary.json",
+          "sha256": "fc9dc9814cd777ca42ed181c35298a4f19234a1f85c4a10cefafa5f77ecdb932",
+          "bytes": 5814
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "b3fdd36113c02037c271eea9cc977d4c157d203da6d6a61e433776db5f587670",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32",
+        "variant": "label",
+        "seed": 2,
+        "experiment": "original-hybrid-binary-bce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-binary-bce",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "99069b9fc0896174f0cdfb0079314f8eee692f3e4d8e85bfce5b20fcfb6cad63",
+              "bytes": 858941
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "b7729ebe4089c29ec6152ca29559acc4d783cf5293b7c69528532388a1a29b6f",
+              "bytes": 7284
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "9ebae37a060492345f3610499a9aeff3fd4a48e8c75f329bd7ffabe32a46503d",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "f9f1e80ab433b4c934f5cd7fe0b08c6f8aeb476e5aeab0b095b0f98acf35b397",
+              "bytes": 1890829
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "9b5665c31bf25f1955b0b6fe9f600a7429972169ac43bf482c42c8a1e0aaf004",
+              "bytes": 7286
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "9ebae37a060492345f3610499a9aeff3fd4a48e8c75f329bd7ffabe32a46503d",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-binary-bce\\train_summary.json",
+          "sha256": "e147673afa30d58791eccc4af4a8a5d0016462539a50eb571ce7b5da99a018c5",
+          "bytes": 5814
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "9ebae37a060492345f3610499a9aeff3fd4a48e8c75f329bd7ffabe32a46503d",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32",
+        "variant": "label",
+        "seed": 3,
+        "experiment": "original-hybrid-binary-bce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-binary-bce",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "c101cdf54a4e00ccda98ffb0c007783f5394438226ed1e09b1534cdc54b93ab0",
+              "bytes": 860286
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "5c9470fd5d2931c0252f8fb37a8de92516dcbccb4b924c0c20defaa58078685e",
+              "bytes": 7284
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "110aa13058d7e5b80a458936ff7c768ab5be31b8464ef7c9d0265998e5f20162",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.parquet",
+              "sha256": "0954e3a38efc5c33cfc058dadea5d80ff32005560f6d37394ffceee698d06911",
+              "bytes": 1893506
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.json",
+              "sha256": "a1bfd3becf671a66e8355f3a6bc9ffa8b1ca06bd100fe5fd2f47ce35690d23bd",
+              "bytes": 7286
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "110aa13058d7e5b80a458936ff7c768ab5be31b8464ef7c9d0265998e5f20162",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-binary-bce\\train_summary.json",
+          "sha256": "d85bc839d5bc04caf9d5a7cfa12daaf33c636a9ef6d6721d1c7656984031f84c",
+          "bytes": 5817
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "110aa13058d7e5b80a458936ff7c768ab5be31b8464ef7c9d0265998e5f20162",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32",
+        "variant": "label",
+        "seed": 1,
+        "experiment": "original-hybrid-gain-mse",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-gain-mse",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "6b8291307fd2beaf7f0a5ff5b12756cb85131246c89b1c5f9ad10c8314379476",
+              "bytes": 842107
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "3b82800af79ff45ac665de98b2c7103738a41767bd8920aa57670e0ec99c94c4",
+              "bytes": 7278
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "1492a6b2921bc857a214fc5c5047ff31415a7e5a5ba130a940ec93d2a04db388",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "0c9fdd03788f0d053958baf4b010bde9ad52da22afac3e13016a6a800e1dda11",
+              "bytes": 1853238
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "9ab37c6db32cdc0d448d22e0f342b680f3f4dc3db4dae58431333d033ac42ebb",
+              "bytes": 7280
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "1492a6b2921bc857a214fc5c5047ff31415a7e5a5ba130a940ec93d2a04db388",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-gain-mse\\train_summary.json",
+          "sha256": "e405a86b10a4c12b1cdfe2b6aa4ccfec0df948bf9c0c13e40882b2ace1515692",
+          "bytes": 6473
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "1492a6b2921bc857a214fc5c5047ff31415a7e5a5ba130a940ec93d2a04db388",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32",
+        "variant": "label",
+        "seed": 2,
+        "experiment": "original-hybrid-gain-mse",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-gain-mse",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "1fea8b095a4bd8920717432b61be298b00f088a9b355998a3b7b6f99c1388c9d",
+              "bytes": 842213
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "1466d4cd73036d4e5696b7dfc1998088bd3ceeb1dc70ad6c203a529f5070e2c3",
+              "bytes": 7278
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "feee9664366a1a8bac7cc77055d7362e7dc937a37e8cc769dec8cac6c64d8b43",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "6aeab66860511ee3caebedf7c391d01f607dba4a687becd14c54a1810c8f3af9",
+              "bytes": 1853835
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "c23136efb2990b416e7863695fc184d48349e3f6bf44dcb1120024d2776fd57b",
+              "bytes": 7280
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "feee9664366a1a8bac7cc77055d7362e7dc937a37e8cc769dec8cac6c64d8b43",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-gain-mse\\train_summary.json",
+          "sha256": "8ef62825115a362100858f273d1881edcf8daf4803a5fdd1e06b99c22143b753",
+          "bytes": 5814
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "feee9664366a1a8bac7cc77055d7362e7dc937a37e8cc769dec8cac6c64d8b43",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32",
+        "variant": "label",
+        "seed": 3,
+        "experiment": "original-hybrid-gain-mse",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-gain-mse",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "e5ef72a90de2dad468998d26fbbb2e460b286139502ed11a90a78f19bed70848",
+              "bytes": 840803
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "8e721ca7928920f2660c69e8fc3142a22dd406f7a3c6836ffa0c18d720c63678",
+              "bytes": 7278
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b663a91203360382c1f7a8520dc9545881e6d1bca430393694257743b9c1cd51",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.parquet",
+              "sha256": "9de9aa1218405f6a99654221f8105a667a7c652d987163a54ccdf772125a0918",
+              "bytes": 1850267
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.json",
+              "sha256": "71f179de2daeaee644f2a27fd719fd74cb1d646a22dd30f0284069dd90c67a23",
+              "bytes": 7280
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "b663a91203360382c1f7a8520dc9545881e6d1bca430393694257743b9c1cd51",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-gain-mse\\train_summary.json",
+          "sha256": "8cc3bef332bc93892575ad388ac7102d66f9b4bc4a4616cc7fa9e2092aab3828",
+          "bytes": 5808
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "b663a91203360382c1f7a8520dc9545881e6d1bca430393694257743b9c1cd51",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32",
+        "variant": "label",
+        "seed": 1,
+        "experiment": "original-hybrid-class-ce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-class-ce",
+        "fit_status": "metadata_complete",
+        "canonical_runs": {
+          "dev": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.parquet",
+              "sha256": "441b0c2acac6d9856a7d49a1e1c94934ac5ad9b4729d04d09c60319525224d85",
+              "bytes": 1118152
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.json",
+              "sha256": "e85d823c23b211a1b096de3baffe73f2c0f6c83948ceb68d3e8790ff8c3ba8b8",
+              "bytes": 7281
+            },
+            "n_rows_declared": 82360,
+            "n_queries_declared": 4068,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "07aee1524dfa96f09fd5c99d3c1438dbe1180239d14c2adbd14735fa6ef44b4a",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          },
+          "test": {
+            "run": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.parquet",
+              "sha256": "c011540990c7a48b904483f3f0252c19b55806dd027d63e9503fb498b7638f39",
+              "bytes": 2461631
+            },
+            "sidecar": {
+              "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.json",
+              "sha256": "72a8b0e9a245ec1ae7b0bc6ad6d374af0d202627eaf46528e4334f90651c44f9",
+              "bytes": 7283
+            },
+            "n_rows_declared": 181701,
+            "n_queries_declared": 8956,
+            "backend": "torch-cuda-fp32",
+            "policy_sha256": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+            "fingerprint": "07aee1524dfa96f09fd5c99d3c1438dbe1180239d14c2adbd14735fa6ef44b4a",
+            "numeric_parquet_decoded": false,
+            "actual_key_coverage_revalidated": false
+          }
+        },
+        "tensor_or_model_load_performed": false,
+        "summary": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-class-ce\\train_summary.json",
+          "sha256": "46ef323ee94ed79d3684e76640f5f772dbf49d3e310f6bd8a8a49a438998fef3",
+          "bytes": 6472
+        },
+        "steps": 16820,
+        "stop_at": 16820,
+        "fingerprint": "07aee1524dfa96f09fd5c99d3c1438dbe1180239d14c2adbd14735fa6ef44b4a",
+        "final_files_present": true
+      },
+      {
+        "system": "A/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32",
+        "variant": "label",
+        "seed": 2,
+        "experiment": "original-hybrid-class-ce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce",
+        "fit_status": "partial",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false,
+        "progress": {
+          "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce\\progress.json",
+          "sha256": "526d62c30695c1fd5e8118f7b713f74ff91ca9a6dc05b8e7c1e923580341a709",
+          "bytes": 4391
+        },
+        "steps": 5800,
+        "stop_at": 16820,
+        "fingerprint": "f74a65c2f8735ada8cfd6055d08a88582f980a16d721a2d76b39c82ba60c17db"
+      },
+      {
+        "system": "A/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32",
+        "variant": "label",
+        "seed": 3,
+        "experiment": "original-hybrid-class-ce",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-class-ce",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32",
+        "variant": "distilled",
+        "seed": 1,
+        "experiment": "original-hybrid-tbcb",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-tbcb",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32",
+        "variant": "distilled",
+        "seed": 2,
+        "experiment": "original-hybrid-tbcb",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-tbcb",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32",
+        "variant": "distilled",
+        "seed": 3,
+        "experiment": "original-hybrid-tbcb",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-tbcb",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32",
+        "variant": "distilled",
+        "seed": 1,
+        "experiment": "original-hybrid-tbcd",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-tbcd",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32",
+        "variant": "distilled",
+        "seed": 2,
+        "experiment": "original-hybrid-tbcd",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-tbcd",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      },
+      {
+        "system": "A/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32",
+        "variant": "distilled",
+        "seed": 3,
+        "experiment": "original-hybrid-tbcd",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-tbcd",
+        "fit_status": "absent",
+        "canonical_runs": {},
+        "tensor_or_model_load_performed": false
+      }
+    ]
+  },
+  "partial_checkpoint": {
+    "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce",
+    "progress": {
+      "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce\\progress.json",
+      "sha256": "526d62c30695c1fd5e8118f7b713f74ff91ca9a6dc05b8e7c1e923580341a709",
+      "bytes": 4391
+    },
+    "checkpoint": {
+      "path": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce\\checkpoint.pt",
+      "sha256": "9732514be7e9dcdb9b87ab2881b6bc91b1cee83441e15ea74ca11d074d4b4318",
+      "bytes": 272770107
+    },
+    "progress_mtime_utc": "2026-10-31T16:01:03.416426+00:00",
+    "checkpoint_mtime_utc": "2026-10-31T16:01:03.396422+00:00",
+    "step": 5800,
+    "stop_at": 16820,
+    "fingerprint": "f74a65c2f8735ada8cfd6055d08a88582f980a16d721a2d76b39c82ba60c17db",
+    "compact_recipe_digest_matches": true,
+    "container_metadata": {
+      "entry_count": 428,
+      "uncompressed_bytes": 272686730,
+      "pickle_entry": "checkpoint.pt/data.pkl",
+      "pickle_bytes": 104115,
+      "pickle_sha256": "fba3e926000b63c40c7bfb334e29982622d4ffbe486f1e504897ec823a701a34",
+      "fingerprint_matches_progress": true,
+      "state_step_matches_progress": true,
+      "scheduler_last_epoch": 5800,
+      "state_step": 5800,
+      "tensor_storage_read_or_loaded": false,
+      "tensor_crc_or_semantic_validation_performed": false
+    },
+    "execution_sessions": [
+      {
+        "device": "cuda",
+        "ended_step": 5800,
+        "gpu_peak_allocated_bytes": 3081318912,
+        "gpu_peak_reserved_bytes": 6931087360,
+        "loop_wall_seconds": 320.9269892000011,
+        "n_pairs": 1216966,
+        "pairs_per_second": 3792.0338299799055,
+        "scope": "loop includes tokenization, transfers, optimization and intervening checkpoints; setup includes input validation/model/checkpoint loading; final serialization excluded",
+        "setup_wall_seconds": 11.645982200003345,
+        "started_step": 0,
+        "started_utc": "2026-10-31T15:55:30Z",
+        "steps_per_second": 18.072646412375903,
+        "threads": 2
+      }
+    ],
+    "unregistered_part_files_in_L7": []
+  },
+  "retriever_inventory": {
+    "root": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned",
+    "observed_entries": [
+      "cpu-smoke-mined-s1-token-safe",
+      "cpu-smoke-mined-s1-token-safe-final",
+      "profile-mined-s1"
+    ],
+    "full_registered_training_records_found": 0,
+    "profiles_and_smokes_excluded": true
+  },
+  "interruption_evidence": {
+    "controller_saved_running_without_worker1_exit": true,
+    "child_log_has_no_DONE_PARTIAL_or_error_traceback": true,
+    "last_stdout_mtime_does_not_prove_hang": "stdout is redirected to a file and Python child is not launched unbuffered; checkpoint proves5800 updates",
+    "controller_cleanup_semantics": "execute waits for the child; worker record is persisted only after child exit. Normal KeyboardInterrupt/Exception reaches final block write. No such terminal block record exists.",
+    "native_cap_semantics": "PROCESS_MEMORY flag only, no KILL_ON_JOB_CLOSE flag in loadtest.cap_memory.",
+    "windows_event_observations": {
+      "query_window_utc": [
+        "2026-10-31T15:45:00Z",
+        "2026-10-31T22:20:00Z"
+      ],
+      "application_1000_1001_count": 9,
+      "matching_python_or_esci_events": 0,
+      "kernel_power_41_recorded_utc": "2026-10-31T21:15:53.9521127Z",
+      "kernel_power_bugcheck_code": 0,
+      "event6008_recorded_utc": "2026-10-31T21:16:06.3375206Z",
+      "event6008_message": "The previous system shutdown at 3:22:14 PM on 10/31/2026 was unexpected.",
+      "sleep_42_107_506_507_records_observed_between_1555_and_1930Z": 0
+    },
+    "cause": "Unresolved external process/system interruption. The observed reboot proves old processes are gone but does not establish why progress stopped before it. No GPU hang, OOM, source defect or scientific failure is established."
+  },
+  "validation_limits": [
+    "No Torch import, model construction, tensor storage read or tensor deserialization. Only ZIP directory and104115-byte pickle metadata were inspected with pickletools, never unpickled.",
+    "Raw checkpoint SHA is a new observation pin, not an independent prior expected checksum. Normal producer must use weights_only=True and validate the fixed fingerprint/model/optimizer/scheduler/RNG state before resuming.",
+    "Complete fit counts are checked summary metadata plus final-file presence, not independent final-weight byte verification.",
+    "Run raw checksums and declared population/provenance match. Numeric Parquet contents and actual A key coverage were not decoded here; the frozen ready/producer validators remain authoritative.",
+    "No candidate or label Parquet was decoded, no held-out judgments or relevance metrics were read, and no new CUDA process or reservation was created."
+  ],
+  "next_action": {
+    "state": "prepared_not_launched",
+    "prerequisites": [
+      "Root post-restart CPU suite and Ruff success",
+      "NVIDIA queued45-minute turn legitimately releases canonical hold and lock",
+      "Fresh expected source set/raw hashes/index and no owned/foreign CUDA process",
+      "At least14GiB host RAM checked last"
+    ],
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-u",
+      "results/completion/run-resource-guarded-research.py",
+      "--include-student-scores",
+      "--wait-minutes",
+      "90",
+      "--block-minutes",
+      "360",
+      "--child-minutes",
+      "8"
+    ],
+    "directory": "Omit --directory so reviewed launcher creates a fresh default directory; never reuse the interrupted block directory.",
+    "expected_first_unfinished_task": "label-s2-original-hybrid-class-ce training resumes checkpoint step5800/16820 with same recipe; standard readiness validates prior finished tasks.",
+    "settings_changes": "None to source, numerical settings, model recipe, batch, seed, cap, precision, quality threshold or test boundary.",
+    "grant_required_from_root": true
+  }
+}

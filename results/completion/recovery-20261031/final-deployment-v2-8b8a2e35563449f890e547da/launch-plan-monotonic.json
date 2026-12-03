@@ -1,0 +1,66 @@
+{
+  "format": "esci-final-deployment-launch-plan-v1",
+  "scope": "Reviewed operational freshness repair after two clean pre-load clock-skew refusals, with unchanged serving sources, bundle, memory caps and readiness limits.",
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "bundle_path": "C:/Users/researcher/esci-data/bundles/8b8a2e35563449f890e547da",
+  "bundle_manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "launch_window_end_utc": "2026-11-17T18:34:00Z",
+  "bundle_build_receipts": {
+    "operator_result": "37332cfd8cfc7237a9fe00707efbc8bd08ff9bacb0f6f204312752520bc6f41b",
+    "parent_terminal": "a340fd636a3dcd8d14a641dff7b3292dcbbfe0887d2bf0276b67c5fc7e5fbe5d"
+  },
+  "windows": {
+    "cwd": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search",
+    "environment": {
+      "ESCI_DATA": "C:/Users/researcher/esci-data",
+      "PYTHONPATH": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "argv": [
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "esci_search.cli",
+      "loadtest",
+      "--bundle",
+      "C:/Users/researcher/esci-data/bundles/8b8a2e35563449f890e547da",
+      "--requests",
+      "1000",
+      "--qps",
+      "1,2,5",
+      "--closed-requests",
+      "100",
+      "--max-minutes",
+      "40",
+      "--bootstrap",
+      "1000"
+    ],
+    "loadtest_source_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+    "serving_source_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+    "raw_job_parent": "C:/Users/researcher/esci-data/artifacts/loadtest",
+    "compact_report_parent": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\loadtest"
+  },
+  "linux": {
+    "cwd": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search",
+    "argv": [
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-P",
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\deploy\\validation\\final-selected-linux-smoke\\windows-launch.py.txt",
+      "--request",
+      "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\final-deployment-v2-8b8a2e35563449f890e547da\\linux-request.json",
+      "--request-sha256",
+      "e74792ad5d306bdf498b2f70d1dfddae8854db9a9af0cffa7108cf4c46e438e7",
+      "--harness-closure-sha256",
+      "d9f7149d72ddec619c37f8fd83a838d23e44294e8fe0727e1b59cd13cfc2a613",
+      "--out",
+      "C:/Users/researcher/esci-data/validation",
+      "--execute"
+    ],
+    "source_count": 85,
+    "request_sha256": "e74792ad5d306bdf498b2f70d1dfddae8854db9a9af0cffa7108cf4c46e438e7",
+    "source_closure_sha256": "ed7d4b12539a3ce39bb092f80141f22f85611c64d56a3e45461ee09abaa84fa7",
+    "harness_closure_sha256": "d9f7149d72ddec619c37f8fd83a838d23e44294e8fe0727e1b59cd13cfc2a613"
+  }
+}

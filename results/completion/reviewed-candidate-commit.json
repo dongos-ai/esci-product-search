@@ -1,0 +1,12 @@
+{
+  "format": "esci-reviewed-candidate-commit-v1",
+  "candidate_commit": "674876e62a6b7ff26dd96c544dd336c43f713054",
+  "candidate_root": "C:\\Users\\researcher\\.codex\\worktrees\\esci-release-check",
+  "integration_manifest": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\reviewed-integration-manifest-v2.json",
+  "integration_manifest_sha256": "893d6ec82e838e969fd7107278ac7f8a9ebccec464ec9cb0d29f44f609749ca9",
+  "reviewed_files": 373,
+  "committed_changed_files": 237,
+  "all_index_blobs_match_manifest": true,
+  "original_source_integrated": false,
+  "scope": "Local isolated source checkpoint; no push, model, GPU, metric or held-label job"
+}

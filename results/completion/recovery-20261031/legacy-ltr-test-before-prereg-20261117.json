@@ -1,0 +1,57 @@
+{
+  "format": "esci-legacy-ltr-test-preservation-v1",
+  "scope": "Seven historical, label-free A/TEST numeric runs and sidecars preserved before publication through the current stock scorer.",
+  "verified_utc": "2026-11-17T16:15:19.8675812+00:00",
+  "archive_path": "C:/Users/researcher/esci-data/validation/legacy-ltr-test-before-prereg-20261117",
+  "records": {
+    "L5-lambdamart-s1": {
+      "run_sha256": "d9b4783e5a41b72652f36c1b7ea5bcfea39aaa9ca1cf56bcfcb795b93cdde1c3",
+      "sidecar_sha256": "2cd0fd90cbbec60cdb037777a27b9a6338926b15505ac00e8d4ed5a1d686e02d",
+      "model_sha256": "249627a5aee63fd883e15a3814d2daa8788e0d19765520bc36585445aca86c81",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-s2": {
+      "run_sha256": "62e7070925661258821d1bb58ac644371805e5c54cbef4f11df1cb1901c0f13b",
+      "sidecar_sha256": "4a914979707f10821e9f1fc0ed02836b4613f842b268e58a5bfaaa6a5e232196",
+      "model_sha256": "834464e817414651dca523eee1f1c11a87bbf18406b265b20a41020a42275d26",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-s3": {
+      "run_sha256": "76740caf2498bb12c24a9ee05b07efe57461a73755b7f8bad2eca725c172f940",
+      "sidecar_sha256": "568966ffc23dd45816c1b7e90215bc770e22ccceeacb72cca15ea6e1354f12c0",
+      "model_sha256": "61e175e3669f292e34565af3495bd23656242cb606881ca38bcd0a9e164188cd",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-noneg-s1": {
+      "run_sha256": "60a2573496b1de76d11dcd83c9722ed6dc79cd00125bbcccdd390d76a4b37ffb",
+      "sidecar_sha256": "86f83526ec3189bc975d3c4bdc214e4f38186f7a7357f26b28bc13314803a3be",
+      "model_sha256": "08aaf163fc712c380f252230d6cff72c62369d5bc980a58166f05690d9e95f71",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-noneg-s2": {
+      "run_sha256": "856fd4bb9804c8eb6bcc3dd78edd216676cfd36c065ae80630071388ea348321",
+      "sidecar_sha256": "6a613f6cd0200c94208ab65abd3fd634193ab4d0bbed83206f67f8b0b5ef74af",
+      "model_sha256": "1c1b332227a07fa9c103dc0c57d1aac86de97a9df88443393499416793cca6e1",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-noneg-s3": {
+      "run_sha256": "8f6190ca04de92ec53e69d9d3b892b236724e779c9f97cdf9b5333890edffce7",
+      "sidecar_sha256": "c9cc1fe5544c9273d3284729888744966a017d53b96fad47b8791752c9cef481",
+      "model_sha256": "144d8d0a1113df87773e61ae4a54c84ed604434175f29cced57428643939e27d",
+      "rows": 181701,
+      "queries": 8956
+    },
+    "L5-lambdamart-cosine-s3": {
+      "run_sha256": "ae8b5757f115c6d2ea6134ca7acc976bc941093c495f9d2849118cdfc83cb4bb",
+      "sidecar_sha256": "c15bda17ca940c6d65358b5ff60d0663d174d0f62050249153bda51e2e576b34",
+      "model_sha256": "383ae5630e6b472f85c1c9d2e82587b25c74e49bae20f43513f5c81a6b57684c",
+      "rows": 181701,
+      "queries": 8956
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "format": "esci-legacy-ltr-test-current-stock-verification-v1",
+  "status": "complete",
+  "verified_utc": "2026-11-17T17:14:18.952114+00:00",
+  "source_preservation_sha256": "807b88454c8bb4e65c4a0065f764e56f0732c4bf99ba672810be260552569322",
+  "scope": "Stock label-free TEST scoring reconciled legacy sidecar shape. All prior keys and Float64 predictions match exactly.",
+  "test_judgments_read": false,
+  "runs": {
+    "L5-lambdamart-s1": {
+      "run_sha256": "d9b4783e5a41b72652f36c1b7ea5bcfea39aaa9ca1cf56bcfcb795b93cdde1c3",
+      "sidecar_sha256": "8a559a0d0ad10c7274e29bb9bfb40785b99c55f87927827ec908ac3899a67b5b",
+      "legacy_run_sha256": "d9b4783e5a41b72652f36c1b7ea5bcfea39aaa9ca1cf56bcfcb795b93cdde1c3",
+      "legacy_sidecar_sha256": "2cd0fd90cbbec60cdb037777a27b9a6338926b15505ac00e8d4ed5a1d686e02d",
+      "dev_run_sha256": "6ec301c495ac53fb39433d627c6e43933ef2debd63925f568cea0e686c17a817",
+      "dev_sidecar_sha256": "ac33fef8caf0fc3c3e3e1a6232bb5d1ae012f4759f5666e3aebd30db239cf45b",
+      "model_sha256": "249627a5aee63fd883e15a3814d2daa8788e0d19765520bc36585445aca86c81",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-s2": {
+      "run_sha256": "62e7070925661258821d1bb58ac644371805e5c54cbef4f11df1cb1901c0f13b",
+      "sidecar_sha256": "4710776606f589cfd3c9cdbae9d1224c3e7a403b4e1250fe680d3bd0c7ed8020",
+      "legacy_run_sha256": "62e7070925661258821d1bb58ac644371805e5c54cbef4f11df1cb1901c0f13b",
+      "legacy_sidecar_sha256": "4a914979707f10821e9f1fc0ed02836b4613f842b268e58a5bfaaa6a5e232196",
+      "dev_run_sha256": "d0dd2d76fa98c7fbcd3cccf4ced211ef77979315a848b06e099e7288ca4791f3",
+      "dev_sidecar_sha256": "a93e6228157066d440d5dda450bdb75315da24730078d7cf69a5a9d5d90930a2",
+      "model_sha256": "834464e817414651dca523eee1f1c11a87bbf18406b265b20a41020a42275d26",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-s3": {
+      "run_sha256": "76740caf2498bb12c24a9ee05b07efe57461a73755b7f8bad2eca725c172f940",
+      "sidecar_sha256": "fd5e3a1d3263d01a1cac54d1204ae4ffc0576d55ee432d1dde92ee1b071f24c5",
+      "legacy_run_sha256": "76740caf2498bb12c24a9ee05b07efe57461a73755b7f8bad2eca725c172f940",
+      "legacy_sidecar_sha256": "568966ffc23dd45816c1b7e90215bc770e22ccceeacb72cca15ea6e1354f12c0",
+      "dev_run_sha256": "0bdc9b27c69ec0637e39586a5ac019cac17edd09d257448229d0f18c57625e7a",
+      "dev_sidecar_sha256": "4730b2bb88c904a614b7a8848f33ceb3c5e45280e651f08b36ff2470f0a4768e",
+      "model_sha256": "61e175e3669f292e34565af3495bd23656242cb606881ca38bcd0a9e164188cd",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-noneg-s1": {
+      "run_sha256": "60a2573496b1de76d11dcd83c9722ed6dc79cd00125bbcccdd390d76a4b37ffb",
+      "sidecar_sha256": "8dd9f3d98ae6bb271fc6a4476224eb71c006cf184606d0aa5a5859a42246cca5",
+      "legacy_run_sha256": "60a2573496b1de76d11dcd83c9722ed6dc79cd00125bbcccdd390d76a4b37ffb",
+      "legacy_sidecar_sha256": "86f83526ec3189bc975d3c4bdc214e4f38186f7a7357f26b28bc13314803a3be",
+      "dev_run_sha256": "49f86c91c004726f113b9bc5e3da9def92f11eeaab4f7af34ea351ea049e495d",
+      "dev_sidecar_sha256": "395951288a8e5b130a106143b7039ad04200c859573e0365776bb9f568e71bd4",
+      "model_sha256": "08aaf163fc712c380f252230d6cff72c62369d5bc980a58166f05690d9e95f71",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-noneg-s2": {
+      "run_sha256": "856fd4bb9804c8eb6bcc3dd78edd216676cfd36c065ae80630071388ea348321",
+      "sidecar_sha256": "6776de8e226376b5ccaf4e196311abcd0352ebca6903da51aa1e927d544b28cc",
+      "legacy_run_sha256": "856fd4bb9804c8eb6bcc3dd78edd216676cfd36c065ae80630071388ea348321",
+      "legacy_sidecar_sha256": "6a613f6cd0200c94208ab65abd3fd634193ab4d0bbed83206f67f8b0b5ef74af",
+      "dev_run_sha256": "07ed8266f489d81dbbee40ee1aa59344c36b06ee42d0656a671466d5acff6133",
+      "dev_sidecar_sha256": "f3ce9fdfa31bfeaf839b7afcb1eaaf541ec40ddc552162dd74286e082e6e5876",
+      "model_sha256": "1c1b332227a07fa9c103dc0c57d1aac86de97a9df88443393499416793cca6e1",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-noneg-s3": {
+      "run_sha256": "8f6190ca04de92ec53e69d9d3b892b236724e779c9f97cdf9b5333890edffce7",
+      "sidecar_sha256": "0f098ba6b5687a06d49d1ff3676ab2d0c5075898af2af33db09a7d8d63a89b7d",
+      "legacy_run_sha256": "8f6190ca04de92ec53e69d9d3b892b236724e779c9f97cdf9b5333890edffce7",
+      "legacy_sidecar_sha256": "c9cc1fe5544c9273d3284729888744966a017d53b96fad47b8791752c9cef481",
+      "dev_run_sha256": "b65bfacb87f951075d5da1a660f57aed5e761ed4a0b1c94a56a7424751a80f16",
+      "dev_sidecar_sha256": "bbea6c0026089c31a292171eda8ec1e97044010aa5975693a4c599ff434c127d",
+      "model_sha256": "144d8d0a1113df87773e61ae4a54c84ed604434175f29cced57428643939e27d",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    },
+    "L5-lambdamart-cosine-s3": {
+      "run_sha256": "ae8b5757f115c6d2ea6134ca7acc976bc941093c495f9d2849118cdfc83cb4bb",
+      "sidecar_sha256": "acfb87da869f9d2b797931688dc678dfa9f62708c8a9891bc9ad21f07d16c498",
+      "legacy_run_sha256": "ae8b5757f115c6d2ea6134ca7acc976bc941093c495f9d2849118cdfc83cb4bb",
+      "legacy_sidecar_sha256": "c15bda17ca940c6d65358b5ff60d0663d174d0f62050249153bda51e2e576b34",
+      "dev_run_sha256": "836605bf00c9fd6eff30b91d8f81b6bc5a65491f510d39fa729b294a458fa548",
+      "dev_sidecar_sha256": "b78c870a1541c19687d55fb5b452f800334623e2fca80439b410ef78cd1015a7",
+      "model_sha256": "383ae5630e6b472f85c1c9d2e82587b25c74e49bae20f43513f5c81a6b57684c",
+      "rows": 181701,
+      "queries": 8956,
+      "exact_float64_scores_and_keys": true,
+      "dev_test_projected_provenance_match": true
+    }
+  }
+}

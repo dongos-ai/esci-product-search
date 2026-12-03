@@ -1,0 +1,12 @@
+test_default_arguments_do_not_execute (__main__.self_test.<locals>.Contracts.test_default_arguments_do_not_execute) ... ok
+test_every_declared_pin_is_strict_before_input_reads (__main__.self_test.<locals>.Contracts.test_every_declared_pin_is_strict_before_input_reads) ... ok
+test_failed_validation_diagnostic_never_exits_success (__main__.self_test.<locals>.Contracts.test_failed_validation_diagnostic_never_exits_success) ... ok
+test_low_memory_never_imports_runtime_or_writes_output (__main__.self_test.<locals>.Contracts.test_low_memory_never_imports_runtime_or_writes_output) ... ok
+test_output_never_overwrites_or_enters_source_inputs (__main__.self_test.<locals>.Contracts.test_output_never_overwrites_or_enters_source_inputs) ... ok
+test_resources_hide_cuda_and_verify_cap_and_affinity (__main__.self_test.<locals>.Contracts.test_resources_hide_cuda_and_verify_cap_and_affinity) ... ok
+test_valid_argument_preflight_creates_nothing (__main__.self_test.<locals>.Contracts.test_valid_argument_preflight_creates_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+OK

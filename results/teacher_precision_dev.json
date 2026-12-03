@@ -1,0 +1,86 @@
+{
+  "split": "dev",
+  "variant": "full",
+  "checkpoint_sha256": "9cfc05bbf08faea4f1d380cd2b377895ef58fd8a3d000cd8cd58f2a317ec23f4",
+  "teacher_fingerprint": "87103c4705ad8cbf2e3931e1e665a0ac7d657e99f904f6b110405686129a4caa",
+  "seed": 0,
+  "n_queries": 200,
+  "n_pairs": 4245,
+  "inputs_sha256": "200e81524bd809c4a2e38bcd36ae437d99b68ecfa17df7c3c33b546b559b9981",
+  "teacher_code_sha256": {
+    "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+    "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693"
+  },
+  "probe_code_sha256": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+  "precision_change_requires_new_explicit_recipe": true,
+  "timing": {
+    "highest": {
+      "seconds": [
+        13.89408039999762,
+        13.90291040000011
+      ],
+      "median_seconds": 13.898495399998865,
+      "distinct_pairs_per_second": 304.9250928269794,
+      "n_distinct_inputs": 4238,
+      "scope": "warm scoring including CPU collation and transfers; excludes tokenizer/model load; identical length-sorted batches"
+    },
+    "high": {
+      "seconds": [
+        9.33631510000123,
+        9.332590300000447
+      ],
+      "median_seconds": 9.334452700000838,
+      "distinct_pairs_per_second": 454.0169773424016,
+      "n_distinct_inputs": 4238,
+      "scope": "warm scoring including CPU collation and transfers; excludes tokenizer/model load; identical length-sorted batches"
+    }
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.14.1+cu130",
+  "max_abs_logit_delta": 0.01241445541381836,
+  "p99_abs_logit_delta": 0.002998402118682861,
+  "max_abs_expected_gain_delta": 0.002925549667354699,
+  "p99_abs_expected_gain_delta": 0.0008770790086481922,
+  "queries_with_display_order_change": 30,
+  "score_tie_pairs_fp32": 13,
+  "score_tie_pairs_tf32": 13,
+  "per_query_ndcg_delta_min": -0.007289338751570229,
+  "per_query_ndcg_delta_max": 0.0023055731174185246,
+  "fp32": {
+    "n": 200,
+    "n_zero_idcg": 0,
+    "excluded": {
+      "exact_p@4": 0,
+      "exact_p@10": 0
+    },
+    "ndcg": 0.8846990634479684,
+    "ndcg@4": 0.7834307322396253,
+    "dcg@4": 1.8775765650279523,
+    "exact_p@4": 0.68875,
+    "irrelevant@4": 0.2,
+    "ndcg@10": 0.806291424012278,
+    "dcg@10": 2.890065555703373,
+    "exact_p@10": 0.5585000000000001,
+    "irrelevant@10": 0.375
+  },
+  "tf32": {
+    "n": 200,
+    "n_zero_idcg": 0,
+    "excluded": {
+      "exact_p@4": 0,
+      "exact_p@10": 0
+    },
+    "ndcg": 0.8846395145929171,
+    "ndcg@4": 0.7826741583264055,
+    "dcg@4": 1.8756385205166222,
+    "exact_p@4": 0.6875,
+    "irrelevant@4": 0.2,
+    "ndcg@10": 0.8065512775517907,
+    "dcg@10": 2.891166591148963,
+    "exact_p@10": 0.559,
+    "irrelevant@10": 0.375
+  },
+  "delta_ndcg": -5.95488550513279e-05,
+  "speedup": 1.4889459346660587,
+  "logits_sha256": "3eca7385fa59303df0a07c975fb6775cffeb3410047f93904bf968c4440b3183"
+}

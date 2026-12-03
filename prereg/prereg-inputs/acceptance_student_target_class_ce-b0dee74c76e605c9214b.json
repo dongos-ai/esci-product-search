@@ -1,0 +1,89 @@
+{
+  "status": "verified",
+  "finished_utc": "2026-11-17T04:39:46.560489+00:00",
+  "wall_seconds": 1.2572510999998485,
+  "argv": [
+    "ablations",
+    "--name",
+    "student-target-class-ce",
+    "--a",
+    "L7-label-twin-s{seed}-original-hybrid-class-ce-cuda-fp32",
+    "--b",
+    "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32",
+    "--metric",
+    "ndcg",
+    "--B",
+    "10000",
+    "--recipes-tried",
+    "2"
+  ],
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "cap": {
+    "bytes": 2147483648,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpus": [
+    6,
+    7
+  ],
+  "threads": 2,
+  "admission": {
+    "physical": 20840910848,
+    "commit": 22845579264
+  },
+  "memory": {
+    "working_set_bytes": 242884608,
+    "peak_working_set_bytes": 255188992,
+    "private_commit_bytes": 310386688,
+    "peak_commit_bytes": 323383296
+  },
+  "test_judgments_read": false,
+  "source": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+  "inputs": {
+    "L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32": {
+      "parquet": "441b0c2acac6d9856a7d49a1e1c94934ac5ad9b4729d04d09c60319525224d85",
+      "sidecar": "e85d823c23b211a1b096de3baffe73f2c0f6c83948ceb68d3e8790ff8c3ba8b8"
+    },
+    "L7-label-twin-s1-original-hybrid-aug-cuda-fp32": {
+      "parquet": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+      "sidecar": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa"
+    },
+    "L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32": {
+      "parquet": "98b2e31a524825fb61cc2ec6f4b889011d10cbe6735eb6d1e18e51e84412e96a",
+      "sidecar": "382eb3fbfb2ec17a8cdea68c310308dc9d2570f3d7e921a0985dfe7e07cc238b"
+    },
+    "L7-label-twin-s2-original-hybrid-aug-cuda-fp32": {
+      "parquet": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+      "sidecar": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b"
+    },
+    "L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32": {
+      "parquet": "01949b099081780acebaa684a938d6bd50497205c05a2a83a4b5541b57bdcf97",
+      "sidecar": "d6ec8aa1a8ca8dfafb7703758b0694e70ed0bbdaab2b99eddd6b875051c7a18f"
+    },
+    "L7-label-twin-s3-original-hybrid-aug-cuda-fp32": {
+      "parquet": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+      "sidecar": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a"
+    }
+  },
+  "prepared_dev_source_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+  "outputs": {
+    "results\\ablations\\student-target-class-ce.json": "ee72b7377d632cf49efef870c1d50a3045c2a21265b875ed585f9e8fb38e1542",
+    "results\\ablations\\student-target-class-ce.md": "41022cac7b690d7e146c84126cbe51bc560e101aff9c58fe0af2b4b37ad59dfd"
+  },
+  "seed_summary": {
+    "values": {
+      "1": -0.0018486409522817107,
+      "2": 0.00014100515650051823,
+      "3": -0.0016247004344542887
+    },
+    "k": 3,
+    "mean": -0.0011107787434118269,
+    "sd": 0.001089843813553586,
+    "se": 0.0006292216191298112,
+    "min": -0.0018486409522817107,
+    "max": 0.00014100515650051823,
+    "sign_consistent": false,
+    "claim": false
+  }
+}

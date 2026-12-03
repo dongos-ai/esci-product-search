@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "generated_utc": "2026-11-17T17:37:37.134582+00:00",
+  "scope": "Completed local empirical campaign with fixed study selections and exactly one held-out read per joint-registered family.",
+  "teacher_fits": {
+    "planned": 3,
+    "complete": 3,
+    "fits": [
+      {
+        "variant": "full",
+        "status": "complete",
+        "steps": 10541,
+        "steps_total": 10541,
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\L6\\full\\train_summary.json",
+        "sha256": "6ca91f2c21d8067aa4a57737bce12ed3ee21b62e82b401491d5c6f7f773797dc",
+        "weights_sha256": "9cfc05bbf08faea4f1d380cd2b377895ef58fd8a3d000cd8cd58f2a317ec23f4"
+      },
+      {
+        "variant": "f0",
+        "status": "complete",
+        "steps": 5257,
+        "steps_total": 5257,
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\L6\\f0\\train_summary.json",
+        "sha256": "8b5f0be036c5a731668252eee8c8fdff85d2de554093c30bb79e0be38493a0a8",
+        "weights_sha256": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c"
+      },
+      {
+        "variant": "f1",
+        "status": "complete",
+        "steps": 5285,
+        "steps_total": 5285,
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\L6\\f1\\train_summary.json",
+        "sha256": "d57b32b9a9a6cb591ddd262ada00925e1ebddf2c09456119c318bdc92365a0ed",
+        "weights_sha256": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+      }
+    ]
+  },
+  "student_fits": {
+    "planned": 24,
+    "complete": 24,
+    "partial": 0,
+    "fits": [
+      {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug"
+      },
+      {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-aug"
+      },
+      {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-aug"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-aug"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-aug"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-aug"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-judged"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-judged"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-judged"
+      },
+      {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-binary-bce"
+      },
+      {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-binary-bce"
+      },
+      {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-binary-bce"
+      },
+      {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-gain-mse"
+      },
+      {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-gain-mse"
+      },
+      {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-gain-mse"
+      },
+      {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-class-ce"
+      },
+      {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-class-ce"
+      },
+      {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-class-ce"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-tbcb"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-tbcb"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-tbcb"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 1,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-tbcd"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 2,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-tbcd"
+      },
+      {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 3,
+        "status": "complete",
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-tbcd"
+      }
+    ]
+  },
+  "retriever_fits": {
+    "planned": 9,
+    "complete": 9,
+    "partial": 0,
+    "fits": [
+      {
+        "arm": "in-batch",
+        "seed": 1,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "6ef720a31d7b2eec253b10fe82cee0c2b1047bfe77b1d1df8fa77e923436667d",
+        "checkpoint_identity": "0483ec954c04439b65e45d92432f27333f6988ac2ae93852094a2fa1ff8455ec",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s1\\training.json",
+        "sha256": "e5886bb271b711f78b8b43bee78df0cb58ef0842558100143ac65b7489fda25d"
+      },
+      {
+        "arm": "in-batch",
+        "seed": 2,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "375e20d95d2ae378f0089c0d46d0965964e7f533c3a183487af97309fc014412",
+        "checkpoint_identity": "ddd7e5c4352e29bc81ba1c237814d15bf1d146a095e5353523b65f4dd0616a86",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s2\\training.json",
+        "sha256": "1542dcd8568c3cf6da3dabb005e3a9f1461621c06f7462ff2b3bfcbdbfbd837a"
+      },
+      {
+        "arm": "in-batch",
+        "seed": 3,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "1bf325973dc41626bfe0f9fc0307d421baca19bbc04fa9991a7965c004d9d8be",
+        "checkpoint_identity": "77b953e178808cfb02a677f48098869e010e68239fea76d60186fb77718ee6b0",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\in-batch-s3\\training.json",
+        "sha256": "3c089eca29fcfc48a7f6b235c58158e0305fa8e8153d70a820603f54a91c4e34"
+      },
+      {
+        "arm": "labeled-i",
+        "seed": 1,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "9fe5bcf1ca1d48f99ffb7bcd7f043ad4b2bfa00789ced7c2dc508e6355385457",
+        "checkpoint_identity": "05664f8ba9a67a0ebb63cb25f8df8ae6c15f75fcb1911e70b4a04680f4eb34ba",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s1\\training.json",
+        "sha256": "ac139aa09eb533ebe260c4288593e309e473f28969a52c0a96144f9581eb61d6"
+      },
+      {
+        "arm": "labeled-i",
+        "seed": 2,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "2dea9724361210732dc9c5d6652e86969985b16a41f6f2c2ac5a95076b07095a",
+        "checkpoint_identity": "2a2fdd07c85469e63a2b1c037178a3fad8090df760c26d90e843ab424749822c",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s2\\training.json",
+        "sha256": "b921ea7ceee2474083c2aca9baa8267d5eb8c372e1017fe3a9ad6ec4dce21afe"
+      },
+      {
+        "arm": "labeled-i",
+        "seed": 3,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "c5b6ef392f389edb976249f6cf10cfe1fa4444173926fced137b22b6f89a0845",
+        "checkpoint_identity": "c62f429e06df1de1630518cbea7747a945bb05d9c443d3cd8d78f9409f7cf4d6",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\labeled-i-s3\\training.json",
+        "sha256": "53648a8d956565a3971a23171a0fc01116f8b4e9043ad119d432a0ca8a063aed"
+      },
+      {
+        "arm": "mined",
+        "seed": 1,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "7af745326d0ce6e7ca17cc533b73f927ea3b7d9fede4419cb9a9884f5e5f2970",
+        "checkpoint_identity": "182ce824c7ed1cccdd44318ee13882cedbde9af986054d6cbd7dce2a18e33107",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s1\\training.json",
+        "sha256": "36296a211c5360dc4a53bb87725ae2db866bef5c7019850002beb305ee430961"
+      },
+      {
+        "arm": "mined",
+        "seed": 2,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "bda698f2d2fdf8c90946d943f4fae3287c6eb32dbdc4e606459ce806125f009f",
+        "checkpoint_identity": "22d20f3e7faad9bfcbbb8738f549fde2c4bc505eb548b5c77f120f85ad88a131",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s2\\training.json",
+        "sha256": "da189b1e2dfece60f5498cb7a4842266b45c47a98704761841315ba1c7e855c5"
+      },
+      {
+        "arm": "mined",
+        "seed": 3,
+        "directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+        "status": "complete",
+        "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8",
+        "training_fingerprint": "f8b6a89a35726d57a57e1a6edfb8ef6863bec6629fbb3d4252e87d941e7936d4",
+        "checkpoint_identity": "85b8776a427b05bfe63985d07be2a11eb155f0cec64246923db8d3b96f4a81f7",
+        "training_directory": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3",
+        "evidence": "C:\\Users\\researcher\\esci-data\\models\\retriever-finetuned\\mined-s3\\training.json",
+        "sha256": "e3f0e0d4b957c06542c3ace34266d6d309b8fa71e3bbd9e0963b45ebfc932810"
+      }
+    ],
+    "scope": "separate registered3-arm/3-seed add-on; profiles and partials are not complete",
+    "plan_identity": "50db943a2dc2d00a1dc5df5a74e1be623f457e3300e61c7583e2dc0049f18fd8"
+  },
+  "stages": [
+    {
+      "id": "hybrid_retrieval",
+      "status": "recorded",
+      "evidence": "results/hybrid_full_dev.json",
+      "sha256": "5ab7b8e6910c7daea3d012285f15965604ab0371aa0abfcd038b87bee2acabae"
+    },
+    {
+      "id": "augmented_ltr",
+      "status": "recorded",
+      "evidence": "results/augmented_ltr_dev.json",
+      "sha256": "a7760e08785d4e69ba299379e972fb7280da56c546764ca04b903f038a4e1c40"
+    },
+    {
+      "id": "error_review",
+      "status": "recorded",
+      "evidence": "results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.json",
+      "sha256": "3b554ff5709b562d23712c2e97e5161bd0e7ee317d980e0031ab2720799187b3"
+    },
+    {
+      "id": "http_baseline",
+      "status": "recorded",
+      "evidence": "results/loadtest/20261031T002609Z-387258.json",
+      "sha256": "7a6863f2b7717edc73dd6d0d2c162b18ff8c3bc24f88afc821c14ac6de9121ff"
+    },
+    {
+      "id": "serving_pilot",
+      "status": "recorded",
+      "evidence": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-runs\\pilots\\B-serving-2fce-pilot-v2\\pilot-run.json",
+      "sha256": "4b115f121d384ace9cfec22225004cd708f49cf4de3b8f064685740067fffc31"
+    },
+    {
+      "id": "teacher_quality_gate",
+      "status": "recorded",
+      "evidence": "results/teacher-gate-dev.json",
+      "sha256": "91d1856a9db9313972c02e96d3eddf36e6671a80d3846f4569ebca4a841e781d"
+    },
+    {
+      "id": "family1",
+      "status": "recorded",
+      "evidence": "results/confirmatory/family1.json",
+      "sha256": "d8e2b79aa444588666a5db87a2aa36ce5beb8bd0441e6d2ac3559db9eee0ab9b"
+    },
+    {
+      "id": "family2",
+      "status": "recorded",
+      "evidence": "results/confirmatory/family2.json",
+      "sha256": "0e471251ba8d2433a77d56926c17bbae17703ef9993883754783f7260d118631"
+    },
+    {
+      "id": "student_evaluation",
+      "status": "recorded",
+      "evidence": "results/completion/final-receipts/student_evaluation.json",
+      "sha256": "9973f486c600445d8198474f534235fe5ba93137196a412bf786600dfe68d8c9"
+    },
+    {
+      "id": "retriever_evaluation",
+      "status": "recorded",
+      "evidence": "results/completion/final-receipts/retriever_evaluation.json",
+      "sha256": "a81e7225141af8ef23657d2fdf9696abaa7c14a87af1ffcfebefd7288c609ed2"
+    },
+    {
+      "id": "final_serving_runs",
+      "status": "recorded",
+      "evidence": "results/completion/final-receipts/final_serving_runs.json",
+      "sha256": "c2517c53638ca1cc934bc65949fcd2b477b58fa615c347cb30d0477c39ffb39b"
+    },
+    {
+      "id": "source_reproduction",
+      "status": "recorded",
+      "evidence": "results/completion/final-receipts/source_reproduction.json",
+      "sha256": "be4652ac36c931f87a5d2c0fc58ad8af06b8b0f4745abb323b59fc57d370c348"
+    }
+  ],
+  "confirmatory_families_read": [
+    "family1",
+    "family2"
+  ],
+  "limitations": [
+    "Development comparisons are selection affected.",
+    "No shopper conversion experiment was observed.",
+    "Local host measurements are not a cloud SLA or cloud bill.",
+    "Public pretrained checkpoints have unverified ESCI exposure."
+  ]
+}

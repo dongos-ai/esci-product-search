@@ -1,0 +1,40 @@
+{
+  "format": "esci-research-launch-resources-v1",
+  "generated_utc": "2026-10-31T11:06:39.207020+00:00",
+  "launcher_sha256": "8c1a6ea441e89f0d819bf93ac8250f2add03ac7b192a03a7ab081f377506f854",
+  "controller_sha256": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+  "native_process_memory_limit": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "numeric_threads": 2,
+  "argv": [
+    "--include-student-scores",
+    "--wait-minutes",
+    "90",
+    "--block-minutes",
+    "120",
+    "--child-minutes",
+    "8",
+    "--directory",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T110639Z-42928"
+  ],
+  "scope": "Native process commit limit inherited by controller children; CPUs14/15 excluded. Reservation/checkpoint/source guards remain the reviewed controller's responsibility."
+}

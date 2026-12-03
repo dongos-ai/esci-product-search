@@ -1,0 +1,54 @@
+import contextlib,ctypes,datetime,hashlib,importlib.util,json,sys,time
+from pathlib import Path
+from esci_search import loadtest
+block=17
+class M(ctypes.Structure):
+    _fields_=[('length',ctypes.c_ulong),('load',ctypes.c_ulong),*[(n,ctypes.c_ulonglong) for n in ('total','available','page_total','page_available','virtual_total','virtual_available','extended')]]
+memory=M();memory.length=ctypes.sizeof(memory)
+if not ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(memory)):raise ctypes.WinError()
+if memory.available<7*2**30:raise RuntimeError('physical RAM preflight below7GiB; no token audit attempted')
+script=Path('scripts/audit_student_tokens.py').resolve()
+expected_script='f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018'
+cache=Path('C:/Users/researcher/esci-data/artifacts/student/token-audit/minilm-l6-max64')
+def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+if sha(script)!=expected_script or sha(cache/'recipe.json')!='1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e':raise RuntimeError('frozen token audit script/recipe changed')
+cap=loadtest.cap_memory(4)
+affinity=loadtest.pin([8,9,10,11])
+before=json.loads((cache/'summary.json').read_bytes())
+log=cache.parent.parent/f'token-audit-block-{block:02d}.log'
+profile=log.with_name(f'token-audit-block-{block:02d}-profile.json')
+if log.exists() or profile.exists():raise RuntimeError('block log already exists; no duplicate writer/retry')
+record={'block':block,'entry_point':'unchanged frozen public audit() API','started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'preflight_available_physical_bytes':memory.available,'required_free_physical_bytes':7*2**30,'memory_limit':cap,'affinity':affinity,'script_sha256':expected_script,'rows_before':{k:v['rows'] for k,v in before['templates'].items()},'operational_cap_change':{'previous_bytes':3*2**30,'new_bytes':4*2**30,'reason':'explicit root authorization after observed description-phase peak3220819968 bytes within405504 bytes of prior3GiB cap; scientific recipe, source, batch and tokenizer unchanged'},'public_api':{'pool':'C:/Users/researcher/esci-data/artifacts/student/pools/B-hybrid-rrf-k200/pairs.parquet','catalog':'C:/Users/researcher/esci-data/artifacts/catalog/products_clean.parquet','output':str(cache),'batch_size':2048,'max_length':64,'budget_minutes':2},'log':str(log)}
+start_profile=profile.with_name(profile.stem+'-start.json')
+start_profile.write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8')
+print('AUDIT_BLOCK_START '+json.dumps(record),flush=True)
+started,cpu_started=time.perf_counter(),time.process_time()
+try:
+    spec=importlib.util.spec_from_file_location('frozen_student_token_audit',script)
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    if sha(script)!=expected_script:raise RuntimeError('frozen source changed during import')
+    from esci_search import config,jobs,student,text
+    budget=jobs.Budget(2)
+    pool=config.artifacts_dir()/'student/pools/B-hybrid-rrf-k200/pairs.parquet'
+    status=text.catalog_cache_status()
+    metadata=json.loads(pool.with_name('pool.json').read_bytes())
+    if not status['fresh'] or metadata['preparation']['catalog_key']!=status['key'] or metadata['preparation']['catalog_sha256']!=module.sha(text.products_clean_path()):raise ValueError('token audit catalog differs from frozen training pool')
+    tokenizer_directory=student._resolve_source(student.MODEL_ID)
+    tokenizer_config=json.loads((tokenizer_directory/'config.json').read_bytes())
+    if tokenizer_config.get('num_hidden_layers')!=6 or tokenizer_directory.name!=student.MODEL_REVISION:raise ValueError('token audit requires pinned local MiniLM-L6 snapshot')
+    with log.open('w',encoding='utf-8') as output,contextlib.redirect_stdout(output),contextlib.redirect_stderr(output):
+        result=module.audit(pool=pool,catalog=text.products_clean_path(),tokenizer_directory=tokenizer_directory,output=cache,batch_size=2048,max_length=64,budget=budget,tokenizer_model_id=student.MODEL_ID,tokenizer_revision=student.MODEL_REVISION)
+        print(json.dumps(result,indent=2),flush=True)
+        code=jobs.report(result['complete'],'MiniLM train-pool field token audit')
+    if code:raise RuntimeError(f'audit refused/failed with exit{code}; no automatic retry')
+    if sha(script)!=expected_script:raise RuntimeError('frozen audit source changed during block')
+    if result['recipe_id']!='c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2' or result['rows']!=3528804 or sha(cache/'recipe.json')!='1a865b8fbbf5f40e883b56937e1fcc5d8ba872cda7799628dd7ef23e67cb461e':raise RuntimeError('token audit scientific recipe/population changed')
+    record.update(status='complete' if result['complete'] else 'partial',rows_after={k:v['rows'] for k,v in result['templates'].items()},reported_invocation_wall_seconds=result['invocation_wall_seconds'],summary_sha256=sha(cache/'summary.json'),recipe_sha256=sha(cache/'recipe.json'),recipe_id=result['recipe_id'])
+except BaseException as error:
+    record.update(status='error',error_type=type(error).__name__,error=str(error))
+    raise
+finally:
+    record.update(ended_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),wrapper_wall_seconds=time.perf_counter()-started,cpu_seconds=time.process_time()-cpu_started,memory=loadtest.memory_usage(),log_sha256=sha(log) if log.exists() else None,worker_active=False)
+    profile.write_text(json.dumps(record,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+    Path('results/completion/student-token-audit-resume.json').write_text(json.dumps(record,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+    print('AUDIT_BLOCK_END '+json.dumps(record),flush=True)

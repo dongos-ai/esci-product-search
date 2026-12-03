@@ -1,0 +1,44 @@
+{
+  "started_utc": "2026-10-31T06:25:51.355283+00:00",
+  "scope": "diagnostic immutable CPU bundle, historical lexical LTR and pretrained CE; not selected trained student, final v1/v2 or relevance evaluation",
+  "historical_source_bundle": "C:\\Users\\researcher\\esci-data\\bundles\\2fce892909b2979795aa3cea",
+  "cap": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "sources_sha256": {
+    "query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "serving.py": "12e05b344c1545350f8257133987b91aa44db431ef61ac9bbf2c5939eebb5749",
+    "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100"
+  },
+  "status": "error",
+  "error": "ValueError('ONNX query encoder parent package differs from the dense source record')",
+  "wall_seconds": 2.576950599999691,
+  "memory": {
+    "working_set_bytes": 53071872,
+    "peak_working_set_bytes": 587157504,
+    "private_commit_bytes": 72945664,
+    "peak_commit_bytes": 608342016
+  },
+  "ended_utc": "2026-10-31T06:25:53.932731+00:00"
+}

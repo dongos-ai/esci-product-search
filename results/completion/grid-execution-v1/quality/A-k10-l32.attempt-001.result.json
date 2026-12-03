@@ -1,0 +1,8 @@
+{
+  "status": "partial",
+  "proof": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\046a497bac2adb36881c\\proof.json",
+  "proof_sha256": "14976103541e03c5ce4de4921a5d5c8b45e82b6548c53b3b75a87a0ac2c230d3",
+  "score_tag": "operating-grid-x831425e930e676481ce4",
+  "export_manifest_sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c",
+  "runs": {}
+}

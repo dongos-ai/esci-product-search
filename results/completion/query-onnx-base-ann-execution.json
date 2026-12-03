@@ -1,0 +1,35 @@
+{
+  "started_utc": "2026-10-31T06:12:58.845475+00:00",
+  "scope": "same registered256 devquery text-only ANN/exact CPU validation, no labels/GPU/end-to-end SLA",
+  "cap": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "status": "error",
+  "error": "FileNotFoundError(2, 'No such file or directory')",
+  "wall_seconds": 69.29683330000262,
+  "memory": {
+    "working_set_bytes": 2691481600,
+    "peak_working_set_bytes": 5631062016,
+    "private_commit_bytes": 3391033344,
+    "peak_commit_bytes": 7040163840
+  },
+  "ended_utc": "2026-10-31T06:14:08.370339+00:00"
+}

@@ -1,0 +1,2609 @@
+{
+  "split": "dev",
+  "system": "L6-teacher",
+  "selection": "first 200 non-Exact top-1 queries by id",
+  "ties": "deterministic product-id order for examples only; metrics are tie-aware",
+  "manual_adjudication_complete": false,
+  "examples": [
+    {
+      "query_id": 14,
+      "query": "#1 selling shoes for men without shoeleases",
+      "top1_product_id": "B07567J1BS",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 23,
+      "query": "#12 black boys chain necklace without baseball stitches",
+      "top1_product_id": "B07DGTD1QS",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 50,
+      "query": "#i am not chinese",
+      "top1_product_id": "753548672X",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 51,
+      "query": "#i may not look like diesel decals",
+      "top1_product_id": "B08JYX75H7",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 95,
+      "query": "$35 bay casting left handed pole that does not do backlash",
+      "top1_product_id": "B0764K817P",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 97,
+      "query": "$4 worthy items not books",
+      "top1_product_id": "B07HY9DC4N",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 107,
+      "query": "$80 golf cart without roof",
+      "top1_product_id": "B000LOYSSK",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 112,
+      "query": "&#34;bed swing without stand&#34;",
+      "top1_product_id": "B07FM2SRSC",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 132,
+      "query": "'freeze dryer' machine not dehydrator",
+      "top1_product_id": "B01DI9W9ZI",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 249,
+      "query": ", rotating extended fans not a ceiling fan",
+      "top1_product_id": "B001R1RXUG",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 265,
+      "query": ",usical not necklae pendant",
+      "top1_product_id": "B01CLBM5MG",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 297,
+      "query": "-10an with 1/8 not hole",
+      "top1_product_id": "B0716WMDM4",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 350,
+      "query": ".5 female not fitting plastic",
+      "top1_product_id": "B082M184TQ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 391,
+      "query": "/ wash cold with like do not dry remove prom",
+      "top1_product_id": "B0040ZEHPK",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 441,
+      "query": "0.5 cc syringes without needle",
+      "top1_product_id": "B013WWFJX0",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 449,
+      "query": "0.53 cu. ft. retro mini fridge in white without freezer",
+      "top1_product_id": "B07SV4RRRY",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 455,
+      "query": "0.7 lead us not into temptation",
+      "top1_product_id": "B00L1HUFJC",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 469,
+      "query": "00 gauge funny christmas",
+      "top1_product_id": "B07L1JC8F7",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 487,
+      "query": "01 g scale without auto off",
+      "top1_product_id": "B00XWEAGRS",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 488,
+      "query": "01 maybe your heart\u2019s not in it no more the wallflowers",
+      "top1_product_id": "B00VCOW100",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 490,
+      "query": "01 tahoe ac compressor with rear without clutch",
+      "top1_product_id": "B001B7C11C",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 566,
+      "query": "08 bmw x5 a/c air compressor without adaptive",
+      "top1_product_id": "B01006HHD6",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 571,
+      "query": "08 corolla rear shocks",
+      "top1_product_id": "B01M322K0J",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 572,
+      "query": "08 do not disturb",
+      "top1_product_id": "B08PTHMVDZ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 581,
+      "query": "09 honda odyssey struts without spring and shocks",
+      "top1_product_id": "B08M9NXWWR",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 583,
+      "query": "09 nissan altima coupe passenger headlight",
+      "top1_product_id": "B005S0AHPK",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 624,
+      "query": "1 1/2 tablespoon",
+      "top1_product_id": "B07FXY7HXZ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 643,
+      "query": "1 14 brown leather belt without buckle",
+      "top1_product_id": "B01723RDOI",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 662,
+      "query": "1 52 by 84 thermal drape not blackout",
+      "top1_product_id": "B07BQX4P4M",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 693,
+      "query": "1 can of pumpkin for dogs without sugar",
+      "top1_product_id": "B009F28PY2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 724,
+      "query": "1 dooler figits not scam",
+      "top1_product_id": "B00ZY6JHU4",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 736,
+      "query": "1 foot long hinge without holes",
+      "top1_product_id": "B007HBV02C",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 743,
+      "query": "1 gallon brown glass bottle",
+      "top1_product_id": "B000SKX0N6",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 746,
+      "query": "1 gallon ziplock bags the king without the zip clip",
+      "top1_product_id": "B07VFSNBW1",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 817,
+      "query": "1 ml 28 gauge 1/2 inch attached needle without safety",
+      "top1_product_id": "B01N704MMD",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 853,
+      "query": "1 pcs cooking pots and pans without handle",
+      "top1_product_id": "B076B5BQ78",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 864,
+      "query": "1 ply disposable mask without nose clip",
+      "top1_product_id": "B089LLJFFN",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 867,
+      "query": "1 pound grain scoop",
+      "top1_product_id": "B00004OCLX",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 887,
+      "query": "1 subject notebook without sprial",
+      "top1_product_id": "B094182DKQ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 977,
+      "query": "1.25 inch woos rod",
+      "top1_product_id": "B01F80WBJ4",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1000,
+      "query": "1.5 quart saucepan without lid",
+      "top1_product_id": "B07VCVDJ5Y",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1012,
+      "query": "1.6 cu. ft mini fridge in black without freezer by danby",
+      "top1_product_id": "B00PI7PL1I",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1033,
+      "query": "1.9 fridge without freezer",
+      "top1_product_id": "B07F9PH82Z",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1082,
+      "query": "1/2 wheel lug nuts",
+      "top1_product_id": "B07QM9WD6B",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1092,
+      "query": "1/2mm syringe without needle",
+      "top1_product_id": "B07P11F21N",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1093,
+      "query": "1/2oz amber bottle without lid",
+      "top1_product_id": "B07B9QRY46",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1113,
+      "query": "1/4 lb jump rope without handles",
+      "top1_product_id": "B000FT4XWC",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1194,
+      "query": "10 ft x 30 in intex liner without pump",
+      "top1_product_id": "B000MBUOOO",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1216,
+      "query": "10 in. wash brush without handle by rubbermaid",
+      "top1_product_id": "B005KCKNFU",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1256,
+      "query": "10 liter water container without cap",
+      "top1_product_id": "B0024O8JV2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1264,
+      "query": "10 micron fuel filter 6an without regulator",
+      "top1_product_id": "B07VDXCJDQ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1281,
+      "query": "10 pack of locks with keys",
+      "top1_product_id": "B01NH50C2Y",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1307,
+      "query": "10 stickers for cash envelopes without book",
+      "top1_product_id": "B08JPNB86X",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1323,
+      "query": "10 x 5 x 13 inch polka dot party bags without handles",
+      "top1_product_id": "B08XYM88RL",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1346,
+      "query": "10-port usb hub aluminum for laptop without charger",
+      "top1_product_id": "B07GLP8SD1",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1515,
+      "query": "100\u201d cutain rod without center support",
+      "top1_product_id": "B06XHLRLTH",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1570,
+      "query": "10gal white trash can without lid",
+      "top1_product_id": "B00F63LN9I",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1611,
+      "query": "10oz mason jars without lid with handle",
+      "top1_product_id": "B07TBB3RFT",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1621,
+      "query": "10x 13 picture without the frame",
+      "top1_product_id": "B08FM1PMDD",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1622,
+      "query": "10x 30tents without sidewalls",
+      "top1_product_id": "B091Z1VS1S",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1761,
+      "query": "116pc stoneware dinnerware set without cups",
+      "top1_product_id": "B01M7Y6N2L",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1779,
+      "query": "11th birthday crown without slash",
+      "top1_product_id": "B0778VV1VV",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 1979,
+      "query": "12v c7 led light string",
+      "top1_product_id": "B06VTGDD33",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2031,
+      "query": "13 gal garbage cans with lid",
+      "top1_product_id": "B000UGRD6S",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2190,
+      "query": "150 amp connector winch",
+      "top1_product_id": "B07778FB62",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2239,
+      "query": "16 inch ring light without stand",
+      "top1_product_id": "B08WWT66NQ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2267,
+      "query": "16mm concrete drill bit hex",
+      "top1_product_id": "B07S675R4V",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2367,
+      "query": "18k gold english pendant for men",
+      "top1_product_id": "B07L853HPV",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2473,
+      "query": "1\u201d bike seat post",
+      "top1_product_id": "B000AO9Q4C",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2475,
+      "query": "1\u201d sink stopper and strainer",
+      "top1_product_id": "B07W5PNSFW",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2860,
+      "query": "20mm jubilee bracelet",
+      "top1_product_id": "B07FS9Q8JS",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2880,
+      "query": "20x20 valentine pillow covers",
+      "top1_product_id": "B07XGLNZ7Y",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 2934,
+      "query": "220v gfci plug",
+      "top1_product_id": "B06XPFB6ND",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3022,
+      "query": "24 volt solar panels",
+      "top1_product_id": "B07H4HS7QM",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3163,
+      "query": "28 inch blonde bundle",
+      "top1_product_id": "B07WLKTHZ7",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3458,
+      "query": "3 way switch",
+      "top1_product_id": "B07ZSF554H",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3590,
+      "query": "30 inch tv",
+      "top1_product_id": "B07PBXMCLP",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3620,
+      "query": "300 win mag muzzle brake",
+      "top1_product_id": "B000N8MXZO",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3622,
+      "query": "300cc motorcycle",
+      "top1_product_id": "B07Q7G4KDT",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3661,
+      "query": "32 caliber bullets",
+      "top1_product_id": "B004WUNIO4",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3729,
+      "query": "35 long gallon aquarium lid",
+      "top1_product_id": "B07GFWYLMM",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3737,
+      "query": "350z wheels",
+      "top1_product_id": "B00IAAUSY0",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3810,
+      "query": "37 inch monitor",
+      "top1_product_id": "B07H5TK2LD",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3946,
+      "query": "3m white buffing pads",
+      "top1_product_id": "B000KSTFHQ",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3953,
+      "query": "3ml syringe luer lock",
+      "top1_product_id": "B01DG8O594",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 3992,
+      "query": "3x mens christmas pajamas",
+      "top1_product_id": "B07T81MV29",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4072,
+      "query": "4 inch oversized yoga block",
+      "top1_product_id": "B001AW5GPQ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4160,
+      "query": "4/4 violin tailpiece thomastik",
+      "top1_product_id": "B0844H7XF9",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4168,
+      "query": "40 hp mercury outboard ignition switch box",
+      "top1_product_id": "B07ZK7ZT5B",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4527,
+      "query": "5 inch quilting ruler",
+      "top1_product_id": "B0721Y1T8H",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4555,
+      "query": "5 pound dumbbells",
+      "top1_product_id": "B002OF34CU",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4671,
+      "query": "500 lb chain hoist",
+      "top1_product_id": "B07N7Y29KL",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4746,
+      "query": "556 mags",
+      "top1_product_id": "B075ZL1MY5",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4804,
+      "query": "5x sweaters",
+      "top1_product_id": "B07QB4P7BP",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 4937,
+      "query": "6.6ft fishing rod",
+      "top1_product_id": "B01KYCAL5C",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5050,
+      "query": "6mm earring gold flat",
+      "top1_product_id": "B076HBYJTK",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5184,
+      "query": "75 carat diamond rings curved",
+      "top1_product_id": "B01NABRWMA",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5236,
+      "query": "7\u201d square self watering pots",
+      "top1_product_id": "B082WJCGYR",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5334,
+      "query": "80s band shirt",
+      "top1_product_id": "B072PT545V",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5348,
+      "query": "80w x 60l black african tapestry",
+      "top1_product_id": "B07B7PPKM5",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5392,
+      "query": "8mm rubberband",
+      "top1_product_id": "B01CG1G39W",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5430,
+      "query": "8x8 shed window",
+      "top1_product_id": "B07VGSYQJ2",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5621,
+      "query": "A navy blue puffer jacket which covers my bum and has a fur lined hood.  It also has a gold zip & fleece lined pockets",
+      "top1_product_id": "B07V6MYFY2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5659,
+      "query": "I need something timeless and that can go with any outfit, not a thin fabric but not thick either because I get warm easily. ",
+      "top1_product_id": "B007YXN9LI",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5663,
+      "query": "I want a black leather jacket with gold zips and pocket buttons",
+      "top1_product_id": "B010XTX4IW",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 5748,
+      "query": "Portable, touch-screen, with a pen, high resolution display, good speakers. ",
+      "top1_product_id": "B07WC2NL2G",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6063,
+      "query": "abdl school girl",
+      "top1_product_id": "B014QBS5AA",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6134,
+      "query": "abstract",
+      "top1_product_id": "B01HC55HFS",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6342,
+      "query": "acid cigar sampler pack",
+      "top1_product_id": "B01LDEZ2OA",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6420,
+      "query": "acrylic overlay",
+      "top1_product_id": "B00JVZH2LU",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6489,
+      "query": "acurite 14\" office wall clock",
+      "top1_product_id": "B015E5U424",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6595,
+      "query": "adelita madrigal",
+      "top1_product_id": "B00CL673C4",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 6796,
+      "query": "adidas yellow t-shirt",
+      "top1_product_id": "B074XDYYHN",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7288,
+      "query": "air filter nissan pathfinder",
+      "top1_product_id": "B07JXZ98B3",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7322,
+      "query": "air fryer visible",
+      "top1_product_id": "B0106Q1DYY",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7494,
+      "query": "airpod case off white brand with clip clear",
+      "top1_product_id": "B07S74C6JP",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7529,
+      "query": "airpod without charging case",
+      "top1_product_id": "B07PXGQC1Q",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7823,
+      "query": "aldo bags for men",
+      "top1_product_id": "B0753YPRWJ",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7884,
+      "query": "alexa devices",
+      "top1_product_id": "B01J24C0TI",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 7907,
+      "query": "alexa trade in program",
+      "top1_product_id": "B07XKF5RM3",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8114,
+      "query": "all or nothing tottenham hotspur",
+      "top1_product_id": "B08DL9CK9S",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8261,
+      "query": "aloe vera gel for hair",
+      "top1_product_id": "B0080EEMCA",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8318,
+      "query": "alpine waist pack",
+      "top1_product_id": "B07GHR1RY8",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8397,
+      "query": "aluminum foldable chair",
+      "top1_product_id": "B07MZ963B8",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8524,
+      "query": "amazon chat now",
+      "top1_product_id": "B000WQ10W4",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8549,
+      "query": "amazon essentials shirt blazer",
+      "top1_product_id": "B07DR1Q9ZK",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 8584,
+      "query": "amazon music app for pc windows 10",
+      "top1_product_id": "B00QVZ6MXC",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9077,
+      "query": "andy johnson missions",
+      "top1_product_id": "B07377ZVCL",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9569,
+      "query": "apex kids hoodies",
+      "top1_product_id": "B07PCQZ3YB",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9625,
+      "query": "apple 18 watt charger",
+      "top1_product_id": "B07XJSM6NF",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9849,
+      "query": "apple watch band holder case in leather",
+      "top1_product_id": "B07PXQCGXJ",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9877,
+      "query": "apple watch not band",
+      "top1_product_id": "B08T662Q5J",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": true,
+        "number_unit": false,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 9994,
+      "query": "aqua di gio body fragrance for men",
+      "top1_product_id": "B072KJLM48",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10128,
+      "query": "arcade portable basketball",
+      "top1_product_id": "B07XFPSZ58",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10476,
+      "query": "art mask",
+      "top1_product_id": "B0872BXJ9R",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10494,
+      "query": "art sets for girls ages 7-12",
+      "top1_product_id": "B071CQWSX8",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10506,
+      "query": "art supplies for kids age 7-9",
+      "top1_product_id": "B0084JUNVU",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10681,
+      "query": "asics tiger kill bill",
+      "top1_product_id": "B07M8YQ78Z",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 10973,
+      "query": "atlanta braves cake decorations",
+      "top1_product_id": "B06XFR8Z5F",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11104,
+      "query": "audiobook players with wifi",
+      "top1_product_id": "B082Y1462C",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11110,
+      "query": "audios next generation bluetooth 5.0 wireless earbuds",
+      "top1_product_id": "B081PGLYND",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11300,
+      "query": "autoimmune juicer books",
+      "top1_product_id": "B07QQP3YGR",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11382,
+      "query": "ava max christmas without you",
+      "top1_product_id": "B018J84WTY",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11468,
+      "query": "avery circle labels 1/4\u201d",
+      "top1_product_id": "B004INFQMM",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11620,
+      "query": "b'pastel accent tree'",
+      "top1_product_id": "B07HC1V3DS",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11639,
+      "query": "b01m19wki0 aquaboon 5 micron",
+      "top1_product_id": "B01LZOZ85L",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": false,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11715,
+      "query": "baby add on items",
+      "top1_product_id": "B00001QEA4",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11751,
+      "query": "baby beehinds",
+      "top1_product_id": "B000YDDF6O",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11824,
+      "query": "baby boy shoes 4.5-5",
+      "top1_product_id": "B074H63C2D",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 11921,
+      "query": "baby fireplace shield",
+      "top1_product_id": "B084DYCWMM",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 12018,
+      "query": "baby heartbeat monitor pregnancy",
+      "top1_product_id": "B008VUMJ9Q",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 12201,
+      "query": "baby snow gloves and booties",
+      "top1_product_id": "B07H8F5ZHJ",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 12367,
+      "query": "back cocktail dress",
+      "top1_product_id": "B01M1NW31I",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 12389,
+      "query": "back roller for cracker",
+      "top1_product_id": "B078W768F3",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 12409,
+      "query": "back to school supplies for girls",
+      "top1_product_id": "B01IBW03Z0",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13014,
+      "query": "banjo bridge 5 string 5/8",
+      "top1_product_id": "B004WMJRQK",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13261,
+      "query": "barossa window",
+      "top1_product_id": "B088631MX1",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13407,
+      "query": "basic open hamper white - room essentials\u2122",
+      "top1_product_id": "B06Y19N3BK",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13412,
+      "query": "basichand operated pencil sharpener",
+      "top1_product_id": "B08521L9H2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13440,
+      "query": "basketball gear",
+      "top1_product_id": "B001CI36XM",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13668,
+      "query": "bathandbodyworks bath bombs",
+      "top1_product_id": "B00GBFYWBG",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13670,
+      "query": "bathing bape mask",
+      "top1_product_id": "B0872VN89L",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13889,
+      "query": "batteries for xbox one controller",
+      "top1_product_id": "B076BMH2YL",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 13921,
+      "query": "battery lead",
+      "top1_product_id": "B000BOBZJ0",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14057,
+      "query": "bbc",
+      "top1_product_id": "B004KAQQ5E",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14079,
+      "query": "bbq sticks for campfire long fun",
+      "top1_product_id": "B07D76SCRG",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14114,
+      "query": "be anxious for nothing posters",
+      "top1_product_id": "B00AXTXKCI",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14149,
+      "query": "beach buggy",
+      "top1_product_id": "B074S81PZ6",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14268,
+      "query": "beanies long",
+      "top1_product_id": "B00V6XUPNM",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14680,
+      "query": "beer labels",
+      "top1_product_id": "B07B3X85S3",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 14805,
+      "query": "bella canvas shirt triblend",
+      "top1_product_id": "B07K16Y6XW",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15111,
+      "query": "best iron supplements for women",
+      "top1_product_id": "B003PGJLRO",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15303,
+      "query": "beyblade case with beyblades",
+      "top1_product_id": "B07TLJNGB2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15315,
+      "query": "beyonce black is king",
+      "top1_product_id": "B08LLD63RH",
+      "top1_label": "C",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15346,
+      "query": "bi tapestry",
+      "top1_product_id": "B08R6T31DM",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15634,
+      "query": "big girls shoes with fur",
+      "top1_product_id": "B07NLBT4TP",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15655,
+      "query": "big little lies season 2",
+      "top1_product_id": "B00X8UHWD2",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15721,
+      "query": "bigfoot buffers",
+      "top1_product_id": "B07PYNXS6B",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 15940,
+      "query": "bio glo",
+      "top1_product_id": "B07D92NGTV",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16052,
+      "query": "bird shooting gun",
+      "top1_product_id": "B07MZYLVFF",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16164,
+      "query": "bison designs grateful dead",
+      "top1_product_id": "B082YZ4D79",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16190,
+      "query": "bite me not mosquito coil wristband",
+      "top1_product_id": "B002ECFV5G",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16485,
+      "query": "black dresses for women funeral",
+      "top1_product_id": "B07JFZ38L5",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16539,
+      "query": "black friday sales",
+      "top1_product_id": "B0795YWQKX",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16844,
+      "query": "black stripe tube socks",
+      "top1_product_id": "B011B3NR4A",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 16958,
+      "query": "blackhead extractor b07smrmywf",
+      "top1_product_id": "B07Y8HHZF1",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17290,
+      "query": "blu vivo 5",
+      "top1_product_id": "B07SS5HC8D",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17306,
+      "query": "blue and brown wall decor",
+      "top1_product_id": "B08MBPC7XM",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17397,
+      "query": "blue jean outfit for toddler boys",
+      "top1_product_id": "B017IZZG3A",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17402,
+      "query": "blue leather 1inch 3 ring binder",
+      "top1_product_id": "B002801SBA",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": true,
+        "long": true,
+        "hard": true
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17504,
+      "query": "blue w wallet",
+      "top1_product_id": "B07ZBVZNV4",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17758,
+      "query": "board books",
+      "top1_product_id": "1503723003",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17776,
+      "query": "boat docking bumper",
+      "top1_product_id": "B079RT7JR2",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 17979,
+      "query": "boggs",
+      "top1_product_id": "B000TH8OZW",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18035,
+      "query": "boho toddler girls sets",
+      "top1_product_id": "B084YRVFNG",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18266,
+      "query": "bones",
+      "top1_product_id": "B005OCX8VC",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18510,
+      "query": "boot swimsuit",
+      "top1_product_id": "B07XWBLK3G",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18531,
+      "query": "boots for men work construction",
+      "top1_product_id": "B01LB2TNJY",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18575,
+      "query": "borderlands wallet",
+      "top1_product_id": "B07YYRF2N1",
+      "top1_label": "S",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    },
+    {
+      "query_id": 18699,
+      "query": "boss opossum",
+      "top1_product_id": "B087P5B9NP",
+      "top1_label": "I",
+      "query_tags": {
+        "negation": false,
+        "number_unit": false,
+        "long": false,
+        "hard": false
+      },
+      "cause": "requires manual adjudication"
+    }
+  ]
+}

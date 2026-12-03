@@ -1,0 +1,20 @@
+{
+  "format": "esci-interrupted-reservation-release-v1",
+  "released_utc": "2026-10-31T22:20:00.380767+00:00",
+  "source_block": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\research-blocks\\20261031T155030Z-35688",
+  "original_block_status": "running historical snapshot; not marked complete",
+  "block_json_sha256": "6ae1a25e02ddb93181b43c673bffb9d8ff706d0bd1300ea58443e3cd83358b07",
+  "last_completed_task": "class-ce seed1 canonical dev/test scores, worker0000, exit0",
+  "last_unresolved_task": "class-ce seed2 training, worker0001; checkpoint audit pending",
+  "host_boot_observed_local": "2026-10-31 17:15:49 America/New_York",
+  "verified_before_release": "No ESCI Python coordinator or worker; nvidia-smi lists desktop applications only",
+  "ledger_before_sha256": "0ce6469870e809064c3b262724fef20122dd6e1256af1adb2cbea8cccc04f8bf",
+  "ledger_written_sha256": "d12b97bb0482acac94d100fe03496a49488d2de9659c95b3526ab9256f7e4595",
+  "reserved_wall_hours_including_stale_hold": 6.4917724352777775,
+  "actual_active_gpu_hours": null,
+  "own_hold_only": true,
+  "processes_interrupted": false,
+  "original_block_and_checkpoints_modified": false,
+  "next_turn": "NVIDIA queued bounded diagnostic; no immediate ESCI GPU claim",
+  "gpu_lock_file_deleted": false
+}

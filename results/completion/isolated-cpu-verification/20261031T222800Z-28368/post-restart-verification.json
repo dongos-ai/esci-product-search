@@ -1,0 +1,46 @@
+{
+  "format": "esci-post-restart-cpu-verification-v1",
+  "generated_utc": "2026-10-31T22:33:31.573582+00:00",
+  "status": "complete",
+  "prerequisites_passed": true,
+  "observed_git_head": "220d09d050d9310271649710fdc26b274066b886",
+  "source_count": 171,
+  "matches_current_raw_git_blobs": true,
+  "source_bytes_unchanged": true,
+  "source_set_sha256": "9138ed8e24754d8598c0ea5822e1c2bbb627ea8968f8ef0ef334780e5e0b7542",
+  "pytest_counts": {
+    "passed": 2282,
+    "skipped": 1,
+    "deselected": 152,
+    "xfailed": 6,
+    "warnings": 24
+  },
+  "pytest_wall_seconds": 308.5173727000001,
+  "resource_limits": {
+    "bytes": 6442450944,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpu_affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "numeric_threads": 2,
+  "cuda_visible_devices": "",
+  "memory": {
+    "working_set_bytes": 1185013760,
+    "peak_working_set_bytes": 4300300288,
+    "private_commit_bytes": 2012930048,
+    "peak_commit_bytes": 4944433152
+  },
+  "ruff_exit_code": 0,
+  "source_hashes": {
+    "results/completion/isolated-cpu-verification/20261031T222800Z-28368/receipt.json": "e1a7f7c52fc7b77a4b4d1b86db49a0b4b1eb0a3b9f4f2231ac48e79e0af37799",
+    "results/completion/isolated-cpu-verification/20261031T222800Z-28368/pytest.log": "076b49caa7a2f6ffa58f13ffc3317fc5d3b548a5e5880f52314e2dfb192ee5a0",
+    "results/completion/isolated-cpu-verification/20261031T222800Z-28368/ruff-receipt.json": "d26eee8838ddd6d1b85ab54349cbe26c00259a4a00b1aca04c326bb4320003dc",
+    "results/completion/isolated-cpu-verification/20261031T222800Z-28368/ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  "scope": "Post-restart source CPU suite and lint, including synthetic model roundtrips; excludes empirical data, CUDA jobs and campaign completion."
+}

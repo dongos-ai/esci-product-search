@@ -1,0 +1,386 @@
+[
+  {
+    "query_id": 82,
+    "cause": [
+      "negation",
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "The query excludes a pack, yet BunMo 8pk is graded Exact and falls from rank 1 to 5. The new top item is a mixed fidget pack graded Substitute. Pack exclusion and the visible grades conflict, so the metric loss is not a clean measure of constraint satisfaction."
+  },
+  {
+    "query_id": 217,
+    "cause": [
+      "negation",
+      "label_noise_suspected"
+    ],
+    "review_note": "The new top item is creamy peanut butter graded Irrelevant, while several crunchy peanut butters are graded Exact despite 'not butter'. This exposes both a negation failure and a possible query/grade inconsistency; the grade issue is a hypothesis, not an independent correction."
+  },
+  {
+    "query_id": 440,
+    "cause": [
+      "number_unit_quantity",
+      "uncertain"
+    ],
+    "review_note": "Both systems put the 3ml syringe graded Irrelevant first. The new model demotes an Exact 1ml syringe from rank 2 to 14 while promoting an Exact 5ml syringe. None of the displayed capacities is 0.5cc; the intended capacity versus measured-dose distinction needs more context."
+  },
+  {
+    "query_id": 717,
+    "cause": [
+      "negation",
+      "uncertain"
+    ],
+    "review_note": "The query asks for one-day shipping and excludes China. Those delivery/origin facts are not present in the shown catalog fields, so the reordering among Exact fidget products cannot be attributed confidently to satisfying the requested constraints."
+  },
+  {
+    "query_id": 1072,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "The 1/2 NPT die with 1-1/2-inch outside diameter falls from rank 3 to 5. Distinguishing thread size from outside diameter and reading fractions matters here; matching several isolated numbers does not establish the requested 1/2 NPT specification."
+  },
+  {
+    "query_id": 1323,
+    "cause": [
+      "negation",
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "The model demotes Exact-graded 10x5x13 bags explicitly 'with handles' and promotes a size-matching marble-pattern Substitute. The query says polka dot and without handles, so the large metric loss coexists with visible conflicts in the relevance grades and multiple attributes."
+  },
+  {
+    "query_id": 1621,
+    "cause": [
+      "negation",
+      "number_unit_quantity"
+    ],
+    "review_note": "The query excludes the frame, but both displayed rankings contain frames. 'Without mat' in product titles is a different exclusion. The new first item is an 11x13 frame graded Irrelevant, adding a dimension mismatch to the scope error."
+  },
+  {
+    "query_id": 2239,
+    "cause": [
+      "negation",
+      "number_unit_quantity",
+      "label_noise_suspected"
+    ],
+    "review_note": "The requested ring light is 16 inches without a stand. A 12-inch kit with tripod is graded Exact and is demoted, while a 16-inch product graded Substitute moves first. Visible size/stand constraints conflict with the Exact grade, making this a suspected annotation issue as well as a constraint-sensitive case."
+  },
+  {
+    "query_id": 3270,
+    "cause": [
+      "other"
+    ],
+    "review_note": "A backing plate graded Complement remains first in both systems, while the complete 2x72 grinder graded Exact drops from rank 2 to 6. The important semantic distinction is a complete machine versus its matching accessories, not merely matching the 2x72 string."
+  },
+  {
+    "query_id": 3551,
+    "cause": [
+      "number_unit_quantity",
+      "other"
+    ],
+    "review_note": "The exact 3/8-inch fid remains first, but another explicit 3/8 FID drops from rank 2 to 11 while a more generic fid set rises. The loss lies in ordering size-compatible tools below the unchanged top result; the displayed evidence does not support a brand-preference claim."
+  },
+  {
+    "query_id": 3808,
+    "cause": [
+      "number_unit_quantity"
+    ],
+    "review_note": "A 48x36x72 enclosure graded Substitute is promoted above two 36x72 Exact products, and a 33x78 panel also rises. The model appears to match shared numbers without reliably binding width and height to the requested panel dimensions."
+  },
+  {
+    "query_id": 4816,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The displayed harmed and promoted products are all graded Exact and explicitly 5x8 rugs. Their tradeoff does not reveal a clear size, brand or exclusion failure; the small full-list metric loss cannot be diagnosed confidently from these examples alone."
+  },
+  {
+    "query_id": 5817,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "A study guide graded Substitute stays first, while a Cliffs Notes product graded Exact falls from rank 4 to 6. Book versus commentary/edition semantics matter, and the Exact grade on commentary is questionable for a request for Hemingway's paperback, but this is not independently adjudicated."
+  },
+  {
+    "query_id": 5958,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The one-token query 'a20' is compatible with both a Bose headset and Samsung phone, and both are graded Exact. The metric loss reflects reordering ambiguous Exact intents; catalog text alone does not establish which user intent should dominate."
+  },
+  {
+    "query_id": 6595,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The new top result is a Renaissance madrigal collection graded Irrelevant; the reference also returns an Irrelevant 'Adelita' item. An Exact book with a different visible title is demoted, suggesting named-entity/creator disambiguation, but the necessary creator context is absent from the displayed titles."
+  },
+  {
+    "query_id": 6703,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The harmed and promoted items are all Exact Adidas Pharrell NMD variants. The query does not specify size or color, and the visible tradeoff among Exact items does not identify a clear constraint failure."
+  },
+  {
+    "query_id": 7220,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The exact AIEYEZO flexible kids glasses stay first. The tiny full-list loss concerns alternative brands graded Substitute below the correct top result; the displayed evidence does not establish which substitute is semantically preferable."
+  },
+  {
+    "query_id": 7322,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The new ranking promotes basket-style air fryers graded Substitute and demotes oven-style Exact products. A viewing-window interpretation of visible is plausible, but the displayed titles do not establish that feature; this remains an attribute hypothesis rather than a verified explanation."
+  },
+  {
+    "query_id": 8424,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The exact movie title remains first. Two other movies graded Substitute move down by one rank. Their relative similarity requires content information beyond the shown titles, so no specific product-attribute failure is established."
+  },
+  {
+    "query_id": 9888,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The top result remains an Exact 38mm Series 2 protector, and all harmed/promoted examples explicitly support the requested model and size. The loss is a deeper ordering tradeoff among compatible Exact products, not an evident compatibility failure."
+  },
+  {
+    "query_id": 11531,
+    "cause": [
+      "other"
+    ],
+    "review_note": "An Exact Phoenix 2-in-1 remains first, but the Apollo scent graded Substitute rises from rank 9 to 5. Matching the AXE brand is insufficient to distinguish the named Phoenix product line from a different scent variant."
+  },
+  {
+    "query_id": 12652,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The top spatula gift set stays Exact and first. Other baking gifts graded Exact trade places below it; the broad gift query supplies no concrete attribute that explains why those changed positions are wrong."
+  },
+  {
+    "query_id": 14940,
+    "cause": [
+      "brand",
+      "other"
+    ],
+    "review_note": "The Bennington-branded bathroom hook graded Complement stays first even though the query asks for clothing. The new model further demotes Exact apparel. A brand-word match must not override the requested product category."
+  },
+  {
+    "query_id": 16917,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "A Black Widow costume T-shirt graded Substitute moves ahead of an Exact costume. A kids bodysuit is also graded Exact despite the women audience and is demoted. Costume-versus-shirt semantics are relevant, while the age-related grade conflict is only suspected label noise."
+  },
+  {
+    "query_id": 17372,
+    "cause": [
+      "brand",
+      "other"
+    ],
+    "review_note": "The query names BlueDriver, but both top results are other scanner brands graded Substitute. The new ranking also raises an ECU programmer. Brand/model compatibility and scanner-versus-programmer function are not captured by a generic OBD2 token match."
+  },
+  {
+    "query_id": 20706,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The exact Burn to Brown formula stays first. Exact two-pack and four-pack versions swap ranks and a similar Maui Babe Substitute rises. The query gives no pack preference, so only product-line specificity is a plausible deeper-list issue."
+  },
+  {
+    "query_id": 20914,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The new model raises an Exact-graded polo while demoting an explicit button-down. A polo placket is not necessarily the intended button-up style; the grade on that product may be broad. The top Exact oxford remains correct."
+  },
+  {
+    "query_id": 24706,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The new top item is joggers graded Irrelevant for a shirt query; the reference instead puts an Irrelevant mens sweatshirt first. Matching Champion and the C logo fails to enforce garment type and the requested audience."
+  },
+  {
+    "query_id": 25220,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "A cheetah-print sneaker is graded Exact and stays first even though the query requests heels. Some genuine heeled sandals are demoted. The footwear-type constraint and possible broad Exact labeling need to be distinguished from a color/pattern match."
+  },
+  {
+    "query_id": 25867,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "Both top results are holiday cookie gifts graded Substitute, while very similar gift boxes are graded Exact deeper down. Visible titles do not supply a stable rule separating those grades; attributing the loss to the query typo alone would be unsupported."
+  },
+  {
+    "query_id": 26917,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The exact wall-mountable clips remain first. File organizers, photo clips and hanging displays are all graded Exact but trade deeper ranks. These different wall-display formats make a specific failure cause unclear without the intended use."
+  },
+  {
+    "query_id": 27146,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The short phrase CO2 gun has different product senses: the promoted HVAC drain tool is graded Complement, while several Exact sporting-air-gun products move down. This is product-type disambiguation, not a recommendation or guidance about use."
+  },
+  {
+    "query_id": 27433,
+    "cause": [
+      "other"
+    ],
+    "review_note": "The same Substitute soap stays first, but an Exact coffee soap falls from rank 4 to 7 while a charcoal-only Substitute rises to 4. Ingredient matching is the visible semantic issue; product-title cosmetic claims are not evidence of clinical effectiveness."
+  },
+  {
+    "query_id": 28935,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The requested Copper Chef product stays Exact and first. The loss comes from other egg-cooker brands graded Substitute moving below unseen alternatives; no specific brand or capacity failure is demonstrated by the unchanged correct top result."
+  },
+  {
+    "query_id": 29209,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The unchanged first item is Substitute; some Exact chain collars drop while other Exact long-link and prong designs rise. Construction and use differ, but the broad correction-chain query does not establish which of those Exact alternatives should lead."
+  },
+  {
+    "query_id": 31800,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The new top is a friendship pillow cover graded Substitute, displacing birthday-specific Exact gift items. Occasion suitability versus general friendship relevance is a plausible distinction, but the broad query and its dbirthday typo do not support a unique diagnosis."
+  },
+  {
+    "query_id": 31877,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "The exact book stays first, but the series bundle containing books 1-3 falls from 2 to 11, suggesting failure to recognize bundled inclusion. A sequel is also graded Exact for this specific title query, which is only a suspected breadth issue in the labels."
+  },
+  {
+    "query_id": 34062,
+    "cause": [
+      "other",
+      "label_noise_suspected"
+    ],
+    "review_note": "An accessory PlayMore kit graded Complement is promoted first. The model also improves complete robots but demotes an Exact-graded gamepad and battery. Whole robot versus accessory semantics are central, while differing accessory grades make pure error attribution uncertain."
+  },
+  {
+    "query_id": 34080,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "All shown books match DK and space broadly. Several Exact titles trade places below a Substitute first result; titles alone do not explain why one compatible space book is preferred to another under this ambiguous query."
+  },
+  {
+    "query_id": 35211,
+    "cause": [
+      "size_color",
+      "uncertain"
+    ],
+    "review_note": "The first result explicitly matches Dr. Scholls women and wide, and remains Exact. Deeper Exact products include width-unspecified or M entries. Width compatibility is relevant, but the displayed fields do not resolve whether those Exact grades refer to appropriate variants."
+  },
+  {
+    "query_id": 35470,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "The correct Exact party dress stays first. Other Exact party dresses trade places while a sequined Substitute rises. The broad style query does not provide enough evidence to explain the label distinction between the shown dresses."
+  },
+  {
+    "query_id": 36429,
+    "cause": [
+      "uncertain"
+    ],
+    "review_note": "All harmed and promoted earrings are explicitly black and graded Exact. The query supplies no style, gender, brand or quantity preference, so the visible reordering does not establish a color or other concrete constraint error."
+  },
+  {
+    "query_id": 37572,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "A small-business time-clock bundle graded Substitute displaces an Exact digital clock, while a networked employee clock also drops. Functional variants may matter, but the query states no requirement that clearly separates the shown bundle from the Exact alternatives."
+  },
+  {
+    "query_id": 37865,
+    "cause": [
+      "size_color",
+      "brand",
+      "label_noise_suspected"
+    ],
+    "review_note": "The Exact clear EpoxyShield stays first, but gray EpoxyShield coatings graded Exact fall sharply and unrelated-brand clear epoxies rise. Color and product-line matches conflict, and the Exact grades on non-clear/different-function products are only suspected annotation issues."
+  },
+  {
+    "query_id": 39843,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "A feather-pattern pillow sham replaces a feather-filled insert, both graded Exact. Feather can describe a visual pattern or filling, and sham can refer to a cover versus an insert use. The short query does not resolve that ambiguity."
+  },
+  {
+    "query_id": 41960,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The new and reference top result is the same Substitute title. Other loosely related media titles change positions. Recognizing the requested title or franchise needs content/entity context that is absent from the visible metadata."
+  },
+  {
+    "query_id": 42114,
+    "cause": [
+      "other"
+    ],
+    "review_note": "An illuminated emblem-light accessory graded Complement is promoted above Exact tailgate badges, and an F150-only Substitute also rises for a Ranger query. Adhesive badge function and vehicle-model compatibility matter; no year-specific intent is assumed."
+  },
+  {
+    "query_id": 42439,
+    "cause": [
+      "other",
+      "uncertain"
+    ],
+    "review_note": "The exact Fred Kuhar cassette remains first, but one Kuhar Style edition drops from rank 2 to 11 while another similarly named Exact edition rises to 2. Artist/edition metadata beyond these titles is needed to explain the demotion confidently."
+  },
+  {
+    "query_id": 42876,
+    "cause": [
+      "number_unit_quantity",
+      "size_color",
+      "label_noise_suspected"
+    ],
+    "review_note": "The size-5 underwear graded Exact is demoted while five-pack or five-ounce items rise; the same five-pack medium shirt graded Irrelevant remains first. The number 5 is being matched across size, count and fabric weight, with some Exact grades inconsistent with a literal size request."
+  },
+  {
+    "query_id": 42896,
+    "cause": [
+      "size_color",
+      "label_noise_suspected"
+    ],
+    "review_note": "The query asks for XLT black shirts, but the unchanged top is XX-Large and the displayed Exact alternatives include L and non-tall XL. Extended-size/tall semantics are not the same as generic large tokens; the visible grades also appear broader than the stated fit constraint."
+  }
+]

@@ -1,0 +1,28 @@
+$env:POLARS_MAX_THREADS='2'
+$env:OMP_NUM_THREADS='2'
+$env:OPENBLAS_NUM_THREADS='2'
+$env:MKL_NUM_THREADS='2'
+$env:RAYON_NUM_THREADS='2'
+$env:PYTHONPATH=(Join-Path (Get-Location) 'src')
+$gridTestScript = @'
+import ctypes,json
+from ctypes import wintypes
+class Memory(ctypes.Structure):
+    _fields_=[("length",ctypes.c_ulong),("load",ctypes.c_ulong)]+[(x,ctypes.c_ulonglong) for x in ("total","free","page_total","page_free","virtual_total","virtual_free","extended")]
+m=Memory();m.length=ctypes.sizeof(m)
+if not ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)): raise ctypes.WinError()
+if m.free < 3*1024**3:
+    print(json.dumps({"status":"waiting_memory","free_bytes":m.free,"required_free_gib":3}));raise SystemExit(3)
+print(json.dumps({"fresh_free_bytes":m.free}))
+from esci_search.loadtest import cap_memory,memory_usage
+cap_memory(1)
+k=ctypes.WinDLL('kernel32',use_last_error=True)
+k.GetCurrentProcess.restype=wintypes.HANDLE
+k.SetProcessAffinityMask.argtypes=(wintypes.HANDLE,ctypes.c_size_t)
+if not k.SetProcessAffinityMask(k.GetCurrentProcess(),0xc0): raise ctypes.WinError(ctypes.get_last_error())
+import pytest
+code=pytest.main(["-q","results/completion/grid-assembly-helper/test_finalize_evidence.py"])
+print(json.dumps({'scope':'synthetic CPU; pools2 affinity6-7 native1GiB','memory':memory_usage()}))
+raise SystemExit(code)
+'@
+$gridTestScript | & "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/.venv/Scripts/python.exe" -u -

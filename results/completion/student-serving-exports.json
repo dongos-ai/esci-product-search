@@ -1,0 +1,71 @@
+{
+  "format": "esci-selected-student-serving-exports-v1",
+  "generated_utc": "2026-10-31T11:31:08.701869+00:00",
+  "selection": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_checkpoint_selection.json",
+    "sha256": "5b761b7dcec6843fc8caf129e2f45cf26055483458ac0782f1ae48118864f273"
+  },
+  "source_checkpoint_sha256": "4c32c6379c0d625cdd77c58ce4a636e7ee8cc7252fc64c4beca198f557e7ead5",
+  "manifests": {
+    "32": {
+      "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l32\\manifest.json",
+      "sha256": "831425e930e676481ce4ac551e12f0c83de4926464d415923bbade459027f07c",
+      "parity": {
+        "atol": 1e-05,
+        "max_abs_error": 2.3469328880310059e-07,
+        "probe_rows": 6,
+        "split": "synthetic export probes, no ESCI labels"
+      },
+      "int8_smoke": {
+        "max_abs_logit_error": 0.019279159605503082,
+        "quality_gate": "not evaluated"
+      }
+    },
+    "64": {
+      "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l64\\manifest.json",
+      "sha256": "1b00d91b1dc4affd7ee31ca3cf8612c8ae318358e5e9f62881b91b0b09884529",
+      "parity": {
+        "atol": 1e-05,
+        "max_abs_error": 2.2351741790771484e-07,
+        "probe_rows": 6,
+        "split": "synthetic export probes, no ESCI labels"
+      },
+      "int8_smoke": {
+        "max_abs_logit_error": 0.01547202467918396,
+        "quality_gate": "not evaluated"
+      }
+    },
+    "128": {
+      "path": "C:\\Users\\researcher\\esci-data\\models\\serving-student-v1\\l128\\manifest.json",
+      "sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f",
+      "parity": {
+        "atol": 1e-05,
+        "max_abs_error": 1.4901161193847656e-07,
+        "probe_rows": 6,
+        "split": "synthetic export probes, no ESCI labels"
+      },
+      "int8_smoke": {
+        "max_abs_logit_error": 0.007663533091545105,
+        "quality_gate": "not evaluated"
+      }
+    }
+  },
+  "observed_execution": {
+    "cuda_hidden": true,
+    "native_process_commit_cap_GiB": 4,
+    "cpu_affinity": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "numeric_threads": 2,
+    "each_export_exit_code": 0,
+    "resource_peak": "not separately measured"
+  },
+  "scope": "Three caps of selected trained64 weights; synthetic FP32 export parity and int8 smoke only. No development quality or catalog equivalence inferred.",
+  "assembly_request": {
+    "path": "C:\\Users\\researcher\\esci-data\\artifacts\\operating-grid\\v1\\assembly-request.json",
+    "sha256": "c621589e48adf14b29d5ed337fca13c6ea8288375fbbbfed11e0ba1c42109a58"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "worker_active": false,
+  "recipe_id": "c9a30626529b9c9a4aac338fb04157d7e9cfb2feb70c0ac7841c45e5cf4782c2",
+  "completed_rows": {
+    "tbc": 3528804,
+    "tbcb": 3528804,
+    "tbcd": 3528804
+  },
+  "report": "results/student_token_audit.json",
+  "report_sha256": "a6e9a8cdeaa7cafaf8f34799cbdd2300881b896a535b78a954b545823ed5183a",
+  "verified_utc": "2026-10-31T05:51:18.027523+00:00"
+}

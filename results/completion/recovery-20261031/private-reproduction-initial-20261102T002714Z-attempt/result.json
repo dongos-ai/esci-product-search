@@ -1,0 +1,171 @@
+{
+  "format": "esci-private-cached-reproduction-launch-result-v1",
+  "status": "private-cached-cpu-reproduction-done-external-acceptance-pending",
+  "exit_code": 0,
+  "pid": 38796,
+  "started_utc": "2026-11-02T00:27:14.347749+00:00",
+  "helper_sha256": "515d28e9dbed02d4ddad54dc3128cfd83277e1095a228bb513609a62f9675112",
+  "request_sha256": "0cab103ed974622961cf695d3a775139e5bbae0f7dbfcc298822ebc326486c6e",
+  "proposal_sha256": "17128097783fe4e74d62de6275feba0726020697894cfd60915ecfd0cd9fd595",
+  "mode": "initial",
+  "argv": [
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "esci_search.cli",
+    "reproduce",
+    "--B",
+    "10000",
+    "--max-minutes",
+    "8"
+  ],
+  "cwd": "C:\\Users\\researcher\\esci-cached-reproduction-20261101T2235Z\\repo",
+  "primary_spawn_attempts": 1,
+  "primary_child_count": 1,
+  "external_acceptance_pending": [
+    "Full original protection-union after-proof",
+    "Private bundle/manifest/numerical acceptance"
+  ],
+  "scope": "One cached CPU reproduction command; no test judgments, NN qualification or project completion",
+  "stage": "last-admission",
+  "native_cap": {
+    "bytes": 6442450944,
+    "enforced": true,
+    "scope": "Explicit own Job per-process cap; no aggregate/hidden-ancestor claim"
+  },
+  "affinity": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "expected_private_pipeline_identity": "a878327a8beff972d404bad6275ec8e6268e7a32b6c1db4a130e6696818aa761",
+  "journal_before": {
+    "path": "C:\\Users\\researcher\\esci-cached-reproduction-20261101T2235Z\\data\\artifacts\\reproduce-cpu.json",
+    "sha256": "0efd9efad5b35900eda058c37b54431fe8026c2d1af34580de668adb1c93a85d",
+    "identity": "b780606d03b0502e4a889de90bb489f33ce4c333bd2f4a1ad20006dfa6ce6226",
+    "genuine_private_identity": false,
+    "completed": [
+      "prepare",
+      "bm25-index",
+      "bm25-tune",
+      "bm25-runs",
+      "lexical-postings",
+      "lexical-tune",
+      "lexical-index",
+      "lexical-dev-run",
+      "ltr-train",
+      "ltr-dev-runs",
+      "ltr-noneg-train",
+      "ltr-noneg-runs",
+      "catalog-ltr-dev-run",
+      "evaluation",
+      "bundle",
+      "manifest"
+    ],
+    "completed_count": 16
+  },
+  "private_git_identity": {
+    "head": null,
+    "scope": "No .git ancestry or Git environment override; no parent Git subprocess"
+  },
+  "last_admission": {
+    "utc": "2026-11-02T00:27:14.635640+00:00",
+    "physical_available_bytes": 16594313216,
+    "commit_available_bytes": 9568956416,
+    "commit_limit_bytes": 38425309184,
+    "commit_total_bytes": 28856352768
+  },
+  "core_exit_code": 0,
+  "markers": [
+    "DONE"
+  ],
+  "journal": {
+    "path": "C:\\Users\\researcher\\esci-cached-reproduction-20261101T2235Z\\data\\artifacts\\reproduce-cpu.json",
+    "sha256": "0d17563f034173a2c0c9d5ff4db863d84f633b4cfb65fe4b681a12f7c7c81f4f",
+    "identity": "a878327a8beff972d404bad6275ec8e6268e7a32b6c1db4a130e6696818aa761",
+    "genuine_private_identity": true,
+    "completed": [
+      "prepare",
+      "bm25-index",
+      "bm25-tune",
+      "bm25-runs",
+      "lexical-postings",
+      "lexical-tune",
+      "lexical-index",
+      "lexical-dev-run",
+      "ltr-train",
+      "ltr-dev-runs",
+      "ltr-noneg-train",
+      "ltr-noneg-runs",
+      "catalog-ltr-dev-run",
+      "evaluation",
+      "bundle",
+      "manifest"
+    ],
+    "completed_count": 16
+  },
+  "ownership": {
+    "drained": true,
+    "errors": [],
+    "processes": [
+      {
+        "pid": 46716,
+        "role": "shim",
+        "samples": 267,
+        "peak_commit_lower_bound": 847872,
+        "creation": 134380528346363561,
+        "executable": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+        "explicit_job_member": true,
+        "exit_code": 0,
+        "natural_signal_observed": true
+      },
+      {
+        "pid": 6812,
+        "creation": 134380528346413519,
+        "executable": "C:\\Windows\\System32\\conhost.exe",
+        "role": "auxiliary",
+        "samples": 267,
+        "peak_commit_lower_bound": 1261568,
+        "observed_parent_pid": 46716,
+        "system_auxiliary_image_verified": true,
+        "exit_code": 0,
+        "natural_signal_observed": true
+      },
+      {
+        "pid": 34648,
+        "creation": 134380528346522614,
+        "executable": "C:\\Users\\researcher\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Roaming\\uv\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "role": "actual-cli",
+        "samples": 266,
+        "peak_commit_lower_bound": 4675260416,
+        "observed_parent_pid": 46716,
+        "exit_code": 0,
+        "natural_signal_observed": true
+      }
+    ],
+    "deferred_signals": [],
+    "scope": "Private Job ownership; live worker memory counters are lower bounds only",
+    "final_job_members": [
+      38796
+    ],
+    "drain_finished_utc": "2026-11-02T00:28:11.233503+00:00",
+    "observation_complete": true
+  },
+  "integrity": "unchanged",
+  "parent_memory": {
+    "utc": "2026-11-02T00:28:11.494224+00:00",
+    "private_commit_bytes": 17272832,
+    "kernel_peak_commit_bytes": 18411520,
+    "working_set_bytes": 25673728,
+    "kernel_peak_working_set_bytes": 27025408
+  },
+  "closed_log_sha256": {
+    "official-cli.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "official-cli.stdout.log": "82fea0b02c0d5aef44babd25ddefd912045fa70d0da7bb09e5ff5a206161c7ed"
+  },
+  "closed_observer_sha256": "5b5b9f54a9cc69bd266cf4be44b66fc319f8eaaff1aa926ce78dfb85b80a1064",
+  "finished_utc": "2026-11-02T00:28:11.501224+00:00",
+  "wall_seconds": 57.153415299995686,
+  "cpu_seconds": 3.625
+}

@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-11-17T15:47:03.986504+00:00",
+  "argv": [
+    "train-b-ltr",
+    "score",
+    "--model-dir",
+    "C:\\Users\\researcher\\esci-data\\models\\L5-train-b\\ce343cba2671764dda2b",
+    "--protocol",
+    "A",
+    "--split",
+    "test",
+    "--seeds",
+    "3",
+    "--query-shard-size",
+    "50",
+    "--max-minutes",
+    "7",
+    "--memory-gib",
+    "3"
+  ],
+  "status": "original_command_exited",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "source_proof_sha256": "d81aabedba9203cd6e9b7024113b85947a0d7ddce30a4d61a9b9dc41cb6f0d31",
+  "cpus": [
+    6,
+    7
+  ],
+  "threads": 2,
+  "host_admission": {
+    "physical": 21114347520,
+    "commit": 23262822400
+  },
+  "cli_exit_code": 0,
+  "process_memory": {
+    "working_set_bytes": 1276215296,
+    "peak_working_set_bytes": 1278189568,
+    "private_commit_bytes": 1458151424,
+    "peak_commit_bytes": 1460203520
+  },
+  "wall_seconds": 46.48732999999629,
+  "ended_utc": "2026-11-17T15:47:50.473924+00:00"
+}

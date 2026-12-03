@@ -1,0 +1,201 @@
+{
+  "format": "esci-selected-operating-a-test-adoption-v1",
+  "status": "complete",
+  "checked_utc": "2026-11-01T19:59:50.8575736Z",
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "selected_cell_id": "9977025a681786e22a45a456",
+  "selection_kind": "experimental_quality_failed",
+  "quality_goal_passed": false,
+  "selected_coordinate": {
+    "k": 20,
+    "upstream": "no_ltr",
+    "length": 128,
+    "precision": "fp32"
+  },
+  "selected_grid_p95_ms": 191.1850249989584,
+  "timing_scope": "development in-process; not final HTTP",
+  "selection": {
+    "path": "results/operating_point_selection.json",
+    "sha256": "1d73ca79b24737a5981850401d5ca8926c2106406de12be5b7bc60c89ddd78a7"
+  },
+  "aggregate_result": {
+    "path": "results/completion/recovery-20261031/grid-aggregate-assessment-v1/result.json",
+    "sha256": "8126b5340f3e41f571a157698fd2ec394cc700109c1220fef238229ab3a24e76"
+  },
+  "external_source_proof": {
+    "path": "C:/Users/researcher/esci-data/artifacts/operating-grid/v1/final-evidence-v1/sources.json",
+    "sha256": "ce5037d3334457d3a83d8df53bcd931c7b6a1b75f61f7d8b1f7d6482e4c8d007"
+  },
+  "frozen_input_manifest_sha256": "613f79225337961af917612e607582e23474d4ccd32ac1c095a6c2c0434bb6ec",
+  "independent_fixed_selection_recomputed": true,
+  "all36_measured": true,
+  "aggregate_processes_absent": true,
+  "source105_unchanged": true,
+  "paired_entries": [
+    {
+      "template_index": 10,
+      "k": 20,
+      "cap": 128,
+      "cap_unit": "tokens/max_length",
+      "precision": "fp32",
+      "A_test_system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18",
+      "private_A_dev_proof": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\proof.json",
+        "sha256": "d775ed48114d3b8625e36f58529965581e56dd559e11aa18bcccdeb97a61bfd9"
+      },
+      "private_export_contract": {
+        "directory": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\export",
+        "manifest": {
+          "path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\export\\manifest.json",
+          "sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        },
+        "score_tag": "operating-grid-x7b47b796c60af9e0eb18",
+        "raw_reference_source": "Exact frozen c125 template/private contract; manifest/assets not reopened for this index"
+      },
+      "applicable_original_grid_cell_ids": [
+        "47d91cb74096cd184af08a03",
+        "eeffdf525a20360b76e33628",
+        "9977025a681786e22a45a456",
+        "61bcdbf1e275f254c47678b4"
+      ],
+      "DONE_result": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index10-call05\\run\\result.json",
+        "sha256": "6728fe7cbd0aa2949273f908f6ea64ac9e69958313f4ba6d72a0cc1304fac174",
+        "bytes": 138942,
+        "within_8MiB_direct_public_source_limit": true
+      },
+      "small_checked_summary": null,
+      "publication": {
+        "parquet": {
+          "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18.parquet",
+          "sha256": "02186202e7ba83eeda6d1d386ce0eae812df1336b063f93f2bb7286c88d8a214"
+        },
+        "sidecar": {
+          "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-fp32-operating-grid-x7b47b796c60af9e0eb18.json",
+          "sha256": "f6b1703c7e7864d73cd8adbfea5029f3e971f6e81e960cb09a0e6f3dd97fb499"
+        },
+        "n_queries": 8956,
+        "n_rows": 181701,
+        "saved_original_A_coverage_check": true,
+        "saved_cache_equality_check": true
+      },
+      "metadata_authority": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\final-state-sealed.json",
+        "sha256": "e25a0ea831cc8f88828fba70f9f9405cb9c5cb2118fa18e959c23124a7055eb6"
+      },
+      "actual_producer_receipt_chain": [
+        {
+          "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index10-call04\\run\\result.json",
+          "sha256": "534d4039286469b3e770867e65f84333cac9904f4ea8934d7918bfb90b39da50"
+        },
+        {
+          "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index10-call05\\run\\result.json",
+          "sha256": "6728fe7cbd0aa2949273f908f6ea64ac9e69958313f4ba6d72a0cc1304fac174"
+        }
+      ],
+      "feature_input_contract_sha256": "76e34ca85ae7cf9bd84089b521fc7236bc943244cf2957af374294c7697fbd54",
+      "postvalidated_query_length_vector_sha256": "e7ced363cd0b22c45295823e883a115ea89782088ae7e4d1d2a2d270f363559f",
+      "global_score_identity": "e16acc6559da7d913b8f52c77b795fd1c3c4debd0eea07b559256205ba5e1410",
+      "cache_after_companion": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index10-call05\\run\\cache-after.json",
+        "sha256": "c0386112b77231acee84eecc8ee6038d6e70cfe70b91976834ba2f34cf8c7038"
+      },
+      "cache_history": {
+        "type": "reviewed-v3-full-companion-and-postvalidated-feature-contract",
+        "full_after_map_available": true,
+        "prior_completed_cache_bytes_unchanged": true,
+        "scope": "Actual frozen worker validated original registered caches/8956-query feature contract and complete publication; any cleanPARTIAL continuation used its raw-bound actual producer/full companion and preserved prior completed bytes. This index copies accepted metadata only and performs no current readiness/cache revalidation."
+      },
+      "status": "complete-unused-label-free-predictions",
+      "selection_or_adoption_performed": false,
+      "official_selected_cell_id": null,
+      "inferential_role": null
+    },
+    {
+      "template_index": 11,
+      "k": 20,
+      "cap": 128,
+      "cap_unit": "tokens/max_length",
+      "precision": "int8",
+      "A_test_system": "L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18",
+      "private_A_dev_proof": {
+        "path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\proof.json",
+        "sha256": "d775ed48114d3b8625e36f58529965581e56dd559e11aa18bcccdeb97a61bfd9"
+      },
+      "private_export_contract": {
+        "directory": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\export",
+        "manifest": {
+          "path": "C:\\Users\\researcher\\esci-data\\artifacts\\student\\operating-a\\11e500efe7a067b68c36\\export\\manifest.json",
+          "sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+        },
+        "score_tag": "operating-grid-x7b47b796c60af9e0eb18",
+        "raw_reference_source": "Exact frozen c125 template/private contract; manifest/assets not reopened for this index"
+      },
+      "applicable_original_grid_cell_ids": [
+        "47d91cb74096cd184af08a03",
+        "eeffdf525a20360b76e33628",
+        "9977025a681786e22a45a456",
+        "61bcdbf1e275f254c47678b4"
+      ],
+      "DONE_result": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index11-call07\\run\\result.json",
+        "sha256": "aca91194d9be91432e6a1357789e6a5b606fa87d99c71d9c36c9523e790ef882",
+        "bytes": 138959,
+        "within_8MiB_direct_public_source_limit": true
+      },
+      "small_checked_summary": null,
+      "publication": {
+        "parquet": {
+          "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18.parquet",
+          "sha256": "60223c14ca937fde5abeaba7079908c1c6ca597d8451625d60010f8b2bc7e4f5"
+        },
+        "sidecar": {
+          "path": "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-onnx-l128-b20-int8-operating-grid-x7b47b796c60af9e0eb18.json",
+          "sha256": "50b03bf0f238ff1a1b057acdfa8833f9c39425c7854b8a7ec4b5d0bf3cae9099"
+        },
+        "n_queries": 8956,
+        "n_rows": 181701,
+        "saved_original_A_coverage_check": true,
+        "saved_cache_equality_check": true
+      },
+      "metadata_authority": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\final-state-sealed.json",
+        "sha256": "e25a0ea831cc8f88828fba70f9f9405cb9c5cb2118fa18e959c23124a7055eb6"
+      },
+      "actual_producer_receipt_chain": [
+        {
+          "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index11-call06\\run\\result.json",
+          "sha256": "47d90ed11ca999723035ed8f6f622d2ca633618e39a74199bf55fc2654fd18c2"
+        },
+        {
+          "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index11-call07\\run\\result.json",
+          "sha256": "aca91194d9be91432e6a1357789e6a5b606fa87d99c71d9c36c9523e790ef882"
+        }
+      ],
+      "feature_input_contract_sha256": "b6371fa99e8a18aa36b5805bc93009c5310545ffdf31967a2ccb1b0df48980ff",
+      "postvalidated_query_length_vector_sha256": "e7ced363cd0b22c45295823e883a115ea89782088ae7e4d1d2a2d270f363559f",
+      "global_score_identity": "b56995f27153ef31c42660c136850a2bfcadd1eda92ef7e9ad5f1cbf2f601c59",
+      "cache_after_companion": {
+        "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\recovery-20261031\\a-test-fixed-window-20261101T074500Z\\index11-call07\\run\\cache-after.json",
+        "sha256": "225536783a3ba00c62132c4dc6c5fe8d2d468ce9ba6d88be8f7912229fe4ebd3"
+      },
+      "cache_history": {
+        "type": "reviewed-v3-full-companion-and-postvalidated-feature-contract",
+        "full_after_map_available": true,
+        "prior_completed_cache_bytes_unchanged": true,
+        "scope": "Actual frozen worker validated original registered caches/8956-query feature contract and complete publication; any cleanPARTIAL continuation used its raw-bound actual producer/full companion and preserved prior completed bytes. This index copies accepted metadata only and performs no current readiness/cache revalidation."
+      },
+      "status": "complete-unused-label-free-predictions",
+      "selection_or_adoption_performed": false,
+      "official_selected_cell_id": null,
+      "inferential_role": null
+    }
+  ],
+  "current_registered_cache_files_raw_rechecked": 35824,
+  "adoption_scope": "Only actual dev-selected K20/cap128 paired FP32/INT8 label-free A/test predictions; preserved original producer coverage/cache checks plus current raw-byte guards. No scorer replay or fresh metric.",
+  "unused16_inferentially_excluded": true,
+  "test_labels_read": false,
+  "test_metrics_computed": false,
+  "registration_roles_assigned": false,
+  "project_complete": false
+}

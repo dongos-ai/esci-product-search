@@ -1,0 +1,17 @@
+{
+  "copied_from_completed_tool_outputs": true,
+  "initial": {
+    "chunk_id": "1eac48",
+    "wall_time_seconds": 10.0058045,
+    "session_id": 73219,
+    "original_token_count": 11,
+    "output": "{\"fresh_free_bytes\": 4497399808}\r\n........."
+  },
+  "final": {
+    "chunk_id": "ccb615",
+    "wall_time_seconds": 0.0000066,
+    "exit_code": 0,
+    "original_token_count": 74,
+    "output": "............                                                    [100%]\r\n21 passed in 22.76s\r\n{\"scope\": \"synthetic CPU; pools2 affinity6-7 native1GiB\", \"memory\": {\"working_set_bytes\": 45670400, \"peak_working_set_bytes\": 47427584, \"private_commit_bytes\": 35401728, \"peak_commit_bytes\": 37429248}}\r\n"
+  }
+}

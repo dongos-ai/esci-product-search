@@ -1,0 +1,78 @@
+{
+  "format": "esci-final-selected-linux-smoke-verification-v1",
+  "status": "complete",
+  "prerequisites_passed": true,
+  "verified_utc": "2026-11-17T17:17:58.713888+00:00",
+  "scope": "Functional CPU-only Linux validation of the final learned bundle in the existing WSL2 distro. The dedicated service and cgroup were removed.",
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "attempt": "esci_final_smoke_20261117T171520Z_acb497cd",
+  "artifact_path": "C:\\Users\\researcher\\esci-data\\validation\\esci_final_smoke_20261117T171520Z_acb497cd",
+  "raw_artifact_sha256": {
+    "windows-launch-report.json": "9d87e74ce018cd6f09464a37311bc898326c1db584db3fc636084c8625e77e84",
+    "report.json": "de3337229275ef0b49b6d3611ca38120778774c3aeb2134146aade0635dd15d7",
+    "startup.json": "270534bc53f23c5cb958369646f4d23450b4fafb7d84c44d743f07bb8358303c",
+    "server-result.json": "a989ddc1f46daecc792e334232306096da5f4335904c57be82406a26b088ffbe",
+    "client-result.json": "39c215cf0b74e439dbfe1f0180badd9e0b295f9eb60b3d8b2e7c73fa3f928dd4",
+    "model-load-attempt.json": "bd5aec0932ea673a0275f6403fe671c2dc20cf2c3e913aecf089bf6d4dc170b8",
+    "ready-for-model.json": "dd511a22bda05a9ac520993aeebe1ec6df4e059c58f25463f70ae05b2b79f0ab",
+    "host-memory-gate.json": "2515de283815a36f6c5a384002e8df80b6163715b2f37c21a8bba5ab04cd9763",
+    "harness-closure.json": "d9f7149d72ddec619c37f8fd83a838d23e44294e8fe0727e1b59cd13cfc2a613",
+    "source-closure.json": "ed7d4b12539a3ce39bb092f80141f22f85611c64d56a3e45461ee09abaa84fa7",
+    "request.json": "e74792ad5d306bdf498b2f70d1dfddae8854db9a9af0cffa7108cf4c46e438e7"
+  },
+  "harness_synthetic_receipt_sha256": "ad9cf7afa306f771407c0ed2b335a4e2bcef7de1fe393e13255d90a0be1299fc",
+  "engine_load_calls": 1,
+  "engine_load_seconds": 49.533004129999995,
+  "host_ready_to_gate_ns": 16000000,
+  "guest_ready_to_load_ns": 1599140803,
+  "windows_available_before_load_bytes": 17810423808,
+  "wsl_available_before_load_bytes": 15540772864,
+  "cgroup_limits": {
+    "cpu.max": "200000 100000",
+    "memory.max": "12884901888",
+    "memory.swap.max": "0",
+    "pids.max": "128"
+  },
+  "cgroup_removed": true,
+  "host_cgroup_before_stop": {
+    "memory.current": "5979664384",
+    "memory.peak": "5979664384",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "cpu.stat": "usage_usec 18856363\nuser_usec 9208363\nsystem_usec 9647999\nnice_usec 0\nnr_periods 712\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+    "pids.current": "32",
+    "cpu.max": "200000 100000",
+    "memory.max": "12884901888",
+    "memory.swap.max": "0",
+    "pids.max": "128"
+  },
+  "unit_unloaded": true,
+  "ancestor_unchanged": true,
+  "normal_http_checks_passed": true,
+  "optional_fault_checks": {
+    "status": "passed",
+    "scope": "deliberate component faults on loaded selected models; not observed outages"
+  },
+  "busy_check": {
+    "status": "passed",
+    "scope": "one occupied real search slot and one actual429; not a throughput test"
+  },
+  "asgi_shutdown_passed": true,
+  "earlier_preserved_attempts": [
+    {
+      "attempt": "esci_final_smoke_20261117T170733Z_e12178b5",
+      "load_attempts": 0,
+      "cause": "host and guest wall-clock skew",
+      "windows_report_sha256": "5210f4b3406776c4bec4ed85859c2a0d065e8c9670b50c28147a087e9e8adfc5",
+      "guest_report_sha256": "b660317506a460a523507efd98e3c3c2f64326c5dbb616913f196d68ad7c80b1",
+      "unit_log_sha256": "7488d0114ed703812532edef27b76eb77e61497a89acacd38e2f4474257b337b"
+    },
+    {
+      "attempt": "esci_final_smoke_20261117T170836Z_12bade00",
+      "load_attempts": 0,
+      "cause": "host and guest wall-clock skew",
+      "windows_report_sha256": "d3f727d852cb4806517a8c95f14ef6ad4e1189e1c8936c61a63c036634e46e8d",
+      "guest_report_sha256": "99fbf8400f00ef0512c5081f80b044dfa42dcfbb93140e98b8407562b2398ef7",
+      "unit_log_sha256": "38603cd007a270cedde2ee8ef66bf339a0db4ceeded463911683c335a0a3c453"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "format": "esci-final-release-verification-v1",
+  "status": "complete",
+  "verified_utc": "2026-11-17T17:50:32.033992+00:00",
+  "scope": "Completed original local empirical campaign, final serving validation, frozen held-out analyses and verified report.",
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "prereg_sha256": "2d1ba38592a0fce7078153d9975dc0e994344bcb612a977c116e0bdedaed0267",
+  "joint_registration_git_commit": "eeed6f866d0a09cff1dfe0b1438b6ba011867f69",
+  "family_reads": {
+    "family1": 1,
+    "family2": 1
+  },
+  "frozen_analysis_sources_unchanged": true,
+  "final_source_suite": {
+    "passed": 2286,
+    "failed": 0,
+    "deselected_data_gpu": 152,
+    "expected_xfails": 6,
+    "warnings": 24,
+    "receipt": "results/completion/isolated-cpu-verification/20261117T174424Z-15176/receipt.json",
+    "receipt_sha256": "2e834e18b42f5ae8f22bea3801f87a396edad31111812781da58cc9b050886b0",
+    "source_bytes_unchanged": true
+  },
+  "ruff": {
+    "status": "passed",
+    "evidence": "results/completion/recovery-20261031/final-ruff-20261117.log",
+    "sha256": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0"
+  },
+  "rendered_report": {
+    "study_complete": true,
+    "evidence_index_sha256": "1536e5f0ef0721205b7ea8610e7cf3b29ab5e8631907c410a5d70018965fec22",
+    "source_snapshots": 54,
+    "assets": 14,
+    "browser_verification": "results/completion/recovery-20261031/final-report-browser-qa-20261117-final.json",
+    "browser_verification_sha256": "b67aec72fc9913924a4bcc81926440c1570bc664265e0ab110bde0ffad73953f",
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "figure_caption_and_export_grouping_regressions_passed": true
+  },
+  "final_receipt_sha256": {
+    "student_evaluation": "9973f486c600445d8198474f534235fe5ba93137196a412bf786600dfe68d8c9",
+    "retriever_evaluation": "a81e7225141af8ef23657d2fdf9696abaa7c14a87af1ffcfebefd7288c609ed2",
+    "final_serving_runs": "c2517c53638ca1cc934bc65949fcd2b477b58fa615c347cb30d0477c39ffb39b",
+    "source_reproduction": "be4652ac36c931f87a5d2c0fc58ad8af06b8b0f4745abb323b59fc57d370c348"
+  },
+  "retained_findings": [
+    "Selected v1 reference failed the development quality screen.",
+    "The frozen student failed teacher noninferiority.",
+    "Final HTTP admission rejected excess requests with HTTP429."
+  ],
+  "reproduction_scope": "Validated cached CPU reproduction and copied neural numeric evidence.",
+  "optional_unrun": [
+    "Docker image build",
+    "paid cloud deployment",
+    "hosted Hugging Face publication",
+    "TREC and paid-judge add-ons"
+  ]
+}

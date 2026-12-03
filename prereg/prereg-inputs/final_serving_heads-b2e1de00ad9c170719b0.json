@@ -1,0 +1,230 @@
+{
+  "format": "esci-final-serving-heads-verification-v1",
+  "status": "complete",
+  "prerequisites_passed": true,
+  "verified_utc": "2026-11-17T16:37:12.218250+00:00",
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "bundle_manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+  "system": "B-final-v2-8b8a2e35563449f890e547da",
+  "settings": {
+    "lexical": "lexical",
+    "products": "products.parquet",
+    "threads": 2,
+    "retrieve_k": 500,
+    "fuse_k": 200,
+    "rerank_k": 20,
+    "template": "tbc",
+    "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+    "tokenizer_sha256": "bea5b5e7b273c8be2dd751e39ada2de31861fc11ec4a14354c96b54da09cc19b",
+    "query_encoder_runtime_sha256": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "query_encoder_package_identity": "f52c761542c96fb5c6aeefbbd38eb33eb1352a08c4a4cce14e65539587a454e4",
+    "query_source_identity": "5f44177f2645742eed13d494f72cfd7fb5b67de68d290ac661c5147126bea120",
+    "scorer_quantized": false,
+    "fusion_params": {
+      "weights": [
+        1.0,
+        0.5
+      ],
+      "rrf_k": 60,
+      "deduplicate": true,
+      "ef_search": 500,
+      "template": "tbc",
+      "dense_index_id": "dcf2071493ac54c556bacb8ce2d919d1599527d247f49c906cbf6fb5030fddbc"
+    },
+    "fusion_selection": "fusion-selection.json",
+    "clusters": "clusters.parquet",
+    "catalog_source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a",
+    "ltr": "ltr/lexical-s3.txt",
+    "scorer": "scorer",
+    "dense": "dense",
+    "query_encoder": "query_encoder"
+  },
+  "provenance": {
+    "scoring": {
+      "bundle_id": "8b8a2e35563449f890e547da",
+      "bundle_manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+      "runtime_identity": {
+        "sources_sha256": {
+          "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+          "serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+          "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+          "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+          "retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+          "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+          "dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+          "serving_runs.py": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+          "query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+          "commands/serving_runs.py": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+          "runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+          "jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+          "config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6"
+        },
+        "versions": {
+          "numpy": "2.5.4",
+          "polars": "2.1.0",
+          "bm25s": "0.3.15",
+          "PyStemmer": "3.1.0",
+          "lightgbm": "4.7.0",
+          "faiss-cpu": "1.15.1",
+          "onnxruntime": "1.31.1",
+          "tokenizers": "0.23.3",
+          "torch": "2.14.1+cu130",
+          "transformers": "5.21.0",
+          "sentence-transformers": "6.2.0",
+          "pyarrow": "26.0.0"
+        },
+        "python": "3.12.14",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+        "host": "DONG",
+        "observed_cpu_affinity": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "batching": "one actual engine.rank_for_evaluation(query) call per prepared query",
+      "score_scope": "full reranked CE head, or full fused pool when CE is absent",
+      "threads": 2
+    }
+  },
+  "runs": {
+    "dev": {
+      "run_sha256": "230d087d8455c423352b5cd4beec2d1cd96e80eaf7f7f5697f3f641741396d73",
+      "sidecar_sha256": "f77c069003ace17dc9a1d2fe21f25f24441b05956b03949bf0963308fe8c7e8d",
+      "scope": "full-dev",
+      "queries": 4068,
+      "rows": 81360,
+      "empty_queries": 0,
+      "fallback_queries": 0,
+      "complete": true,
+      "labels_read": false,
+      "run_identity": "b51af0f86523066e036c2ff1910a279690a922a0021774380451a2f8cc4fa90f",
+      "candidate_rows_sha256": "b548c243bd7fa9cbdbd4c86e51c92173c2df1b55b98aaa3535057403bd0a88b9",
+      "prepared_candidates_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+      "query_population_sha256": "9a99057dec362f035c8c0c0e3effdf060cc7af72326cbb9bab8c95aa61333f1b",
+      "query_records_sha256": "edf8a2958aa42ac6b16da9b03bbf822ddbeddc5732c8a99957d2668d86166926",
+      "timing": {
+        "scope": "shared offline in-process one-query serving path; no HTTP, isolation or SLA evidence; first query included; asset verification, engine loading and cache I/O excluded",
+        "cpu_affinity_enforced": false,
+        "observed_cpu_affinity": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "thread_pools": 2,
+        "n_queries": 4068,
+        "offline_wall_ms": 544671.392400036,
+        "offline_cpu_ms": 1395343.75,
+        "stage_wall_ms": {
+          "cross_encoder": {
+            "sum": 330536.21709993604,
+            "p50": 78.30009999815957,
+            "p95": 122.71185499885178
+          },
+          "dense_and_fusion": {
+            "sum": 28690.231700136792,
+            "p50": 6.818850000854582,
+            "p95": 7.898324998677708
+          },
+          "features": {
+            "sum": 167093.50139988237,
+            "p50": 35.51619999780087,
+            "p95": 105.13388000108534
+          },
+          "hydration": {
+            "sum": 1990.692500017758,
+            "p50": 0.4894499979855027,
+            "p95": 0.5924650002270937
+          },
+          "lexical": {
+            "sum": 12546.3834001348,
+            "p50": 2.8847499961557332,
+            "p95": 5.366470002627461
+          },
+          "ltr": {
+            "sum": 2733.256700106722,
+            "p50": 0.6342999986372888,
+            "p95": 0.9199000025546411
+          },
+          "total": {
+            "sum": 544205.6764002263,
+            "p50": 127.36149999909685,
+            "p95": 208.1777450039225
+          }
+        },
+        "stage_cpu_scope": "CPU measured for complete query call; per-stage engine measurements are wall time"
+      }
+    },
+    "test": {
+      "run_sha256": "37e22437f98918991b4be97bedeab0ab518fb2f35e47be285696c65422400271",
+      "sidecar_sha256": "91df277a3e9a23cec4d8183fd479723ee9c89a5dda2801414b7b4592d2077c67",
+      "scope": "full-test",
+      "queries": 8956,
+      "rows": 179120,
+      "empty_queries": 0,
+      "fallback_queries": 0,
+      "complete": true,
+      "labels_read": false,
+      "run_identity": "e05ae024b5d513c68640789e08bbe8ae14e01d7f18cb92ad1572d6a5061dd3da",
+      "candidate_rows_sha256": "d3e049713d98f79946e5fd9ff78d118f9abdeaa5ba6a9683d34b81354dc49c39",
+      "prepared_candidates_sha256": "5f6e46c4105c8f9a9028d6e86e78d6ff32ee91c4d28dbb157600f645be3078d3",
+      "query_population_sha256": "690f23182850d08219c3df5d86eb343d3a022f769436ac5236c4521e6422ad08",
+      "query_records_sha256": "7154e094c9d24d2875a1b28524185096b7da1f0b676a482c20e089af5d0fcd4d",
+      "timing": {
+        "scope": "shared offline in-process one-query serving path; no HTTP, isolation or SLA evidence; first query included; asset verification, engine loading and cache I/O excluded",
+        "cpu_affinity_enforced": false,
+        "observed_cpu_affinity": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "thread_pools": 2,
+        "n_queries": 8956,
+        "offline_wall_ms": 1161152.3540999843,
+        "offline_cpu_ms": 2931671.875,
+        "stage_wall_ms": {
+          "cross_encoder": {
+            "sum": 706374.8501003648,
+            "p50": 75.79139999870677,
+            "p95": 119.67359999835026
+          },
+          "dense_and_fusion": {
+            "sum": 60874.883299693465,
+            "p50": 6.51050000305986,
+            "p95": 7.728275004410534
+          },
+          "features": {
+            "sum": 355318.472600331,
+            "p50": 34.966449999046745,
+            "p95": 99.6930000019347
+          },
+          "hydration": {
+            "sum": 4237.273599559558,
+            "p50": 0.46130000191624276,
+            "p95": 0.5788999987998977
+          },
+          "lexical": {
+            "sum": 26035.82030004327,
+            "p50": 2.739250001468463,
+            "p95": 4.935049997584429
+          },
+          "ltr": {
+            "sum": 5954.233200100134,
+            "p50": 0.6333000055747107,
+            "p95": 0.8893999984138645
+          },
+          "total": {
+            "sum": 1160129.4788002414,
+            "p50": 123.2995500031393,
+            "p95": 201.0162750029849
+          }
+        },
+        "stage_cpu_scope": "CPU measured for complete query call; per-stage engine measurements are wall time"
+      }
+    }
+  }
+}

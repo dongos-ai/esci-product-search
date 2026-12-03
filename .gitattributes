@@ -1,0 +1,3 @@
+# Experiment identities include exact source and manifest bytes. Preserve them on checkout.
+# Python and the runtime assets accept the existing LF/CRLF files on every supported host.
+* -text

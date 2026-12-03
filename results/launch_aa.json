@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "seed": 0,
+  "replicates": 2000,
+  "assumptions": {
+    "users_per_arm": 2000,
+    "sessions_per_user": 8,
+    "conversion_probability": 0.05,
+    "intra_user_correlation": 0.25,
+    "user_randomized": true,
+    "nominal_alpha": 0.05,
+    "outcome_model": "Beta-Binomial per-user propensity; independent users"
+  },
+  "design_effect": 2.75,
+  "mean_estimated_variance_ratio": 2.750454569918799,
+  "naive": {
+    "rejections": 461,
+    "false_positive_rate": 0.2305,
+    "binomial_95_ci": [
+      0.21219825732897823,
+      0.2495951010687939
+    ],
+    "ci_contains_nominal_05": false
+  },
+  "user_delta": {
+    "rejections": 103,
+    "false_positive_rate": 0.0515,
+    "binomial_95_ci": [
+      0.042227512111783105,
+      0.06211338604463951
+    ],
+    "ci_contains_nominal_05": true
+  },
+  "sample_sizes": {
+    "relative_mde_2pct": {
+      "iid_sessions_per_arm": 752700,
+      "clustered_sessions_per_arm": 2069925,
+      "with_assumed_50pct_cuped_variance_reduction": 1034963
+    },
+    "relative_mde_5pct": {
+      "iid_sessions_per_arm": 122121,
+      "clustered_sessions_per_arm": 335832,
+      "with_assumed_50pct_cuped_variance_reduction": 167916
+    }
+  },
+  "interpretation": "simulation validates an analysis method under stated assumptions; not observed search conversion"
+}

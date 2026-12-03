@@ -1,0 +1,5 @@
+{
+  "path": "C:\\Users\\researcher\\esci-data\\bundles\\2fce892909b2979795aa3cea",
+  "bundle_id": "2fce892909b2979795aa3cea",
+  "scope": "intermediate zero-shot hybrid + judged-only lexical LTR + pretrained FP32 CE; not final trained student"
+}

@@ -1,0 +1,11 @@
+{
+  "pairs": 3528804,
+  "tbc_total_utf8_bytes": 510672040,
+  "tbcb_total_utf8_bytes": 2845322771,
+  "tbcd_total_utf8_bytes": 2130729905,
+  "tbc_max_utf8_bytes": 475,
+  "tbcb_max_utf8_bytes": 2859,
+  "tbcd_max_utf8_bytes": 5708,
+  "scope": "Exact repeated document UTF8 bytes; excludes query strings, Python/Arrow objects, optimizer/model, token buffers and field-join temporary allocations; not measured training RSS",
+  "pool_identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14"
+}

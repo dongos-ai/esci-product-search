@@ -1,0 +1,59 @@
+{
+  "stage": "trace",
+  "upstream": "no_ltr",
+  "started_utc": "2026-10-31T07:09:02.417810+00:00",
+  "cap": {
+    "bytes": 10737418240,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "numeric_threads": 2,
+  "sources_sha256": {
+    "query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+    "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f"
+  },
+  "prepared_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+  "scope": "actual upstream-only dev parent bundles/traces; no CE model, relevance metrics, test labels or latency/SLA claim; legacy dev candidate helper may decode unused dev label columns",
+  "status": "complete",
+  "parent": {
+    "path": "C:\\Users\\researcher\\esci-data\\bundles\\35ce775aee6cb696d0a10cdd",
+    "bundle_id": "35ce775aee6cb696d0a10cdd",
+    "manifest_sha256": "9b6414dcf82ed46061fbc8489b7afb8bc5c5ce48953c51b254056a363597604f",
+    "trace_path": "C:\\Users\\researcher\\esci-data\\artifacts\\serving-traces\\v1-onnx-base-k50-pre-ce\\no_ltr"
+  },
+  "n_pairs": 203400,
+  "n_queries": 4068,
+  "trace_identity": "2e6a0219cb3fa86524af9560980733c0991566134b348f1937a2504eb56b7431",
+  "trace_manifest_sha256": "1446a739f119eec497a05c06dda2d1c8a07c9fca0232914a772f2927a309659a",
+  "pairs_sha256": "faa2f133c1b1c5eae3b1f041b82fdc0b5c4ae3cb9dc8dcfe1b58d76aa04fd2ea",
+  "wall_seconds": 85.76489489999949,
+  "memory": {
+    "working_set_bytes": 450801664,
+    "peak_working_set_bytes": 6225903616,
+    "private_commit_bytes": 701685760,
+    "peak_commit_bytes": 6088527872
+  },
+  "ended_utc": "2026-10-31T07:10:28.182926+00:00"
+}

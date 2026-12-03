@@ -1,0 +1,22 @@
+{
+  "bundle_id": "8f8008334982e4e30731fad1",
+  "requests": 100,
+  "empty_results": 0,
+  "p50_ms": 170.0807499998973,
+  "p95_ms": 265.63683000033507,
+  "p99_ms": 300.4807359997769,
+  "cpu_ms_per_query": 241.71875,
+  "reserved_2vcpu_ms_per_query": 315.5774359999941,
+  "stage_p95_ms": {
+    "lexical": 10.74994000000515,
+    "ltr": 255.31371499994293,
+    "total": 265.63683000033507
+  },
+  "scope": "in-process; no HTTP, queueing or cloud cost",
+  "cpu_affinity_enforced": false,
+  "host": "DONG",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.14",
+  "utc": "2026-10-30T21:29:18Z"
+}

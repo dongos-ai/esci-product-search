@@ -1,0 +1,20 @@
+{
+  "format": "esci-reviewed-integration-applied-v1",
+  "generated_utc": "2026-10-31T10:27:55.531122+00:00",
+  "source_integrated": true,
+  "git_commit": "674876e62a6b7ff26dd96c544dd336c43f713054",
+  "manifest": "results/completion/reviewed-integration-manifest-v2.json",
+  "manifest_sha256": "893d6ec82e838e969fd7107278ac7f8a9ebccec464ec9cb0d29f44f609749ca9",
+  "verified_files": 373,
+  "git_blob_bytes_match": true,
+  "frozen_source_hashes": {
+    "src/esci_search/augmented_ltr.py": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+    "src/esci_search/dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+    "src/esci_search/ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "src/esci_search/retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "src/esci_search/retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+    "src/esci_search/student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "src/esci_search/text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280"
+  },
+  "verification": "actual-checkout CPU suite running; prior isolated receipt remains immutable"
+}

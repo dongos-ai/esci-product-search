@@ -1,0 +1,83 @@
+{
+  "format": "esci-augmented-target-validation-v1",
+  "status": "complete",
+  "generated_utc": "2026-10-31T08:33:41.713894+00:00",
+  "scope": "Frozen augmented-target reader validated full train-only pool, fold/checkpoint/source identities, finite targets and exact keys; no inference or test-label read",
+  "pairs": 3528804,
+  "queries": 16820,
+  "minimum_expected_gain": 0.024534621414986472,
+  "maximum_expected_gain": 0.9916647888872517,
+  "pool_identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+  "pool_pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+  "target_identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+  "target_parquet_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+  "cross_fit_proof": {
+    "halves": {
+      "f0": {
+        "scored": 8463,
+        "shared": 0,
+        "trained": 8357
+      },
+      "f1": {
+        "scored": 8357,
+        "shared": 0,
+        "trained": 8463
+      }
+    },
+    "pairs": 3528804,
+    "shared": 0
+  },
+  "teacher_fingerprints": {
+    "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+    "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+  },
+  "execution_profiles": {
+    "f0": {
+      "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+      "distinct_inputs_per_second": 308.57212926151385,
+      "n_distinct_inputs": 1773336,
+      "n_pairs": 1775010,
+      "pairs_per_second": 308.86341627332877,
+      "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+      "truncation_fraction": 0.21191486245147914,
+      "wall_seconds": 5746.9091724000245
+    },
+    "f1": {
+      "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+      "distinct_inputs_per_second": 310.99721646749106,
+      "n_distinct_inputs": 1752116,
+      "n_pairs": 1753794,
+      "pairs_per_second": 311.2950582366619,
+      "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+      "truncation_fraction": 0.21393675654039185,
+      "wall_seconds": 5633.863929399995
+    }
+  },
+  "source_hashes": {
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\completion\\verify-augmented-targets.py": "85f1e6be33c28c83651dbe1ed6bc24c96f82c30c51a52b7f528b8c4edd3e81af",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+    "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200\\pool.json": "02fb303e47c99690d0d19c11d52152d18056d2a687e1a194836e8d9e973172e4",
+    "C:\\Users\\researcher\\esci-data\\artifacts\\student\\pools\\B-hybrid-rrf-k200\\teacher-e1\\targets.json": "d5810fbfd4bfda63cd2a26f8c662e4dff4e659785f0696e7962288a70c41cbaf"
+  },
+  "native_memory_limit": {
+    "bytes": 6442450944,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "observed_affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "numeric_threads": 2,
+  "wall_seconds": 6.494176700005482,
+  "memory": {
+    "working_set_bytes": 1644617728,
+    "peak_working_set_bytes": 2146459648,
+    "private_commit_bytes": 1945366528,
+    "peak_commit_bytes": 2463703040
+  },
+  "training_libraries_loaded": []
+}

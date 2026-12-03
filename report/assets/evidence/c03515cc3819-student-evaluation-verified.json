@@ -1,0 +1,1111 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "prerequisites_verified": true,
+  "created_utc": "2026-11-17T12:38:43.283466+00:00",
+  "scope": "Child receipt for the 24 planned student fits, 24 canonical Protocol A prediction pairs, and seven DEV ablations.",
+  "scientific_source_commit": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "counts": {
+    "planned_recipe_fits": 24,
+    "completed_recipe_fits": 24,
+    "canonical_prediction_pairs": 24,
+    "closed_canonical_sidecars": 48,
+    "verified_dev_ablations": 7,
+    "passed_score_parity_gates": 2
+  },
+  "dev_ablation_contract": {
+    "split": "dev",
+    "seeds_per_report": 3,
+    "queries_per_report": 4068,
+    "excluded_queries": 0,
+    "metric": "ndcg",
+    "gain_table": "linear_corrected",
+    "bootstrap_replicates": 10000
+  },
+  "controller_source_closure": {
+    "files": 105,
+    "canonical_sha256": "1aba500ba8d8d6c80a16adbea9e9d834e36bbefa4f855c5a135f05ee508db041",
+    "current_bytes_match": true
+  },
+  "source_hashes": {
+    "results/ablations/student-distillation.json": "39f4a9bdbdeb324832788491a83dd40fe657b0e81ab6da0f692ee77885f75a3a",
+    "results/ablations/student-field-tbcb.json": "b1f2ce50a2a4bc3dd3e328801043641ac02e81c309835479eab90d3a3e55ac88",
+    "results/ablations/student-field-tbcd.json": "bc2410931baa5b1b2b7f141e02eb21dd527b790dd8e21dc68b592359adb740d6",
+    "results/ablations/student-judged-only.json": "85e32960d08d77f33bdd147bccc3ff74cc4d5ac2a738fa40fb351a61f341e762",
+    "results/ablations/student-target-binary-bce.json": "0e3aafdaaf02fb9867d3151a35fff0aa5e7defb0b182c78aa7427f5d456361a0",
+    "results/ablations/student-target-class-ce.json": "ee72b7377d632cf49efef870c1d50a3045c2a21265b875ed585f9e8fb38e1542",
+    "results/ablations/student-target-gain-mse.json": "a9e2cd0afd190918d8773b253004349d6b7ca08f1982e8d0fdc0b4cba44db9fb",
+    "results/completion/recovery-20261031/detached-launch-20261031T224543Z-58348931/terminal-failure-observation.json": "245e2fada401f8b85f0b502c6e4eaf1779899c6dad818fae3e913bab7bd045bd",
+    "results/completion/recovery-20261031/dev-ablation-student-distillation-20261117T043919Z/acceptance.json": "e4cbdb0a5b97a1b14d09a11cc14cc990ee0968e5852b5d97f540244211b022cb",
+    "results/completion/recovery-20261031/dev-ablation-student-distillation-20261117T043919Z/terminal.json": "fb23bcd9177fee010e1caf01c8db75842482589b45c64ad65ccceaea73c0b43a",
+    "results/completion/recovery-20261031/dev-ablation-student-field-tbcb-20261117T111949Z/acceptance.json": "289ed88082b0a2e2e486c517ca06f51a9c94c80cc31a5c8f1fb951fb59ef0d53",
+    "results/completion/recovery-20261031/dev-ablation-student-field-tbcb-20261117T111949Z/terminal.json": "01a9af40ff4c8a3b5ea90384f01ee2546be5bb549f070d20a7e66456e36b8fa3",
+    "results/completion/recovery-20261031/dev-ablation-student-field-tbcd-20261117T123029Z/acceptance.json": "6e4cf617ecc77edbbbc5e880afb4984b8343b8cc484983c68a6f803112f428e3",
+    "results/completion/recovery-20261031/dev-ablation-student-field-tbcd-20261117T123029Z/terminal.json": "84d7e7bbbd57435a0e13b3e123322b7b9d33bb4f225fc707459020bc4c6debe2",
+    "results/completion/recovery-20261031/dev-ablation-student-judged-only-20261117T043941Z/acceptance.json": "f6deeb8bf201f5af01db3a25463bf53165329b17c80fa7dc01b434822692f9bd",
+    "results/completion/recovery-20261031/dev-ablation-student-judged-only-20261117T043941Z/terminal.json": "3a5c5cffd43b0b714652b9d03bea9cfc3be4081d768a655f82de875e13e3c04c",
+    "results/completion/recovery-20261031/dev-ablation-student-target-binary-bce-20261117T043942Z/acceptance.json": "01393e9aae9a0bbbed386635e68d59f24780c1f93d3b41291b56a6df2ef333ec",
+    "results/completion/recovery-20261031/dev-ablation-student-target-binary-bce-20261117T043942Z/terminal.json": "8289774c508c8ff5020b643c880f720fc09e6d5d0a1c4f90121ae1166df30795",
+    "results/completion/recovery-20261031/dev-ablation-student-target-class-ce-20261117T043945Z/acceptance.json": "b0dee74c76e605c9214b6baaaba2fd44e11be0bce68e7d86e8d7bee944a0a9e6",
+    "results/completion/recovery-20261031/dev-ablation-student-target-class-ce-20261117T043945Z/terminal.json": "f347de86f3fa54c17a462075fd3b19749d5e4841682f7117c7807505902387f5",
+    "results/completion/recovery-20261031/dev-ablation-student-target-gain-mse-20261117T043943Z/acceptance.json": "1a9a9073b82afddc538920f1fb3aa777a2c23ca8806b74621d7d5b5ca2eed175",
+    "results/completion/recovery-20261031/dev-ablation-student-target-gain-mse-20261117T043943Z/terminal.json": "29b7c67cf39c5221f804545e7583d7096518e413483c4283d632b2229419f06b",
+    "results/completion/recovery-20261031/field18-original-block-20261117T083744Z-parent/terminal.json": "8776db748b35cf25b513b8b29cca1bd0b6009cf9a8b645b9a6e3689a42a3d1c2",
+    "results/completion/recovery-20261031/field18-original-block-20261117T083744Z/block.json": "560ed6995665741730a721aea4511324ea175bb3479ed1c8d590d71432122b0e",
+    "results/completion/recovery-20261031/field18-original-block-20261117T083744Z/operator-result.json": "35cdbbe67a043c6e4df2f71ea7cd5ef3f7b4e39597fb8b5c683d2783c031c97b",
+    "results/completion/recovery-20261031/field18-original-block-20261117T103752Z-parent/terminal.json": "af979d6442393132cad2e4e8217f21208f8b96e11ae12bda6a8288c7c7191908",
+    "results/completion/recovery-20261031/field18-original-block-20261117T103752Z/block.json": "c395d25d6e469ee4b366e8b04489ac8fdbc7983cb006ad5817b1a255ef39f7c7",
+    "results/completion/recovery-20261031/field18-original-block-20261117T103752Z/operator-result.json": "fc365c7d56288db064c90efe57bd83756ca22faf34936535f0195a888ef5aa08",
+    "results/completion/recovery-20261031/field18-original-block-20261117T112135Z-parent/terminal.json": "1bc9248263bdf13978b208d096fe0fd21a271eed5f0523789f4109efb3da603a",
+    "results/completion/recovery-20261031/field18-original-block-20261117T112135Z/block.json": "e0939857ddb0e2a555eb2c9312089bf3158dbfcd3aa9eebb7da56dadcba2620b",
+    "results/completion/recovery-20261031/field18-original-block-20261117T112135Z/operator-result.json": "5afb8c7109540db3927d145dd168191ec3eb00f8c6714dfba469993b5af89ca0",
+    "results/completion/recovery-20261031/field18-original-block-20261117T113812Z-parent/terminal.json": "f3ae51e5fafa06a588498e975543e43895e6bcb8f3b1d85031c6570442da7fb3",
+    "results/completion/recovery-20261031/field18-original-block-20261117T113812Z/0013-student-matrix-distilled-s3-original-hybrid-tbcd.log": "88827a901b8a3a940b57644f2d1d7e198d34b36cf70ea656a2f8c806f926be76",
+    "results/completion/recovery-20261031/field18-original-block-20261117T113812Z/block.json": "626b3026eccb58142d683987399f3255e0ca49d06cd27e6b624389e995fe356a",
+    "results/completion/recovery-20261031/field18-original-block-20261117T113812Z/operator-result.json": "e2767c133b96439341480de70a191906713827a307b8f3900855139f78db1147",
+    "results/completion/recovery-20261031/field18-original-block-20261117T122727Z-parent/terminal.json": "93b358a85f18343945057d8acdd7f378f63e751a28d066fbcf4be1fda4ffacdc",
+    "results/completion/recovery-20261031/field18-original-block-20261117T122727Z/0000-student-scores-distilled-s3-original-hybrid-tbcd.log": "14f4672dd2b8505f03c1a84aad080e223ebac1ead569421e569423d62720f5fd",
+    "results/completion/recovery-20261031/field18-original-block-20261117T122727Z/block.json": "73a03af53b98f938f4c541cbf1e51c3a6f3e9b4aea8d5b02a0c8581676a6c881",
+    "results/completion/recovery-20261031/field18-original-block-20261117T122727Z/operator-result.json": "9759eb64c5486b5b726c7e0164e597d3ecae47304b32db14f1a9f8b3509a535d",
+    "results/completion/research-blocks/20261031T224544Z-30364/block.json": "b338238e2e589fd6869dc5c9f0006c3dc2bccc7404b27ee920368715880dd3f5",
+    "results/completion/student-cuda-parity/class-ce64.json": "423d22d105a8067ce2ccb766703bd192572cb87e5cbb31a5ff2001936f11076f",
+    "results/completion/student-cuda-parity/scalar64.json": "76991db483161675f90e7529b34e60515e1efaf8926b78e4d068b8f3ddd99953",
+    "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "results/student_scoring_prospective_policy.json": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+    "scripts/run_research_block.py": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+    "scripts/run_student_campaign.py": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+    "src/esci_search/student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "src/esci_search/student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a"
+  },
+  "controller_evidence": {
+    "20261031T224544Z-30364": {
+      "block": "results/completion/research-blocks/20261031T224544Z-30364/block.json",
+      "terminal": "results/completion/recovery-20261031/detached-launch-20261031T224543Z-58348931/terminal-failure-observation.json",
+      "status": "stopped",
+      "completed_fit_tasks": 18,
+      "completed_score_tasks": 18
+    },
+    "field18-original-block-20261117T083744Z": {
+      "block": "results/completion/recovery-20261031/field18-original-block-20261117T083744Z/block.json",
+      "terminal": "results/completion/recovery-20261031/field18-original-block-20261117T083744Z-parent/terminal.json",
+      "status": "stopped",
+      "completed_fit_tasks": 2,
+      "completed_score_tasks": 2,
+      "operator_result": "results/completion/recovery-20261031/field18-original-block-20261117T083744Z/operator-result.json",
+      "parent_exit_code": 3
+    },
+    "field18-original-block-20261117T103752Z": {
+      "block": "results/completion/recovery-20261031/field18-original-block-20261117T103752Z/block.json",
+      "terminal": "results/completion/recovery-20261031/field18-original-block-20261117T103752Z-parent/terminal.json",
+      "status": "stopped",
+      "completed_fit_tasks": 1,
+      "completed_score_tasks": 1,
+      "operator_result": "results/completion/recovery-20261031/field18-original-block-20261117T103752Z/operator-result.json",
+      "parent_exit_code": 3
+    },
+    "field18-original-block-20261117T112135Z": {
+      "block": "results/completion/recovery-20261031/field18-original-block-20261117T112135Z/block.json",
+      "terminal": "results/completion/recovery-20261031/field18-original-block-20261117T112135Z-parent/terminal.json",
+      "status": "stopped",
+      "completed_fit_tasks": 1,
+      "completed_score_tasks": 1,
+      "operator_result": "results/completion/recovery-20261031/field18-original-block-20261117T112135Z/operator-result.json",
+      "parent_exit_code": 3
+    },
+    "field18-original-block-20261117T113812Z": {
+      "block": "results/completion/recovery-20261031/field18-original-block-20261117T113812Z/block.json",
+      "terminal": "results/completion/recovery-20261031/field18-original-block-20261117T113812Z-parent/terminal.json",
+      "status": "partial",
+      "completed_fit_tasks": 2,
+      "completed_score_tasks": 1,
+      "operator_result": "results/completion/recovery-20261031/field18-original-block-20261117T113812Z/operator-result.json",
+      "parent_exit_code": 1
+    },
+    "field18-original-block-20261117T122727Z": {
+      "block": "results/completion/recovery-20261031/field18-original-block-20261117T122727Z/block.json",
+      "terminal": "results/completion/recovery-20261031/field18-original-block-20261117T122727Z-parent/terminal.json",
+      "status": "complete",
+      "completed_fit_tasks": 1,
+      "completed_score_tasks": 1,
+      "operator_result": "results/completion/recovery-20261031/field18-original-block-20261117T122727Z/operator-result.json",
+      "parent_exit_code": 0
+    }
+  },
+  "parity_gates": {
+    "raw_scalar": "results/completion/student-cuda-parity/scalar64.json",
+    "expected_gain": "results/completion/student-cuda-parity/class-ce64.json"
+  },
+  "dev_ablations": {
+    "student-distillation": {
+      "report": "results/ablations/student-distillation.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-distillation-20261117T043919Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-distillation-20261117T043919Z/terminal.json",
+      "arm_patterns": [
+        "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32",
+        "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-judged-only": {
+      "report": "results/ablations/student-judged-only.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-judged-only-20261117T043941Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-judged-only-20261117T043941Z/terminal.json",
+      "arm_patterns": [
+        "L7-distilled-s{seed}-original-judged-cuda-fp32",
+        "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-target-binary-bce": {
+      "report": "results/ablations/student-target-binary-bce.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-target-binary-bce-20261117T043942Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-target-binary-bce-20261117T043942Z/terminal.json",
+      "arm_patterns": [
+        "L7-label-twin-s{seed}-original-hybrid-binary-bce-cuda-fp32",
+        "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-target-gain-mse": {
+      "report": "results/ablations/student-target-gain-mse.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-target-gain-mse-20261117T043943Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-target-gain-mse-20261117T043943Z/terminal.json",
+      "arm_patterns": [
+        "L7-label-twin-s{seed}-original-hybrid-gain-mse-cuda-fp32",
+        "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-target-class-ce": {
+      "report": "results/ablations/student-target-class-ce.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-target-class-ce-20261117T043945Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-target-class-ce-20261117T043945Z/terminal.json",
+      "arm_patterns": [
+        "L7-label-twin-s{seed}-original-hybrid-class-ce-cuda-fp32",
+        "L7-label-twin-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-field-tbcb": {
+      "report": "results/ablations/student-field-tbcb.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-field-tbcb-20261117T111949Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-field-tbcb-20261117T111949Z/terminal.json",
+      "arm_patterns": [
+        "L7-distilled-s{seed}-original-hybrid-tbcb-cuda-fp32",
+        "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    },
+    "student-field-tbcd": {
+      "report": "results/ablations/student-field-tbcd.json",
+      "acceptance": "results/completion/recovery-20261031/dev-ablation-student-field-tbcd-20261117T123029Z/acceptance.json",
+      "terminal": "results/completion/recovery-20261031/dev-ablation-student-field-tbcd-20261117T123029Z/terminal.json",
+      "arm_patterns": [
+        "L7-distilled-s{seed}-original-hybrid-tbcd-cuda-fp32",
+        "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32"
+      ]
+    }
+  },
+  "student_recipes": [
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 1
+      },
+      "system": "L7-label-twin-s1-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/label-s1-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "f6884bf769975b5f5ff7f05cc947352d9286d13863bdab77e83136712ad10cc0",
+      "recipe_fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+      "declared_final_model_identity": "de587982b76dc7b038a504670181fb33fd1e815f68b6875c900f9e0a144e3b4f",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa",
+          "numeric_run": "runs/A/dev/L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "28b4d7e46ac50e70d556f3bd733a19ab7856c7cbd35541c764cea63d2099a035",
+          "numeric_run": "runs/A/test/L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "8d66ed005ef24153262d5c425360cdc66575c0b804029e37f27b5f747f109e67",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 2
+      },
+      "system": "L7-label-twin-s2-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/label-s2-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "15fd4333c2d9d364039e65377228db81449f7483f750890682e03f5a3242deef",
+      "recipe_fingerprint": "4f3b350628c258bd15c5d68a46e5076b99a03fcc5308419b28a12ceed2a893c0",
+      "declared_final_model_identity": "5e1aa7a3f3e7feea447f62ff36b230405af3dffd52291a27b6f37908e7518b97",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b",
+          "numeric_run": "runs/A/dev/L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "0e1ddfc89962cbd842a80dd18017122fb3a10cee2116642689d8a294e7904077",
+          "numeric_run": "runs/A/test/L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "dd5a0cbfe546d9118d6377ee955b88332624e2cf4d8297188dff5ea39be3839e",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 3
+      },
+      "system": "L7-label-twin-s3-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/label-s3-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "41c2126ff50788a859e6515218bf840ad4ca4a3e8196bac67ac1d16a4b41179c",
+      "recipe_fingerprint": "05fd3023f41954ad54ae6386c3283d1a0f73d02f9b669f3ef590f146a4a4a236",
+      "declared_final_model_identity": "872761ea03ad2708eed9e068cf9f65e9c38ebc4f52a2b0231706d5340751e26c",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a",
+          "numeric_run": "runs/A/dev/L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "b2435e8de72125a9cecc1dc3dae16347ff338e554df8936f216652484db261a1",
+          "numeric_run": "runs/A/test/L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "dea4ca059805aa3431e0ff5ac2418ddd0f522fd2bf0781c0dfeb4512cbd5fc92",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 1
+      },
+      "system": "L7-distilled-s1-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/distilled-s1-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "45feb1458cd058c38b892e6f36da4f30dd18bd756f537edc32c1b565cccd02ef",
+      "recipe_fingerprint": "0aaec7cd4a470fd2235ca6d8df7d2854a90d42e55884bde3ba844c21c61a8168",
+      "declared_final_model_identity": "c439321a9ed45689c70f53bba407140fc29b2f12ec67d192ffd727737a9e0a96",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s1-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "1da21c0d8bfeb9f9e70569a715e03f5ee609e63fa48ffa339badcfb9fa44123e",
+          "numeric_run": "runs/A/dev/L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s1-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "fd0cdd6f4a336535087f6ec2673c75066b6746edd0a8de7a2b72bbef10b81abb",
+          "numeric_run": "runs/A/test/L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "f0d30841dae84592456ddd42a518d08fdb2bab65a8268ab71535cbcf8a38199e",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 2
+      },
+      "system": "L7-distilled-s2-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/distilled-s2-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "8bca13d79a55b648943dd933e33328525692ffb72029a4c11ec88a76d1f113ae",
+      "recipe_fingerprint": "7a7cd791b49f7ca6b8ab280cb7bb3198d0dbd44962908943248ca16ecf68db5a",
+      "declared_final_model_identity": "2ed0d79fa624f594703ea7226d1a4375611e8c7619616f53c295702134ad5566",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s2-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "58befe67213af32498027d8918f8afb72426308664fb3ffc7225190c7400f2da",
+          "numeric_run": "runs/A/dev/L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s2-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "3ac76587d84477230af78314102575c0b8b7a65b0cbd0c494e46acb1d09c5425",
+          "numeric_run": "runs/A/test/L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "28943ec788c941c9a6ea941f7e36a4685da068fbdcec50cfa2dfe92a56af8f80",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-aug",
+        "seed": 3
+      },
+      "system": "L7-distilled-s3-original-hybrid-aug-cuda-fp32",
+      "train_summary": "models/L7/distilled-s3-original-hybrid-aug/train_summary.json",
+      "train_summary_sha256": "1f877bead1c4d60465d1d1d721d7ee1ab7d93385701278ae26aed27cf5c41dd4",
+      "recipe_fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+      "declared_final_model_identity": "4c32c6379c0d625cdd77c58ce4a636e7ee8cc7252fc64c4beca198f557e7ead5",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s3-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "4c8b6389602f2acfbedf569766a6225c23751fb7bdd899a9bf7f56a4c4ed4bf1",
+          "numeric_run": "runs/A/dev/L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s3-original-hybrid-aug-cuda-fp32.json",
+          "sidecar_sha256": "2560f3325abfbb7fe279cee4b824671881d84ecc931b5ebec13255d519de5576",
+          "numeric_run": "runs/A/test/L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet",
+          "declared_numeric_sha256": "e81a91c22a6420b946f44f82db3bc6cb0b7363db5bd535f97bdebc2c3014851b",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 1
+      },
+      "system": "L7-distilled-s1-original-judged-cuda-fp32",
+      "train_summary": "models/L7/distilled-s1-original-judged/train_summary.json",
+      "train_summary_sha256": "b10e237ba73a4cb3c95191e268f57ecba4f50aab11fd816066cd82050e9e1812",
+      "recipe_fingerprint": "cb93179cad7aee946529115b9946851399776ee5a98badd46c76cea087ccfcb8",
+      "declared_final_model_identity": "8cd4e7a2eb0df493791ffd4aa76431ecfd8c7c087bc34267352cf96768204576",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s1-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "2ccc6a2f4c517554ef962a731517590777510ce6ad98fbc8cff4ba5ef3829351",
+          "numeric_run": "runs/A/dev/L7-distilled-s1-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "57eb906c3090c62d1e3c18652a3bbb29ffe45923b2e055f441a199fb30a9a151",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s1-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "f8b827c13ce85f1883ccb5aad80ba8728fa163236e1da6c2288cfa8a54d7a0ac",
+          "numeric_run": "runs/A/test/L7-distilled-s1-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "b3708736af47a252efcfecb1d6f0484e9bb34194680888c9a06f60b5093b947a",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 2
+      },
+      "system": "L7-distilled-s2-original-judged-cuda-fp32",
+      "train_summary": "models/L7/distilled-s2-original-judged/train_summary.json",
+      "train_summary_sha256": "8cde93cf9eb42e05ab0c55f863849918c57949b1682eb71c1e82d73484a8f4ab",
+      "recipe_fingerprint": "b4e26bad6193ca7082779975d38af394d76750e0ef8fd2f2ec2a17420fa8ce7c",
+      "declared_final_model_identity": "eac588047d195f3c2c9ec88d6143da1e4a3efc579d0cd8466772825d067af7d3",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s2-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "a4e387708dbdb3fdf64d0deb4483feb5fddd822bb377e9f7d2026055bd202ba5",
+          "numeric_run": "runs/A/dev/L7-distilled-s2-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "8dae1aab069f69ad46e7354428714558f550b9e7da65337ce570685ca4462dd5",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s2-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "315f3bea8e46cec3a34e7c6dad52afcfb8fe8bc2e5bb33c190c9b18927d3f286",
+          "numeric_run": "runs/A/test/L7-distilled-s2-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "c87d295dc7d5e89e606c2da14922ccea82b78b77513fca4dc18a55023da3ad8c",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbc",
+        "augmented": false,
+        "experiment": "original-judged",
+        "seed": 3
+      },
+      "system": "L7-distilled-s3-original-judged-cuda-fp32",
+      "train_summary": "models/L7/distilled-s3-original-judged/train_summary.json",
+      "train_summary_sha256": "17e028e9573dbec2467b866860456fe58690eb43540a1305999c1218063a899d",
+      "recipe_fingerprint": "1ac3abcf7ef87e17af693cfd9fd1456f5f83a3a4aabaa9520e9018b32f8da215",
+      "declared_final_model_identity": "5e2379bbf4c7995871829e04156ca3699ff82a7113e82909b6e3e5f712f43f0d",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s3-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "d6f73f924789cdea529196ec1921355354f102ced901b29ba2999960db52a10b",
+          "numeric_run": "runs/A/dev/L7-distilled-s3-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "26a657a4fc338164d3cb87919c0c818ae13a215a1cbc706548c1e06677f719de",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s3-original-judged-cuda-fp32.json",
+          "sidecar_sha256": "d0df38aa9d99d2f185fc83c7ae2a32d3a013912a4d492ee9b4c4230eaccf022c",
+          "numeric_run": "runs/A/test/L7-distilled-s3-original-judged-cuda-fp32.parquet",
+          "declared_numeric_sha256": "407bbc0979846d7db4bc9afdce7f5a828268777ca9746c6e209ac821b22c89e8",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 1
+      },
+      "system": "L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32",
+      "train_summary": "models/L7/label-s1-original-hybrid-binary-bce/train_summary.json",
+      "train_summary_sha256": "fc9dc9814cd777ca42ed181c35298a4f19234a1f85c4a10cefafa5f77ecdb932",
+      "recipe_fingerprint": "b3fdd36113c02037c271eea9cc977d4c157d203da6d6a61e433776db5f587670",
+      "declared_final_model_identity": "2d5a62d1206dc3a01d67d4495e54241652cf8fe093ba51efa1cdbf9b5847bf00",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "c45a2aa9931a7f6bcbace3c157922b7ebe0a89ff6e986b59d97406a3bb733fb1",
+          "numeric_run": "runs/A/dev/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "8bbc56046dd7755b852e8de04218f8d237a4d09e3180f759246f4e777322ffeb",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "7715fec64bdebe0ebe575db7f2dfe08065b09f0c43e307447647a66a2b3ab1a2",
+          "numeric_run": "runs/A/test/L7-label-twin-s1-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "df65f80b871cff0d816b72a9eb52d3e549311d9c248fd8a9b7ec1e5ad5edd3d6",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 2
+      },
+      "system": "L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32",
+      "train_summary": "models/L7/label-s2-original-hybrid-binary-bce/train_summary.json",
+      "train_summary_sha256": "e147673afa30d58791eccc4af4a8a5d0016462539a50eb571ce7b5da99a018c5",
+      "recipe_fingerprint": "9ebae37a060492345f3610499a9aeff3fd4a48e8c75f329bd7ffabe32a46503d",
+      "declared_final_model_identity": "609fd65cf1afee445ff0d0e57dd6403285ce6d73a06194d6d0e0fbf20a44dbe8",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "b7729ebe4089c29ec6152ca29559acc4d783cf5293b7c69528532388a1a29b6f",
+          "numeric_run": "runs/A/dev/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "99069b9fc0896174f0cdfb0079314f8eee692f3e4d8e85bfce5b20fcfb6cad63",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "9b5665c31bf25f1955b0b6fe9f600a7429972169ac43bf482c42c8a1e0aaf004",
+          "numeric_run": "runs/A/test/L7-label-twin-s2-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "f9f1e80ab433b4c934f5cd7fe0b08c6f8aeb476e5aeab0b095b0f98acf35b397",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "binary-bce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-binary-bce",
+        "seed": 3
+      },
+      "system": "L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32",
+      "train_summary": "models/L7/label-s3-original-hybrid-binary-bce/train_summary.json",
+      "train_summary_sha256": "d85bc839d5bc04caf9d5a7cfa12daaf33c636a9ef6d6721d1c7656984031f84c",
+      "recipe_fingerprint": "110aa13058d7e5b80a458936ff7c768ab5be31b8464ef7c9d0265998e5f20162",
+      "declared_final_model_identity": "dbe263be343154f2d8a00ba0968476b6e2fc926ba140409418053e967f1e41fa",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "5c9470fd5d2931c0252f8fb37a8de92516dcbccb4b924c0c20defaa58078685e",
+          "numeric_run": "runs/A/dev/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "c101cdf54a4e00ccda98ffb0c007783f5394438226ed1e09b1534cdc54b93ab0",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.json",
+          "sidecar_sha256": "a1bfd3becf671a66e8355f3a6bc9ffa8b1ca06bd100fe5fd2f47ce35690d23bd",
+          "numeric_run": "runs/A/test/L7-label-twin-s3-original-hybrid-binary-bce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "0954e3a38efc5c33cfc058dadea5d80ff32005560f6d37394ffceee698d06911",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 1
+      },
+      "system": "L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32",
+      "train_summary": "models/L7/label-s1-original-hybrid-gain-mse/train_summary.json",
+      "train_summary_sha256": "e405a86b10a4c12b1cdfe2b6aa4ccfec0df948bf9c0c13e40882b2ace1515692",
+      "recipe_fingerprint": "1492a6b2921bc857a214fc5c5047ff31415a7e5a5ba130a940ec93d2a04db388",
+      "declared_final_model_identity": "ffeacdd2db67a2aba16c330be314cb8e084ace840c523fd9dfa7e591c3c6813b",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "3b82800af79ff45ac665de98b2c7103738a41767bd8920aa57670e0ec99c94c4",
+          "numeric_run": "runs/A/dev/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "6b8291307fd2beaf7f0a5ff5b12756cb85131246c89b1c5f9ad10c8314379476",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "9ab37c6db32cdc0d448d22e0f342b680f3f4dc3db4dae58431333d033ac42ebb",
+          "numeric_run": "runs/A/test/L7-label-twin-s1-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "0c9fdd03788f0d053958baf4b010bde9ad52da22afac3e13016a6a800e1dda11",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 2
+      },
+      "system": "L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32",
+      "train_summary": "models/L7/label-s2-original-hybrid-gain-mse/train_summary.json",
+      "train_summary_sha256": "8ef62825115a362100858f273d1881edcf8daf4803a5fdd1e06b99c22143b753",
+      "recipe_fingerprint": "feee9664366a1a8bac7cc77055d7362e7dc937a37e8cc769dec8cac6c64d8b43",
+      "declared_final_model_identity": "1058683b1de23427c54561038db4ba848a09baf26f26a20eb1360c3ed4ffdd6e",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "1466d4cd73036d4e5696b7dfc1998088bd3ceeb1dc70ad6c203a529f5070e2c3",
+          "numeric_run": "runs/A/dev/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "1fea8b095a4bd8920717432b61be298b00f088a9b355998a3b7b6f99c1388c9d",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "c23136efb2990b416e7863695fc184d48349e3f6bf44dcb1120024d2776fd57b",
+          "numeric_run": "runs/A/test/L7-label-twin-s2-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "6aeab66860511ee3caebedf7c391d01f607dba4a687becd14c54a1810c8f3af9",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "gain-mse",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-gain-mse",
+        "seed": 3
+      },
+      "system": "L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32",
+      "train_summary": "models/L7/label-s3-original-hybrid-gain-mse/train_summary.json",
+      "train_summary_sha256": "8cc3bef332bc93892575ad388ac7102d66f9b4bc4a4616cc7fa9e2092aab3828",
+      "recipe_fingerprint": "b663a91203360382c1f7a8520dc9545881e6d1bca430393694257743b9c1cd51",
+      "declared_final_model_identity": "b0693f5e91ccd75db4bedede30cef9c1052d0fc140913c6dc59fc04bc934d006",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "8e721ca7928920f2660c69e8fc3142a22dd406f7a3c6836ffa0c18d720c63678",
+          "numeric_run": "runs/A/dev/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "e5ef72a90de2dad468998d26fbbb2e460b286139502ed11a90a78f19bed70848",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.json",
+          "sidecar_sha256": "71f179de2daeaee644f2a27fd719fd74cb1d646a22dd30f0284069dd90c67a23",
+          "numeric_run": "runs/A/test/L7-label-twin-s3-original-hybrid-gain-mse-cuda-fp32.parquet",
+          "declared_numeric_sha256": "9de9aa1218405f6a99654221f8105a667a7c652d987163a54ccdf772125a0918",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 1
+      },
+      "system": "L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32",
+      "train_summary": "models/L7/label-s1-original-hybrid-class-ce/train_summary.json",
+      "train_summary_sha256": "46ef323ee94ed79d3684e76640f5f772dbf49d3e310f6bd8a8a49a438998fef3",
+      "recipe_fingerprint": "07aee1524dfa96f09fd5c99d3c1438dbe1180239d14c2adbd14735fa6ef44b4a",
+      "declared_final_model_identity": "cc2f6abf4075110a1df9907c238c0a31220ffa2a8dfe58194cda3a9dba479a62",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "expected_gain",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "e85d823c23b211a1b096de3baffe73f2c0f6c83948ceb68d3e8790ff8c3ba8b8",
+          "numeric_run": "runs/A/dev/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "441b0c2acac6d9856a7d49a1e1c94934ac5ad9b4729d04d09c60319525224d85",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "72a8b0e9a245ec1ae7b0bc6ad6d374af0d202627eaf46528e4334f90651c44f9",
+          "numeric_run": "runs/A/test/L7-label-twin-s1-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "c011540990c7a48b904483f3f0252c19b55806dd027d63e9503fb498b7638f39",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 2
+      },
+      "system": "L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32",
+      "train_summary": "models/L7/label-s2-original-hybrid-class-ce/train_summary.json",
+      "train_summary_sha256": "ee55ccbe49c191e9d3e4e4457ee4387c6df7653b6f6e1cb689934b646176a6dc",
+      "recipe_fingerprint": "f74a65c2f8735ada8cfd6055d08a88582f980a16d721a2d76b39c82ba60c17db",
+      "declared_final_model_identity": "e6a11d1d8ad9e450ed7795cabd51d83b8ef19ab6d33f926a89a81dac86a3a5a8",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "expected_gain",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "382eb3fbfb2ec17a8cdea68c310308dc9d2570f3d7e921a0985dfe7e07cc238b",
+          "numeric_run": "runs/A/dev/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "98b2e31a524825fb61cc2ec6f4b889011d10cbe6735eb6d1e18e51e84412e96a",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "2a50bb154d06e4b971f69fb0da7a004aeef2443f525b22e420b52ba9662e9186",
+          "numeric_run": "runs/A/test/L7-label-twin-s2-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "0eee41f55365d81de70ac80e5f864f12dcdee1d2ed2d37adcf2db4390c2a9ce2",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "label",
+        "objective": "class-ce",
+        "template": "tbc",
+        "augmented": true,
+        "experiment": "original-hybrid-class-ce",
+        "seed": 3
+      },
+      "system": "L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32",
+      "train_summary": "models/L7/label-s3-original-hybrid-class-ce/train_summary.json",
+      "train_summary_sha256": "9915f65d676499084b885fe94f69dd7a36911d2c45c890701d0de382c6846078",
+      "recipe_fingerprint": "2ac249fcd7cadeb3ab0a82f2518311b6c2d07865898f70a97ba11e4c848558c6",
+      "declared_final_model_identity": "6d261ce6d760ed5be0ac6264465aa118cab66c58b084f0207331917f1620abab",
+      "steps": 16820,
+      "fit_verified_in": "20261031T224544Z-30364",
+      "pair_verified_in": "20261031T224544Z-30364",
+      "score_kind": "expected_gain",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "d6ec8aa1a8ca8dfafb7703758b0694e70ed0bbdaab2b99eddd6b875051c7a18f",
+          "numeric_run": "runs/A/dev/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "01949b099081780acebaa684a938d6bd50497205c05a2a83a4b5541b57bdcf97",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32.json",
+          "sidecar_sha256": "0989bdc792375e7135ba2ab2028c9449095b625caa7cd95b1e9236113f48c387",
+          "numeric_run": "runs/A/test/L7-label-twin-s3-original-hybrid-class-ce-cuda-fp32.parquet",
+          "declared_numeric_sha256": "7ba3f60b7d771b858f856c63ecc18e73f01c92f0fe3932ef7e0c0e966f6a0402",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 1
+      },
+      "system": "L7-distilled-s1-original-hybrid-tbcb-cuda-fp32",
+      "train_summary": "models/L7/distilled-s1-original-hybrid-tbcb/train_summary.json",
+      "train_summary_sha256": "a6e5ca5b28af329ac4a9a417c0990ba9776ecda900fc20f67308bf42951cdf8e",
+      "recipe_fingerprint": "829c9f93f4a4ba04380bdefd0ebba0730a654986dfb25a7ea1841b33cd7f897c",
+      "declared_final_model_identity": "5a99123a61a13f2afc2dd44271ef265a1619614ef24752510e13fc62412b05ed",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T083744Z",
+      "pair_verified_in": "field18-original-block-20261117T083744Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "216f7088554fa410dfddd0f14f621ff30c8d1df8ca91cc1574914b7c92115a89",
+          "numeric_run": "runs/A/dev/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "e9032dcd937f033c7f6e0c670cf9e74cc71249886538835bfa80b44ddb2b7ec6",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "cbec1f00aab50081207d53830ab4f49c99eab5ed2fcce5722f32ab4fa369a33a",
+          "numeric_run": "runs/A/test/L7-distilled-s1-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "1a05cdce8108d895998deba83d80bd26a602510db786bb7e0b868c0bea03a30b",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 2
+      },
+      "system": "L7-distilled-s2-original-hybrid-tbcb-cuda-fp32",
+      "train_summary": "models/L7/distilled-s2-original-hybrid-tbcb/train_summary.json",
+      "train_summary_sha256": "2828729856f610bdf16887e8c75fff7d782033a7fd29c90c2a2808ee0b15c34b",
+      "recipe_fingerprint": "74e981e20dc83089dfc8b8bce977d90e09471e4da688b013660839913cfd5c0a",
+      "declared_final_model_identity": "b8955b06eb12c1b4bfd1965fea7b5611910395389625236a41230403d80007ec",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T083744Z",
+      "pair_verified_in": "field18-original-block-20261117T083744Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "05c7c06269ab304006959a5fd60633d75751c5ae5231cf0b37ea512bc196d9c0",
+          "numeric_run": "runs/A/dev/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "544ae916c8b9f3cb2a6506897ad4b86332b504b3d8833ba192e32bb71db483de",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "0e0e071f4b00a18ca269a30f5163b533dd0c499babbb0fc513f9f1454a5bf79c",
+          "numeric_run": "runs/A/test/L7-distilled-s2-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "7c41c29e76053bb0048e1ac3f6f8b5d3b6b97c365bbdcc1884c6618899e958c9",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcb",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcb",
+        "seed": 3
+      },
+      "system": "L7-distilled-s3-original-hybrid-tbcb-cuda-fp32",
+      "train_summary": "models/L7/distilled-s3-original-hybrid-tbcb/train_summary.json",
+      "train_summary_sha256": "dd82944de82e38938da0d3fe00c55d33480eef7c8c10a9065f8ff919fabdd870",
+      "recipe_fingerprint": "ffd509370b25dd9aa3217f13031dbea789d3690b6daebc05b9a7dfbce6f562e4",
+      "declared_final_model_identity": "9d7a2a4101e0023b54de2ee16f99f11e6c6da7592d15675df035f4bc712d3d52",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T103752Z",
+      "pair_verified_in": "field18-original-block-20261117T103752Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "9d13c06224f38e7ba39a74780c6b56581df927b4809580d1549dfbab85cab598",
+          "numeric_run": "runs/A/dev/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "485d16e12429b05d3b32bf6cfa110395d60cdc5cfd3976b8f802db8f4e4e4a55",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32.json",
+          "sidecar_sha256": "30d710707a3d7f8089e9384a5f30b64475dca738dc23e74f046bf63d857486a1",
+          "numeric_run": "runs/A/test/L7-distilled-s3-original-hybrid-tbcb-cuda-fp32.parquet",
+          "declared_numeric_sha256": "4fba70af54e98d00731be76af6ae96d90c7709fd56c1cc05d6710dde8e479bf4",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 1
+      },
+      "system": "L7-distilled-s1-original-hybrid-tbcd-cuda-fp32",
+      "train_summary": "models/L7/distilled-s1-original-hybrid-tbcd/train_summary.json",
+      "train_summary_sha256": "6dca5b4605f6c15178141c2fcba6ee561c102543db1a80bf8b2d0384d9321160",
+      "recipe_fingerprint": "43e3f4b556ec976fed4afc92fef8f781c81d6b1d2338947bab2e109dbd5781a8",
+      "declared_final_model_identity": "5a0c374f6ac3afa2bb536f6dce8d95cf3843959c9cebc231f72f0ae58715c3c0",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T112135Z",
+      "pair_verified_in": "field18-original-block-20261117T112135Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "601595bdb782a257c976674f1222af437273e0fd1580a9dbe9caf9ae6f6bf232",
+          "numeric_run": "runs/A/dev/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "9d92b076b6df01f73670b0ea1d1cb6e551a7f4007ce8a10a0720e12b300275f6",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "0365eb75d5d33320b2d63ffc77c12d2b9b1d89f245c38b72661a8a19a03c45f4",
+          "numeric_run": "runs/A/test/L7-distilled-s1-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "a38eb5f0e7d59f5847f159e2d2f437485287f376d2c0f44529524427d3ecec20",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 2
+      },
+      "system": "L7-distilled-s2-original-hybrid-tbcd-cuda-fp32",
+      "train_summary": "models/L7/distilled-s2-original-hybrid-tbcd/train_summary.json",
+      "train_summary_sha256": "b2848a85d910d8fb9b357d3ad2ec25eeebb09d53c6727802ab460393f6a3ae1d",
+      "recipe_fingerprint": "34c30c8841677f029cffa30564ea8c4a49e2ec747a0f4cbe2153932645099b98",
+      "declared_final_model_identity": "e710322dbb361b01e1515a3a68cbd7d1e06ef025e6e04d434bfe2c38b68ca815",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T113812Z",
+      "pair_verified_in": "field18-original-block-20261117T113812Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "1e88f39624fc3f4aed21404d2378d444fd10d0ab1e3ac37f6a48b61b7d208231",
+          "numeric_run": "runs/A/dev/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "bd06f76378682ccc4d50dccf8e8aee3d04f7aeeebc2d2ab42ceb46f87c95c3f9",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "bb890ad3a3166b936f3b4370ec2a46dc2711e68cbe8bc01ab07e05b57ea1e5a2",
+          "numeric_run": "runs/A/test/L7-distilled-s2-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "f0c434d0186b51f44b5ee81c28fc93a76387c706fae88603f7d7017b88f0b01b",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    },
+    {
+      "recipe": {
+        "variant": "distilled",
+        "objective": "margin-mse",
+        "template": "tbcd",
+        "augmented": true,
+        "experiment": "original-hybrid-tbcd",
+        "seed": 3
+      },
+      "system": "L7-distilled-s3-original-hybrid-tbcd-cuda-fp32",
+      "train_summary": "models/L7/distilled-s3-original-hybrid-tbcd/train_summary.json",
+      "train_summary_sha256": "577ffe00731aac54792f98bc3651787088457034d0f813aa462905b9fdf93ad3",
+      "recipe_fingerprint": "ac29475f9306a666f72f5c6eb584a3f0c37caa1ee3a92dffe9ea25b06eed70d4",
+      "declared_final_model_identity": "7c5b28312068ebd08cdef1bfb40608529f01df520571fd81465a08efa46016df",
+      "steps": 16820,
+      "fit_verified_in": "field18-original-block-20261117T122727Z",
+      "pair_verified_in": "field18-original-block-20261117T122727Z",
+      "score_kind": "raw_scalar",
+      "predictions": {
+        "dev": {
+          "sidecar": "runs/A/dev/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "24bc397d8cea0d1654625d8af23999cf75400a571e8e0e82d149c582c36a2a2e",
+          "numeric_run": "runs/A/dev/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "5de5d7843e260392262660f56d54e4075a72ce25c6d6ff78bf2f8063fcc345bc",
+          "rows": 82360,
+          "queries": 4068
+        },
+        "test": {
+          "sidecar": "runs/A/test/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32.json",
+          "sidecar_sha256": "3b46f1d23d10e07aa9d25a860f20af5c413055d13b33e8988bc34c8625da516c",
+          "numeric_run": "runs/A/test/L7-distilled-s3-original-hybrid-tbcd-cuda-fp32.parquet",
+          "declared_numeric_sha256": "2a7f8950cf98d2e5b7ce71269ccdf79632bb9d346de7f056dceb8f2ace33c418",
+          "rows": 181701,
+          "queries": 8956
+        }
+      }
+    }
+  ],
+  "verification_scope": {
+    "rechecked": [
+      "105 captured scientific source files",
+      "controller and supervisor closure metadata",
+      "24 training-summary JSON bytes and recipe/model identities declared there",
+      "48 raw sidecar JSONs, expected split counts, compatible paired contracts and absence of pending markers",
+      "numeric prediction file presence and nonzero size",
+      "two completed parity report JSONs",
+      "seven DEV report and acceptance/terminal metadata triplets and their DEV input hash declarations"
+    ],
+    "numerical_authority": "Original controller task readiness, canonical scoring checks and paired DEV acceptance. Historical stopped controllers contribute only tasks marked complete.",
+    "numeric_prediction_file_bytes_rehashed": 0,
+    "model_weight_bytes_read": 0,
+    "judgment_or_label_files_read": 0,
+    "test_judgments_read": false,
+    "score_and_metric_computation_rerun": false,
+    "data_path_base": "ESCI_DATA"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "exploratory dev and explicitly synthetic/local measurement figures",
+  "evaluation": "results\\completion\\evaluation.json",
+  "loadtest": "results\\loadtest\\20261031T002609Z-387258.json",
+  "launch": "results\\launch_aa.json",
+  "files": [
+    "results\\figures\\candidate-ladder-dev.png",
+    "results\\figures\\candidate-ladder-dev.svg",
+    "results\\figures\\training-seeds-dev.png",
+    "results\\figures\\training-seeds-dev.svg",
+    "results\\figures\\catalog-bounds-dev.png",
+    "results\\figures\\catalog-bounds-dev.svg",
+    "results\\figures\\http-load-local-baseline.png",
+    "results\\figures\\http-load-local-baseline.svg",
+    "results\\figures\\synthetic-aa-clustering.png",
+    "results\\figures\\synthetic-aa-clustering.svg"
+  ],
+  "input_sha256": {
+    "results\\completion\\evaluation.json": "cbae5e03e66b32a46a67d5aef4f9e711646cad8b339d692297cd83006c5dc37c",
+    "results\\loadtest\\20261031T002609Z-387258.json": "7a6863f2b7717edc73dd6d0d2c162b18ff8c3bc24f88afc821c14ac6de9121ff",
+    "results\\launch_aa.json": "2f1b8756c5d9ecd291ccd9ea424147857160c22c204f93bfe09d4209af738adc"
+  },
+  "output_sha256": {
+    "results\\figures\\candidate-ladder-dev.png": "c9809b09517142c527779463cfdf5d7961dec8fb94123fa2d3fd0fa946d6b163",
+    "results\\figures\\candidate-ladder-dev.svg": "94568a755b998751dec3d4f9ffe571f67ac1654d41f6d172dd335cb86fc89c60",
+    "results\\figures\\training-seeds-dev.png": "8e487b123e79fade794aff5fee4b944a8d577f410508b5bdf3a869de6e175769",
+    "results\\figures\\training-seeds-dev.svg": "f28f9120870e7bef4eddd3e72ee03ec1110641c0c4a7d55bf7fa812c90afdfe2",
+    "results\\figures\\catalog-bounds-dev.png": "50326ff7dce5f7123659a30b447b9394d8347103a3d2e819d11cb2fad6ced1e9",
+    "results\\figures\\catalog-bounds-dev.svg": "8d39d159f3dc8021d87391551259cceec9d06b6336e38fdaad9370c7af908760",
+    "results\\figures\\http-load-local-baseline.png": "571e4ef6dc5068ab54065b2425b25e4ab5a804ca14076a203d557794f341241c",
+    "results\\figures\\http-load-local-baseline.svg": "d7ceda61800eb6a98968d0bbee285af44f31a8e5490876ddc25356fd1a02d8aa",
+    "results\\figures\\synthetic-aa-clustering.png": "fdfcf318b58ee1ee42ee5675fb9149e87bc9a254fe2ef63b116a34edde7ff2fa",
+    "results\\figures\\synthetic-aa-clustering.svg": "9d980b4718c25676d725036e76b28bed9712d80ade4b8a21017ff0a0eaffc0bf"
+  }
+}

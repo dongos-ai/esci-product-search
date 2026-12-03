@@ -1,0 +1,39 @@
+{
+  "format": "esci-grid-resource-postponement-v1",
+  "scope": "Copied existing machine-returned outputs; no model/index loaded by diagnostic, no resource threshold or cap changed",
+  "plan": "C:/Users/researcher/esci-data/artifacts/operating-grid/v1/assembly-v1/plan.json",
+  "plan_sha256": "db803a85d9f3edc545a9aa2fe9d9970f66f9b723c037784d3711ee064b3b5383",
+  "helper_sha256": "2ea8f8ddc69eca6c8874215ef1793049636e874100affaa519576e96509ca276",
+  "first_build": {
+    "tool_chunk": "46f106",
+    "task_id": "ltr-k10-l32-fp32",
+    "started_utc": "2026-10-31T11:43:14.7113584Z",
+    "exit_code": 3,
+    "stdout": "START ltr-k10-l32-fp32 2026-10-31T11:43:14.7113584Z\r\n{\"status\": \"waiting_memory\", \"scope\": \"bundle assembly only; no measurement outcome\"}\r\nSTOP ltr-k10-l32-fp32 exit=3\r\n",
+    "receipts_produced": 0,
+    "actual_available_ram_not_exposed_by_build_cli": true
+  },
+  "earlier_uncapped_preflight": {
+    "tool_chunk": "8d86c4",
+    "physical_free_bytes": 18062159872,
+    "physical_free_gib": 16.821697235107422,
+    "build_required_free_gib": 14
+  },
+  "later_fresh_diagnostic": {
+    "tool_chunk": "6629fb",
+    "exit_code": 0,
+    "readings": [
+      {"stage": "before_helper_import", "physical_free_bytes": 13658431488, "physical_free_gib": 12.720405578613281, "commit_free_bytes": 13984874496},
+      {"stage": "before_cap", "physical_free_bytes": 13656936448, "physical_free_gib": 12.719013214111328, "commit_free_bytes": 13979779072},
+      {"stage": "after_native12_cap", "physical_free_bytes": 13662621696, "physical_free_gib": 12.724308013916016, "commit_free_bytes": 13985320960}
+    ],
+    "resources": {
+      "cap": {"bytes": 12884901888, "kind": "Windows Job process commit limit", "enforced": true},
+      "affinity": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+      "threads": 2
+    },
+    "helper_available_gib": 12.724308013916016
+  },
+  "interpretation": "Later physical availability was already below14GiB before import/cap and remained above12GiB after the cap. This observation supports real host pressure, not an always-impossible job-aware14GiB probe. No code fix made; root acknowledged waiting for fresh14GiB.",
+  "status": "resource_postponed_not_quality_result"
+}

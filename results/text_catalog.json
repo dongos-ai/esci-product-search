@@ -1,0 +1,144 @@
+{
+  "generated_utc": "2026-10-28T23:00:31Z",
+  "provenance": "agent-written (2026-10-28); regenerate with `uv run esci text catalog`",
+  "clean_version": "3",
+  "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+  "products": 1215854,
+  "fields": {
+    "title": {
+      "rows": 1215854,
+      "null": 0,
+      "whitespace_only": 0,
+      "changed_by_step": {
+        "invisible": 517,
+        "c1": 110,
+        "entities": 200,
+        "tags": 6,
+        "nfkc": 15756
+      },
+      "angle_bracket_after_cleaning": 54,
+      "empty_after_cleaning": 0,
+      "raw_values_with_newline": 0
+    },
+    "brand": {
+      "rows": 1215854,
+      "null": 72335,
+      "whitespace_only": 0,
+      "changed_by_step": {
+        "invisible": 24,
+        "c1": 0,
+        "entities": 73,
+        "tags": 1,
+        "nfkc": 173
+      },
+      "angle_bracket_after_cleaning": 4,
+      "empty_after_cleaning": 72335,
+      "raw_values_with_newline": 0
+    },
+    "color": {
+      "rows": 1215854,
+      "null": 406104,
+      "whitespace_only": 0,
+      "changed_by_step": {
+        "invisible": 49,
+        "c1": 0,
+        "entities": 48,
+        "tags": 11,
+        "nfkc": 553
+      },
+      "angle_bracket_after_cleaning": 2,
+      "empty_after_cleaning": 406104,
+      "raw_values_with_newline": 0
+    },
+    "bullets": {
+      "rows": 1215854,
+      "null": 178776,
+      "whitespace_only": 0,
+      "changed_by_step": {
+        "invisible": 2066,
+        "c1": 150,
+        "entities": 7413,
+        "tags": 4045,
+        "nfkc": 68178
+      },
+      "angle_bracket_after_cleaning": 977,
+      "empty_after_cleaning": 178776,
+      "raw_values_with_newline": 997841
+    },
+    "description": {
+      "rows": 1215854,
+      "null": 569792,
+      "whitespace_only": 3,
+      "changed_by_step": {
+        "invisible": 1358,
+        "c1": 419,
+        "entities": 4618,
+        "tags": 360541,
+        "nfkc": 98010
+      },
+      "angle_bracket_after_cleaning": 2867,
+      "empty_after_cleaning": 569905,
+      "raw_values_with_newline": 0
+    }
+  },
+  "titles": {
+    "inch_mark_after_number": {
+      "rule": "_INCH_MARK finds an inch mark after a digit",
+      "titles": 93786
+    },
+    "feet_inches": {
+      "rule": "_FEET_INCHES finds a foot mark between two digits (5'5\")",
+      "titles": 989
+    },
+    "foot_mark_before_x_or_dimension_letter": {
+      "rule": "a foot mark after a digit and before x+number or a lone l/w/h/d (10'x10', 8'L)",
+      "titles": 773
+    },
+    "digit_then_letter": {
+      "rule": "a digit directly followed by a letter: every place the split rule acts (32oz, 4k, 1st, 90s, b07...)",
+      "titles": 289343
+    },
+    "number_glued_to_unit": {
+      "rule": "a number glued to a unit spelling of _UNIT_SYNONYMS, keys or values (32oz, 10in, 12v)",
+      "titles": 157786
+    },
+    "latin_diacritics": {
+      "rule": "NFKD holds a mark in U+0300-U+036F (what lexical_normalize strips)",
+      "titles": 7674
+    }
+  },
+  "queries_train_dev": {
+    "n": 20888,
+    "number_glued_to_unit": 316
+  },
+  "tbc_chars": {
+    "p50": 131.0,
+    "p90": 216.0,
+    "p99": 243.0
+  },
+  "tbc_pair_tokens_train_dev": {
+    "status": "ok",
+    "tokenizer": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "template": "tbc",
+    "pairs": 419653,
+    "p50": 44.0,
+    "p90": 64.0,
+    "p99": 81.0,
+    "over_max_len": {
+      "64": 0.0916,
+      "96": 0.0017,
+      "128": 0.0001
+    }
+  },
+  "cache": {
+    "build_seconds": 57.4,
+    "bytes": 452805241,
+    "rows": 1215854,
+    "built_utc": "2026-10-28T22:31:33Z"
+  },
+  "timing": {
+    "tokenize_many_200k_tbc_seconds": 5.47,
+    "tokens_per_doc": 19.0,
+    "note": "one process on DONG; machine-dependent"
+  }
+}

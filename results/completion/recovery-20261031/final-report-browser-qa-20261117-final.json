@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "report": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\report\\index.html",
+  "result": [
+    {
+      "label": "desktop",
+      "title": "Hard-query product search — evidence report",
+      "viewport": 1440,
+      "bodyWidth": 1425,
+      "main": true,
+      "completeHeading": true,
+      "sectionNames": [
+        "overview",
+        "protocol-a",
+        "protocol-b",
+        "capacity",
+        "compression",
+        "final-evidence",
+        "campaign",
+        "reproduce"
+      ],
+      "images": 6,
+      "brokenImages": [],
+      "keyboardTableFocus": null,
+      "scrollableTableCount": 0,
+      "screenshot": "C:\\Users\\researcher\\AppData\\Local\\Temp\\esci-report-qa-CI7IUw\\desktop.png"
+    },
+    {
+      "label": "mobile",
+      "title": "Hard-query product search — evidence report",
+      "viewport": 390,
+      "bodyWidth": 375,
+      "main": true,
+      "completeHeading": true,
+      "sectionNames": [
+        "overview",
+        "protocol-a",
+        "protocol-b",
+        "capacity",
+        "compression",
+        "final-evidence",
+        "campaign",
+        "reproduce"
+      ],
+      "images": 6,
+      "brokenImages": [],
+      "keyboardTableFocus": true,
+      "scrollableTableCount": 27,
+      "screenshot": "C:\\Users\\researcher\\AppData\\Local\\Temp\\esci-report-qa-CI7IUw\\mobile.png"
+    }
+  ]
+}

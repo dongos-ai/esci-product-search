@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-10-31T06:27:58.076352+00:00",
+  "scope": "diagnostic immutable CPU bundle, historical lexical LTR and pretrained CE; not selected trained student, final v1/v2 or relevance evaluation",
+  "historical_source_bundle": "C:\\Users\\researcher\\esci-data\\bundles\\2fce892909b2979795aa3cea",
+  "cap": {
+    "bytes": 12884901888,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "sources_sha256": {
+    "query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+    "student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100"
+  },
+  "status": "complete",
+  "bundle_id": "63077ac36c18261bd53fa691",
+  "path": "C:\\Users\\researcher\\esci-data\\bundles\\63077ac36c18261bd53fa691",
+  "manifest_sha256": "3639ef93146c8bb9fbb3ec3655514ec8760aa0d081f24b5484a67dc79c5ed0d4",
+  "training_runtime_imported": false,
+  "bytes": 3425619528,
+  "wall_seconds": 23.704903300000296,
+  "memory": {
+    "working_set_bytes": 2363326464,
+    "peak_working_set_bytes": 6872088576,
+    "private_commit_bytes": 2699571200,
+    "peak_commit_bytes": 7231115264
+  },
+  "ended_utc": "2026-10-31T06:28:21.781115+00:00"
+}

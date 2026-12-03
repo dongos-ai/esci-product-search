@@ -1,0 +1,1200 @@
+{
+  "schema_version": 2,
+  "as_of_utc": "2026-11-17T17:09:42.774211+00:00",
+  "generator": {
+    "path": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\cost_attribution.py",
+    "sha256": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe"
+  },
+  "source_instrumentation_sha256": {
+    "loadtest.py": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+    "gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+    "finetune_l4.py": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+    "teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+  },
+  "scope": "DONG measured local components; not exhaustive project cost or a cloud bill",
+  "serving_campaigns": [
+    {
+      "report": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\loadtest\\20261031T002609Z-387258.json",
+      "report_sha256": "7a6863f2b7717edc73dd6d0d2c162b18ff8c3bc24f88afc821c14ac6de9121ff",
+      "job": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261031T002609Z-387258",
+      "bundle_id": "8f8008334982e4e30731fad1",
+      "host": "DONG",
+      "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+      "measurement_identity": {
+        "bundle_id": "8f8008334982e4e30731fad1",
+        "requests": 1000,
+        "qps": [
+          1.0,
+          2.0,
+          5.0
+        ],
+        "closed_requests": 100,
+        "server_cpus": [
+          14,
+          15
+        ],
+        "client_cpus": [
+          0,
+          1
+        ],
+        "query_sha256": "b9d27b6cfeeb717314ad112933b249a6b49ab75b7905fffbb3e3796c1772da59",
+        "loadtest_source_sha256": "d221f9e174126c5f8c0d01917c23f958f4787d01047885c2818c2790f51a4c65",
+        "serving_source_sha256": "7756928262dccf58c4cfefb1e26555366ca78598fdc336859499fb117a662c1a"
+      },
+      "scenarios": [
+        {
+          "scenario": "closed-c1",
+          "offered": 100,
+          "successful": 100,
+          "http429": 0,
+          "http429_fraction": 0.0,
+          "statuses": {
+            "200": 100
+          },
+          "wall_seconds": 14.670393899999908,
+          "process_cpu_seconds": 9.0625,
+          "cpu_ms_per_offered": 90.625,
+          "cpu_ms_per_success": 90.625,
+          "cpu_hours_per_million_offered": 25.173611111111114,
+          "cpu_hours_per_million_successful": 25.173611111111114,
+          "reserved_host_hours_per_million_offered": 40.75109416666641,
+          "reserved_host_hours_per_million_successful": 40.75109416666641,
+          "reserved_logical_cpu_hours_per_million_offered": 81.50218833333282,
+          "successful_qps": 6.816449556954338,
+          "success_http_latency": {
+            "n": 100,
+            "p50_ms": 138.73100000000704,
+            "p95_ms": 257.20347999995283,
+            "p99_ms": 372.3871319985302,
+            "p50_ci95_ms": [
+              126.68145000043296,
+              148.76100000037695
+            ],
+            "p95_ci95_ms": [
+              226.82960000020103,
+              372.11239999851387
+            ],
+            "p99_ci95_ms": [
+              257.1029999999155,
+              399.58560000013676
+            ]
+          },
+          "raw_requests_sha256": "99f0f1cc7c108f7e43ac51b306b14ac547425f8344b9cbd2df2cd18031143690",
+          "resource_segments_sha256": "7e480ac4c6d73cf35ad9cba70e178149bbfcacf69d3590db02b8c5a9589440ec",
+          "peak_working_set_bytes": 3198967808,
+          "peak_commit_bytes": 3330498560
+        },
+        {
+          "scenario": "closed-c2",
+          "offered": 100,
+          "successful": 29,
+          "http429": 71,
+          "http429_fraction": 0.71,
+          "statuses": {
+            "200": 29,
+            "429": 71
+          },
+          "wall_seconds": 2.9739624000012554,
+          "process_cpu_seconds": 2.453125,
+          "cpu_ms_per_offered": 24.53125,
+          "cpu_ms_per_success": 84.59051724137932,
+          "cpu_hours_per_million_offered": 6.814236111111111,
+          "cpu_hours_per_million_successful": 23.49736590038314,
+          "reserved_host_hours_per_million_offered": 8.261006666670154,
+          "reserved_host_hours_per_million_successful": 28.486229885069495,
+          "reserved_logical_cpu_hours_per_million_offered": 16.522013333340308,
+          "successful_qps": 9.75130015093256,
+          "success_http_latency": {
+            "n": 29,
+            "p50_ms": 97.60900000037509,
+            "p95_ms": 147.18935999953823,
+            "p99_ms": 307.36793600030046,
+            "p50_ci95_ms": [
+              91.99220000118657,
+              102.30400000000373
+            ],
+            "p95_ci95_ms": [
+              118.47130000023753,
+              365.6776000007085
+            ],
+            "p99_ci95_ms": [
+              127.83223600010386,
+              365.6776000007085
+            ]
+          },
+          "raw_requests_sha256": "163645b570ac416f72251f38d9dfd9eb39b300b9a40f07e125720c74d7c053f7",
+          "resource_segments_sha256": "453f3d6bd563343b0d14699920a17e7e101d6a4965e3a8d7b932f22bdd5c31e5",
+          "peak_working_set_bytes": 3203915776,
+          "peak_commit_bytes": 3330498560
+        },
+        {
+          "scenario": "closed-c5",
+          "offered": 100,
+          "successful": 10,
+          "http429": 90,
+          "http429_fraction": 0.9,
+          "statuses": {
+            "200": 10,
+            "429": 90
+          },
+          "wall_seconds": 0.998546400000123,
+          "process_cpu_seconds": 0.828125,
+          "cpu_ms_per_offered": 8.28125,
+          "cpu_ms_per_success": 82.8125,
+          "cpu_hours_per_million_offered": 2.3003472222222223,
+          "cpu_hours_per_million_successful": 23.00347222222222,
+          "reserved_host_hours_per_million_offered": 2.773740000000341,
+          "reserved_host_hours_per_million_successful": 27.73740000000341,
+          "reserved_logical_cpu_hours_per_million_offered": 5.547480000000682,
+          "successful_qps": 10.014557160286962,
+          "success_http_latency": {
+            "n": 10,
+            "p50_ms": 119.83875000078115,
+            "p95_ms": 206.6279149996262,
+            "p99_ms": 215.3375029995368,
+            "p50_ci95_ms": [
+              74.75664999947185,
+              180.3443499993591
+            ],
+            "p95_ci95_ms": [
+              132.37280000066676,
+              217.51489999951445
+            ],
+            "p99_ci95_ms": [
+              132.37280000066676,
+              217.51489999951445
+            ]
+          },
+          "raw_requests_sha256": "8a23a9952fc32115afe2b8d08f004047a628b746422683cfce05446c8425629d",
+          "resource_segments_sha256": "ba78b2a36bd5e63fedcc40c6e9a3652deb88a5c0e9767b22a2381df5632a7a56",
+          "peak_working_set_bytes": 3206799360,
+          "peak_commit_bytes": 3330498560
+        },
+        {
+          "scenario": "poisson-1qps",
+          "offered": 1000,
+          "successful": 919,
+          "http429": 81,
+          "http429_fraction": 0.081,
+          "statuses": {
+            "200": 919,
+            "429": 81
+          },
+          "wall_seconds": 1036.9964173000008,
+          "process_cpu_seconds": 109.0625,
+          "cpu_ms_per_offered": 109.0625,
+          "cpu_ms_per_success": 118.67519042437432,
+          "cpu_hours_per_million_offered": 30.29513888888889,
+          "cpu_hours_per_million_successful": 32.965330673437315,
+          "reserved_host_hours_per_million_offered": 288.0545603611113,
+          "reserved_host_hours_per_million_successful": 313.44348243864124,
+          "reserved_logical_cpu_hours_per_million_offered": 576.1091207222227,
+          "successful_qps": 0.8862132835451594,
+          "success_http_latency": {
+            "n": 919,
+            "p50_ms": 99.11330000068119,
+            "p95_ms": 235.4926700007117,
+            "p99_ms": 373.6872740005854,
+            "p50_ci95_ms": [
+              93.85737500024334,
+              105.96883249859275
+            ],
+            "p95_ci95_ms": [
+              209.4769750004567,
+              284.5132502503417
+            ],
+            "p99_ci95_ms": [
+              349.8359999994136,
+              410.84349999982805
+            ]
+          },
+          "raw_requests_sha256": "be11a826c548555961aa32ba8696ff2e1f5b8bf662f9cfe5443e0d61304c8802",
+          "resource_segments_sha256": "4d35f730fb30af928f85195504567e3f67a3ba97a81049a6638ac403b433cc83",
+          "peak_working_set_bytes": 3331444736,
+          "peak_commit_bytes": 3353780224
+        },
+        {
+          "scenario": "poisson-2qps",
+          "offered": 1000,
+          "successful": 847,
+          "http429": 153,
+          "http429_fraction": 0.153,
+          "statuses": {
+            "200": 847,
+            "429": 153
+          },
+          "wall_seconds": 500.3447931999999,
+          "process_cpu_seconds": 106.078125,
+          "cpu_ms_per_offered": 106.078125,
+          "cpu_ms_per_success": 125.23981700118064,
+          "cpu_hours_per_million_offered": 29.466145833333332,
+          "cpu_hours_per_million_successful": 34.78883805588351,
+          "reserved_host_hours_per_million_offered": 138.98466477777777,
+          "reserved_host_hours_per_million_successful": 164.09051331496784,
+          "reserved_logical_cpu_hours_per_million_offered": 277.96932955555553,
+          "successful_qps": 1.6928326456300977,
+          "success_http_latency": {
+            "n": 847,
+            "p50_ms": 85.61350000127277,
+            "p95_ms": 235.615139999936,
+            "p99_ms": 345.02291799970396,
+            "p50_ci95_ms": [
+              79.57968500104471,
+              91.29196750009214
+            ],
+            "p95_ci95_ms": [
+              200.05889999993087,
+              262.9727000003186
+            ],
+            "p99_ci95_ms": [
+              330.14509999884467,
+              357.35109200075374
+            ]
+          },
+          "raw_requests_sha256": "a4acf599562cde5c015b435083e4639a0bbd92b128a57c9d2942c9386b9a0eb4",
+          "resource_segments_sha256": "148b7a46050f5885f6dc423117a1a5ec604b9c053432ad2ee9f3bee8d438f572",
+          "peak_working_set_bytes": 3331444736,
+          "peak_commit_bytes": 3367682048
+        },
+        {
+          "scenario": "poisson-5qps",
+          "offered": 1000,
+          "successful": 693,
+          "http429": 307,
+          "http429_fraction": 0.307,
+          "statuses": {
+            "200": 693,
+            "429": 307
+          },
+          "wall_seconds": 204.58016979999957,
+          "process_cpu_seconds": 86.3125,
+          "cpu_ms_per_offered": 86.3125,
+          "cpu_ms_per_success": 124.54906204906204,
+          "cpu_hours_per_million_offered": 23.975694444444446,
+          "cpu_hours_per_million_successful": 34.59696168029502,
+          "reserved_host_hours_per_million_offered": 56.82782494444432,
+          "reserved_host_hours_per_million_successful": 82.00263339746655,
+          "reserved_logical_cpu_hours_per_million_offered": 113.65564988888865,
+          "successful_qps": 3.3874250895259617,
+          "success_http_latency": {
+            "n": 693,
+            "p50_ms": 79.2474999998376,
+            "p95_ms": 215.2448600001662,
+            "p99_ms": 329.31191200077717,
+            "p50_ci95_ms": [
+              72.94162250168483,
+              85.7453999997233
+            ],
+            "p95_ci95_ms": [
+              188.46302100048885,
+              247.25722000002858
+            ],
+            "p99_ci95_ms": [
+              284.6707376999717,
+              427.96199999975215
+            ]
+          },
+          "raw_requests_sha256": "8831bfb5debaaa8cbef967694aabe6844dd8d787c5f596a87a241efc673b9925",
+          "resource_segments_sha256": "da8220dc52ca84de633eda536abb20d66d9b8d715239e19f43f12ed0c99ec996",
+          "peak_working_set_bytes": 3331444736,
+          "peak_commit_bytes": 3382153216
+        }
+      ],
+      "totals": {
+        "offered": 3300,
+        "successful": 2598,
+        "http429": 702,
+        "scenario_wall_seconds": 1760.5642830000015,
+        "scenario_process_cpu_seconds": 313.796875
+      },
+      "process_cold_start_ms": 13927.107599998635,
+      "first_search_http_ms": 179.10750000010012,
+      "startup_preflight_warmup_cpu_seconds": null,
+      "bundle_storage": {
+        "manifest_sha256": "9aa3c0bdf8fa7595882d2a8263b14686354c8f8eb86681116367f3cde290cd86",
+        "assets": [
+          {
+            "path": "lexical/data.csc.index.npy",
+            "bytes": 308986936,
+            "sha256": "cdce8c826d36bf4a8bf79dc9aaf4ffea6d48f9997a9392f7ea1631a99ade42b0"
+          },
+          {
+            "path": "lexical/indices.csc.index.npy",
+            "bytes": 308986936,
+            "sha256": "5f771a65d7f0ed93e236bf0950a0ce5a980b478b867e1451cab208adcf1d198f"
+          },
+          {
+            "path": "lexical/indptr.csc.index.npy",
+            "bytes": 3157608,
+            "sha256": "6609d004a927b57c1466161d382b5d7a4bcaa12a7c0af4830a768dbb092d1724"
+          },
+          {
+            "path": "lexical/manifest.json",
+            "bytes": 2322,
+            "sha256": "91f3eb6e42ff75ccb44c2850a8d4a2c473b0e33117e99b44b4404931e9d917d0"
+          },
+          {
+            "path": "lexical/params.index.json",
+            "bytes": 237,
+            "sha256": "45b8c01285e925c9d00f20a80c1af902ef514ebfb76271016586e7d385becc14"
+          },
+          {
+            "path": "lexical/product_ids.parquet",
+            "bytes": 5811788,
+            "sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc"
+          },
+          {
+            "path": "lexical/vocab.index.json",
+            "bytes": 7316907,
+            "sha256": "bc573508779c8a0ef4c9c26329e1efb6c4724587c865f629b201587602c6365e"
+          },
+          {
+            "path": "ltr/lexical-s1.json",
+            "bytes": 1608,
+            "sha256": "be7079e79f03d384da61acb380f0946ca28280f981126c5470886479ef359a2a"
+          },
+          {
+            "path": "ltr/lexical-s1.txt",
+            "bytes": 574418,
+            "sha256": "249627a5aee63fd883e15a3814d2daa8788e0d19765520bc36585445aca86c81"
+          },
+          {
+            "path": "products.parquet",
+            "bytes": 290518044,
+            "sha256": "523105ede93ba54bd6d7d050df2daf8f1fe0b09ea10cb846f73ed7dd282ad48b"
+          }
+        ],
+        "asset_bytes_total": 925356804,
+        "serialized_ann_index_bytes": null,
+        "ann_scope": "Serialized index bytes may include vectors and links; not resident graph-only overhead."
+      }
+    },
+    {
+      "report": "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\loadtest\\20261117T163737Z-348f71.json",
+      "report_sha256": "e88e43e2f4114a82187273468e2ccfeffc1345966dce56af20f4cbe357a0721d",
+      "job": "C:\\Users\\researcher\\esci-data\\artifacts\\loadtest\\20261117T163737Z-348f71",
+      "bundle_id": "8b8a2e35563449f890e547da",
+      "host": "DONG",
+      "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+      "measurement_identity": {
+        "bundle_id": "8b8a2e35563449f890e547da",
+        "requests": 1000,
+        "qps": [
+          1.0,
+          2.0,
+          5.0
+        ],
+        "closed_requests": 100,
+        "bootstrap": 1000,
+        "server_cpus": [
+          14,
+          15
+        ],
+        "client_cpus": [
+          0,
+          1
+        ],
+        "query_sha256": "b9d27b6cfeeb717314ad112933b249a6b49ab75b7905fffbb3e3796c1772da59",
+        "loadtest_source_sha256": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+        "serving_source_sha256": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750"
+      },
+      "scenarios": [
+        {
+          "scenario": "closed-c1",
+          "offered": 100,
+          "successful": 100,
+          "http429": 0,
+          "http429_fraction": 0.0,
+          "statuses": {
+            "200": 100
+          },
+          "wall_seconds": 24.114294300001347,
+          "process_cpu_seconds": 44.921875,
+          "cpu_ms_per_offered": 449.21875,
+          "cpu_ms_per_success": 449.21875,
+          "cpu_hours_per_million_offered": 124.78298611111111,
+          "cpu_hours_per_million_successful": 124.78298611111111,
+          "reserved_host_hours_per_million_offered": 66.98415083333707,
+          "reserved_host_hours_per_million_successful": 66.98415083333707,
+          "reserved_logical_cpu_hours_per_million_offered": 133.96830166667414,
+          "successful_qps": 4.146917954799714,
+          "success_http_latency": {
+            "n": 100,
+            "p50_ms": 250.47710000217194,
+            "p95_ms": 297.4616800001968,
+            "p99_ms": 349.8387409989664,
+            "p50_ci95_ms": [
+              230.86989999865182,
+              262.4657999986084
+            ],
+            "p95_ci95_ms": [
+              290.85350000241306,
+              349.8098999989452
+            ],
+            "p99_ci95_ms": [
+              296.51340899756184,
+              352.69400000106543
+            ]
+          },
+          "raw_requests_sha256": "ebe4987658b3423370c5aee72b37b22f7a062a1e82b6949b3b3bc4a5e41e7edd",
+          "resource_segments_sha256": "4a0000d36a932344c276afaeeb197e4e7fbe8028d77d2e199d39459df95b409a",
+          "peak_working_set_bytes": 5946155008,
+          "peak_commit_bytes": 6216196096
+        },
+        {
+          "scenario": "closed-c2",
+          "offered": 100,
+          "successful": 9,
+          "http429": 91,
+          "http429_fraction": 0.91,
+          "statuses": {
+            "200": 9,
+            "429": 91
+          },
+          "wall_seconds": 1.8839544000002206,
+          "process_cpu_seconds": 3.5,
+          "cpu_ms_per_offered": 35.0,
+          "cpu_ms_per_success": 388.8888888888889,
+          "cpu_hours_per_million_offered": 9.722222222222221,
+          "cpu_hours_per_million_successful": 108.02469135802468,
+          "reserved_host_hours_per_million_offered": 5.233206666667279,
+          "reserved_host_hours_per_million_successful": 58.146740740747546,
+          "reserved_logical_cpu_hours_per_million_offered": 10.466413333334557,
+          "successful_qps": 4.7771856898441625,
+          "success_http_latency": {
+            "n": 9,
+            "p50_ms": 209.5222999996622,
+            "p95_ms": 287.32595999899786,
+            "p99_ms": 297.6866320002591,
+            "p50_ci95_ms": [
+              166.93759999907343,
+              224.42469999805326
+            ],
+            "p95_ci95_ms": [
+              259.22320000245236,
+              300.27680000057444
+            ],
+            "p99_ci95_ms": [
+              259.22320000245236,
+              300.27680000057444
+            ]
+          },
+          "raw_requests_sha256": "e2903efca7b51eba44714ce58954cd21dd3d1488e3d136e50eadc0cdc742467e",
+          "resource_segments_sha256": "3ad86e43a6b706247e1bcf708a4470a927583af009cddf70bc0df68d1f8a64e0",
+          "peak_working_set_bytes": 5949284352,
+          "peak_commit_bytes": 6216196096
+        },
+        {
+          "scenario": "closed-c5",
+          "offered": 100,
+          "successful": 2,
+          "http429": 98,
+          "http429_fraction": 0.98,
+          "statuses": {
+            "200": 2,
+            "429": 98
+          },
+          "wall_seconds": 0.4184130999929039,
+          "process_cpu_seconds": 0.78125,
+          "cpu_ms_per_offered": 7.8125,
+          "cpu_ms_per_success": 390.625,
+          "cpu_hours_per_million_offered": 2.170138888888889,
+          "cpu_hours_per_million_successful": 108.50694444444444,
+          "reserved_host_hours_per_million_offered": 1.1622586110913997,
+          "reserved_host_hours_per_million_successful": 58.112930554569985,
+          "reserved_logical_cpu_hours_per_million_offered": 2.3245172221827994,
+          "successful_qps": 4.7799650633164195,
+          "success_http_latency": {
+            "n": 2,
+            "p50_ms": 215.85989999948652,
+            "p95_ms": 227.37521999697492,
+            "p99_ms": 228.39880399675167,
+            "p50_ci95_ms": [
+              203.06510000227718,
+              228.65469999669585
+            ],
+            "p95_ci95_ms": [
+              203.06510000227718,
+              228.65469999669585
+            ],
+            "p99_ci95_ms": [
+              203.06510000227718,
+              228.65469999669585
+            ]
+          },
+          "raw_requests_sha256": "a0b492b616116db7d80482055d8add03b4a3ee42c9b56594c720c543ec930ae5",
+          "resource_segments_sha256": "d1b3b26b98d8c15f54c783033816b662f9019a91d0fc7cc863761ac59ea2db81",
+          "peak_working_set_bytes": 5949284352,
+          "peak_commit_bytes": 6216196096
+        },
+        {
+          "scenario": "poisson-1qps",
+          "offered": 1000,
+          "successful": 837,
+          "http429": 163,
+          "http429_fraction": 0.163,
+          "statuses": {
+            "200": 837,
+            "429": 163
+          },
+          "wall_seconds": 1037.0717112999992,
+          "process_cpu_seconds": 349.34375,
+          "cpu_ms_per_offered": 349.34375,
+          "cpu_ms_per_success": 417.3760454002389,
+          "cpu_hours_per_million_offered": 97.03993055555556,
+          "cpu_hours_per_million_successful": 115.93779038895528,
+          "reserved_host_hours_per_million_offered": 288.0754753611109,
+          "reserved_host_hours_per_million_successful": 344.17619517456495,
+          "reserved_logical_cpu_hours_per_million_offered": 576.1509507222218,
+          "successful_qps": 0.8070801574085908,
+          "success_http_latency": {
+            "n": 837,
+            "p50_ms": 209.3100999991293,
+            "p95_ms": 302.76810000068497,
+            "p99_ms": 345.5576879985165,
+            "p50_ci95_ms": [
+              199.63942999856954,
+              224.4605000014417
+            ],
+            "p95_ci95_ms": [
+              292.23889000088076,
+              312.32934999978136
+            ],
+            "p99_ci95_ms": [
+              331.73628800403094,
+              366.1486984002691
+            ]
+          },
+          "raw_requests_sha256": "58d05f7238f5848998084bc66fb6b84156022fe0cba8b8ab572d64885b3a0964",
+          "resource_segments_sha256": "aa84392c7bab7e6fd58fb706f1fb73ae9d50ed3dfb458c8ffccbabe02036c1db",
+          "peak_working_set_bytes": 6210568192,
+          "peak_commit_bytes": 6221524992
+        },
+        {
+          "scenario": "poisson-2qps",
+          "offered": 1000,
+          "successful": 685,
+          "http429": 315,
+          "http429_fraction": 0.315,
+          "statuses": {
+            "200": 685,
+            "429": 315
+          },
+          "wall_seconds": 500.4781447999994,
+          "process_cpu_seconds": 316.21875,
+          "cpu_ms_per_offered": 316.21875,
+          "cpu_ms_per_success": 461.63321167883214,
+          "cpu_hours_per_million_offered": 87.83854166666667,
+          "cpu_hours_per_million_successful": 128.2314476885645,
+          "reserved_host_hours_per_million_offered": 139.02170688888873,
+          "reserved_host_hours_per_million_successful": 202.95139691808575,
+          "reserved_logical_cpu_hours_per_million_offered": 278.04341377777746,
+          "successful_qps": 1.3686911349020825,
+          "success_http_latency": {
+            "n": 685,
+            "p50_ms": 240.45180000393884,
+            "p95_ms": 315.64691999956267,
+            "p99_ms": 365.33765600179316,
+            "p50_ci95_ms": [
+              235.88229999586474,
+              245.17870000272524
+            ],
+            "p95_ci95_ms": [
+              304.8210465043303,
+              330.3671200046665
+            ],
+            "p99_ci95_ms": [
+              351.8394879973493,
+              377.1781999967061
+            ]
+          },
+          "raw_requests_sha256": "e573dcec26706a6ab6d42aec4a81d6c20ec75252348500df236a57dbb5121760",
+          "resource_segments_sha256": "8ccf39f1d64a8501bf1a7498bcb4bd6cef7e1a51c3eb32720c505adddae4b07d",
+          "peak_working_set_bytes": 6279876608,
+          "peak_commit_bytes": 6299967488
+        },
+        {
+          "scenario": "poisson-5qps",
+          "offered": 1000,
+          "successful": 502,
+          "http429": 498,
+          "http429_fraction": 0.498,
+          "statuses": {
+            "200": 502,
+            "429": 498
+          },
+          "wall_seconds": 204.49345060000633,
+          "process_cpu_seconds": 198.21875,
+          "cpu_ms_per_offered": 198.21875,
+          "cpu_ms_per_success": 394.85806772908364,
+          "cpu_hours_per_million_offered": 55.06076388888889,
+          "cpu_hours_per_million_successful": 109.68279659141213,
+          "reserved_host_hours_per_million_offered": 56.80373627777953,
+          "reserved_host_hours_per_million_successful": 113.15485314298711,
+          "reserved_logical_cpu_hours_per_million_offered": 113.60747255555906,
+          "successful_qps": 2.454846346066716,
+          "success_http_latency": {
+            "n": 502,
+            "p50_ms": 196.24120000298717,
+            "p95_ms": 292.0453750026354,
+            "p99_ms": 347.8581070045039,
+            "p50_ci95_ms": [
+              190.40184749892433,
+              202.53716874503877
+            ],
+            "p95_ci95_ms": [
+              283.49770000204444,
+              305.66410000028554
+            ],
+            "p99_ci95_ms": [
+              326.8075483465965,
+              363.66760000237264
+            ]
+          },
+          "raw_requests_sha256": "29f15a8a961badc3719a6062f0457bb5e77fd6733b0e0a5e84c88593752bfdc7",
+          "resource_segments_sha256": "39e885fc352ec6241da709e2ced89785569b96fe62ac2d956d1ba70b14178544",
+          "peak_working_set_bytes": 6292013056,
+          "peak_commit_bytes": 6322425856
+        }
+      ],
+      "totals": {
+        "offered": 3300,
+        "successful": 2135,
+        "http429": 1165,
+        "scenario_wall_seconds": 1768.4599684999994,
+        "scenario_process_cpu_seconds": 912.984375
+      },
+      "process_cold_start_ms": 10015.56459999847,
+      "first_search_http_ms": 267.8528999967966,
+      "startup_preflight_warmup_cpu_seconds": null,
+      "bundle_storage": {
+        "manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+        "assets": [
+          {
+            "path": "clusters.parquet",
+            "bytes": 11687108,
+            "sha256": "e8338232fbac9caf8e5ca6b635d705f86cfa98a54e6b1459324245f0005ba83b"
+          },
+          {
+            "path": "dense/encoder-source.json",
+            "bytes": 2069,
+            "sha256": "c585406814cd34d80022aeb2f97790b6cd6cdb96545e70a6fdf10eea5625c1d1"
+          },
+          {
+            "path": "dense/index.faiss",
+            "bytes": 2198444042,
+            "sha256": "0b9d4f85ad16f9758ad4d7136552e7f2e725b1fd0d1ece30007a037df7705b25"
+          },
+          {
+            "path": "dense/manifest.json",
+            "bytes": 4611,
+            "sha256": "fe0820d84c6d80d77bed17c19ba63da902cf8d6740be6d9e50dc9d87309ca5ee"
+          },
+          {
+            "path": "dense/product_ids.parquet",
+            "bytes": 5811788,
+            "sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc"
+          },
+          {
+            "path": "fusion-selection.json",
+            "bytes": 20189,
+            "sha256": "fe60e4460893570a9082c365e0078ea5a9f85f2d7eb86b74d2ac9b19ed193550"
+          },
+          {
+            "path": "lexical/data.csc.index.npy",
+            "bytes": 308986936,
+            "sha256": "cdce8c826d36bf4a8bf79dc9aaf4ffea6d48f9997a9392f7ea1631a99ade42b0"
+          },
+          {
+            "path": "lexical/indices.csc.index.npy",
+            "bytes": 308986936,
+            "sha256": "5f771a65d7f0ed93e236bf0950a0ce5a980b478b867e1451cab208adcf1d198f"
+          },
+          {
+            "path": "lexical/indptr.csc.index.npy",
+            "bytes": 3157608,
+            "sha256": "6609d004a927b57c1466161d382b5d7a4bcaa12a7c0af4830a768dbb092d1724"
+          },
+          {
+            "path": "lexical/manifest.json",
+            "bytes": 2322,
+            "sha256": "91f3eb6e42ff75ccb44c2850a8d4a2c473b0e33117e99b44b4404931e9d917d0"
+          },
+          {
+            "path": "lexical/params.index.json",
+            "bytes": 237,
+            "sha256": "45b8c01285e925c9d00f20a80c1af902ef514ebfb76271016586e7d385becc14"
+          },
+          {
+            "path": "lexical/product_ids.parquet",
+            "bytes": 5811788,
+            "sha256": "d96443a9125428f42ef43c5766b0db48fa67ad60202c322fe0ef6bbe77e14acc"
+          },
+          {
+            "path": "lexical/vocab.index.json",
+            "bytes": 7316907,
+            "sha256": "bc573508779c8a0ef4c9c26329e1efb6c4724587c865f629b201587602c6365e"
+          },
+          {
+            "path": "ltr/lexical-s3.json",
+            "bytes": 145494,
+            "sha256": "50eb5413af8e7f747c2f903d84dc26f4b538ef196779cfb8f5e0095dca61e853"
+          },
+          {
+            "path": "ltr/lexical-s3.txt",
+            "bytes": 316246,
+            "sha256": "2ae9bfdaa4cb82800583b1ddb5821d83444b588bb7c68d31555de3b7ea008696"
+          },
+          {
+            "path": "products.parquet",
+            "bytes": 290518044,
+            "sha256": "523105ede93ba54bd6d7d050df2daf8f1fe0b09ea10cb846f73ed7dd282ad48b"
+          },
+          {
+            "path": "query_encoder/manifest.json",
+            "bytes": 4000,
+            "sha256": "d17d2f68eb126f619cd88ad0d42aea39990e4e8d95e8dbe440fd5a3cc68be007"
+          },
+          {
+            "path": "query_encoder/query.onnx",
+            "bytes": 133051980,
+            "sha256": "f1e12bc0bee7ca7b74fe8c649ce5910adbd64dfad806421e8c9f4d32539cd7b0"
+          },
+          {
+            "path": "query_encoder/source-manifest.json",
+            "bytes": 1743,
+            "sha256": "ae8e8da9d47d41207dc706ebf3772550e4d3e58eed2756749e59c2c3c1d0a5e1"
+          },
+          {
+            "path": "query_encoder/tokenizer.json",
+            "bytes": 711781,
+            "sha256": "de2a1b8d1aee816739bc3ca0125a473a080bf05311c640f63bc22099527b1c6b"
+          },
+          {
+            "path": "scorer/manifest.json",
+            "bytes": 3003,
+            "sha256": "7b47b796c60af9e0eb183aaa86ad2564ce68386c41aa88e7a3ce7b841c0e856f"
+          },
+          {
+            "path": "scorer/model.fp32.onnx",
+            "bytes": 90950900,
+            "sha256": "f4e435f980cf47f1d458210ffd0d4c0ed6dd8eca64a8aea8faaf346011b168fe"
+          },
+          {
+            "path": "scorer/model.int8.onnx",
+            "bytes": 58844783,
+            "sha256": "74f6bae833a9ba420307d90743cd15b6618c1a98e74e3c25a45e524b56f67143"
+          },
+          {
+            "path": "scorer/tokenizer.json",
+            "bytes": 711648,
+            "sha256": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff"
+          },
+          {
+            "path": "scorer/tokenizer_config.json",
+            "bytes": 656,
+            "sha256": "204a48c9cb409aaa88065c1509a2c306b49b8f7eb0d22278f7a5911ebefc0ded"
+          }
+        ],
+        "asset_bytes_total": 3425492819,
+        "serialized_ann_index_bytes": 2198444042,
+        "ann_scope": "Serialized index bytes may include vectors and links; not resident graph-only overhead."
+      }
+    }
+  ],
+  "gpu_ledger": {
+    "source": "C:\\Users\\researcher\\Downloads\\dong's projects\\GPU_LEDGER.md",
+    "sha256": "58f16a88777b85ec693444a878fb6da9cec64247779f4cc6d19c6b916f034b1f",
+    "closed_esci_rows": [
+      {
+        "start_text": "2026-10-28 13:00",
+        "end_text": "2026-10-28 14:17",
+        "session": "esci-search (Search session, Windows)",
+        "job": "GPU block 0: L2 zero-shot bi-encoder scoring + 6 MiniLM-L12 fine-tunes (L4); hold released late (17:24) after a usage-limit stop",
+        "reported_wall_hours": 1.28
+      },
+      {
+        "start_text": "2026-10-30 20:49",
+        "end_text": "2026-10-30 20:53",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L6 teacher train full",
+        "reported_wall_hours": 0.06
+      },
+      {
+        "start_text": "2026-10-30 20:57",
+        "end_text": "2026-10-30 21:04",
+        "session": "esci-search (Search session, Windows)",
+        "job": "dense BGE embedding",
+        "reported_wall_hours": 0.12
+      },
+      {
+        "start_text": "2026-10-30 21:05",
+        "end_text": "2026-10-30 21:07",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L3 crossencoders minilm-l12 [dev,test]",
+        "reported_wall_hours": 0.03
+      },
+      {
+        "start_text": "2026-10-30 21:08",
+        "end_text": "2026-10-30 21:29",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L6 teacher train full",
+        "reported_wall_hours": 0.36
+      },
+      {
+        "start_text": "2026-10-30 21:30",
+        "end_text": "2026-10-30 21:31",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L6 dev FP32 versus TF32 numerical/throughput probe",
+        "reported_wall_hours": 0.02
+      },
+      {
+        "start_text": "2026-10-30 21:32",
+        "end_text": "2026-10-30 21:40",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L3 crossencoders bge-m3 [dev,test]",
+        "reported_wall_hours": 0.13
+      },
+      {
+        "start_text": "2026-10-30 21:43",
+        "end_text": "2026-10-30 21:54",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L6 teacher train f0",
+        "reported_wall_hours": 0.19
+      },
+      {
+        "start_text": "2026-10-30 21:55",
+        "end_text": "2026-10-30 22:06",
+        "session": "esci-search (Search session, Windows)",
+        "job": "L6 teacher train f1",
+        "reported_wall_hours": 0.18
+      },
+      {
+        "start_text": "2026-10-30 23:01",
+        "end_text": "2026-10-30 23:37",
+        "session": "esci-search (Search session, Windows)",
+        "job": "full/fold teacher score reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.6
+      },
+      {
+        "start_text": "2026-10-31 00:25",
+        "end_text": "2026-10-31 06:25",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 6.0
+      },
+      {
+        "start_text": "2026-10-31 07:06",
+        "end_text": "2026-10-31 09:06",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 2.0
+      },
+      {
+        "start_text": "2026-10-31 11:50",
+        "end_text": "2026-10-31 18:20",
+        "session": "esci-search (Codex, Windows)",
+        "job": "interrupted research reservation; host reboot observed 2026-10-31 17:15:49 EDT; no owned worker at release; 6.4918 hours is reserved wall time including stale hold, actual active GPU time unknown; original checkpoints/logs retained",
+        "reported_wall_hours": 6.4918
+      },
+      {
+        "start_text": "2026-10-31 18:45",
+        "end_text": "2026-10-31 19:29",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.74
+      },
+      {
+        "start_text": "2026-10-31 21:54",
+        "end_text": "2026-10-31 21:59",
+        "session": "esci-search (Search session, Windows)",
+        "job": "one fixed in-batch-s1 retriever attempt; native10 host observation reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.09
+      },
+      {
+        "start_text": "2026-11-01 15:01",
+        "end_text": "2026-11-01 15:06",
+        "session": "esci-search (Search session, Windows)",
+        "job": "one original in-batch-s2 capacity assessment; native6 SOLO reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.08
+      },
+      {
+        "start_text": "2026-11-01 15:09",
+        "end_text": "2026-11-01 16:36",
+        "session": "esci-search (Search session, Windows)",
+        "job": "original19 retriever subset; native6 SOLO reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 1.45
+      },
+      {
+        "start_text": "2026-11-01 16:47",
+        "end_text": "2026-11-01 17:16",
+        "session": "esci-search (Search session, Windows)",
+        "job": "original19 retriever subset; native6 SOLO reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.47
+      },
+      {
+        "start_text": "2026-11-16 21:07",
+        "end_text": "2026-11-16 21:15",
+        "session": "esci-search (Search session, Windows)",
+        "job": "one original first-TBCB field attempt; separate native16 resource observation reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.13
+      },
+      {
+        "start_text": "2026-11-16 21:26",
+        "end_text": "2026-11-16 21:34",
+        "session": "esci-search (Search session, Windows)",
+        "job": "one original TBCB S1 step-5000 resume; native17 resource observation reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.13
+      },
+      {
+        "start_text": "2026-11-16 22:18",
+        "end_text": "2026-11-16 22:48",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.5
+      },
+      {
+        "start_text": "2026-11-17 02:57",
+        "end_text": "2026-11-17 03:02",
+        "session": "esci-search (Search session, Windows)",
+        "job": "one original TBCB S2 step-10200 resume; native18 observation reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.08
+      },
+      {
+        "start_text": "2026-11-17 03:18",
+        "end_text": "2026-11-17 03:18",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.01
+      },
+      {
+        "start_text": "2026-11-17 03:23",
+        "end_text": "2026-11-17 03:23",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.01
+      },
+      {
+        "start_text": "2026-11-17 03:29",
+        "end_text": "2026-11-17 03:35",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.1
+      },
+      {
+        "start_text": "2026-11-17 03:37",
+        "end_text": "2026-11-17 03:49",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.19
+      },
+      {
+        "start_text": "2026-11-17 03:51",
+        "end_text": "2026-11-17 04:00",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.15
+      },
+      {
+        "start_text": "2026-11-17 04:02",
+        "end_text": "2026-11-17 04:05",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.05
+      },
+      {
+        "start_text": "2026-11-17 04:56",
+        "end_text": "2026-11-17 05:05",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.15
+      },
+      {
+        "start_text": "2026-11-17 05:16",
+        "end_text": "2026-11-17 05:31",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.25
+      },
+      {
+        "start_text": "2026-11-17 05:33",
+        "end_text": "2026-11-17 05:36",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.05
+      },
+      {
+        "start_text": "2026-11-17 05:37",
+        "end_text": "2026-11-17 06:07",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.5
+      },
+      {
+        "start_text": "2026-11-17 06:08",
+        "end_text": "2026-11-17 06:16",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.13
+      },
+      {
+        "start_text": "2026-11-17 06:21",
+        "end_text": "2026-11-17 06:36",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.25
+      },
+      {
+        "start_text": "2026-11-17 06:38",
+        "end_text": "2026-11-17 07:27",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.81
+      },
+      {
+        "start_text": "2026-11-17 07:27",
+        "end_text": "2026-11-17 07:30",
+        "session": "esci-search (Search session, Windows)",
+        "job": "fixed student/retriever research campaign; serial bounded workers reservation (cooperative-budget wall time)",
+        "reported_wall_hours": 0.04
+      }
+    ],
+    "closed_esci_reported_wall_hours": 23.8218,
+    "overlap_check": "Closed intervals are non-overlapping at native ledger timestamp precision; one-or-zero rows require no pairwise check.",
+    "current_holder_snapshot": "nobody",
+    "scope": "Closed ESCI job/block wall-time reports only; no active/queued/foreign/stale occupancy inferred. Rounded ledger intervals are not GPU utilization-hours or energy."
+  },
+  "completed_l4_training_components": [
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s1\\train_summary.json",
+      "source_sha256": "3ef9e9fe53273e936c4280b90bf016b9123ba4d8a48a3fcac3c43a4ccd5c19c1",
+      "system": "L4-readme-s1",
+      "variant": "carve",
+      "seed": 1,
+      "wall_seconds": 302.7,
+      "loop_seconds": 266.7,
+      "gpu_lock_wait_seconds": 0.1,
+      "peak_gpu_mem_mib_last_session": 2377,
+      "finished_utc": "2026-10-28T23:11:47Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s1-holdout400\\train_summary.json",
+      "source_sha256": "9f18e9cea15bfcb553cbad801b40982eadac66c2bc867f4d71ea016073ee8d12",
+      "system": "L4-readme-s1",
+      "variant": "carve",
+      "seed": 1,
+      "wall_seconds": 606.5,
+      "loop_seconds": 344.9,
+      "gpu_lock_wait_seconds": null,
+      "peak_gpu_mem_mib_last_session": 2375,
+      "finished_utc": "2026-10-28T17:32:05Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s2\\train_summary.json",
+      "source_sha256": "bfe622d0a02074b8b56f41b512dec03902a64d9ad6acbf2b64b4d77a23df1b3e",
+      "system": "L4-readme-s2",
+      "variant": "carve",
+      "seed": 2,
+      "wall_seconds": 415.9,
+      "loop_seconds": 389.3,
+      "gpu_lock_wait_seconds": 0.1,
+      "peak_gpu_mem_mib_last_session": 2377,
+      "finished_utc": "2026-10-28T23:19:58Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s2-holdout400\\train_summary.json",
+      "source_sha256": "37c29d1847602e733f49b423658f5a982afb8c9b9deab076bb6de7144a25242a",
+      "system": "L4-readme-s2",
+      "variant": "carve",
+      "seed": 2,
+      "wall_seconds": 377.2,
+      "loop_seconds": 362.8,
+      "gpu_lock_wait_seconds": 0.1,
+      "peak_gpu_mem_mib_last_session": 2377,
+      "finished_utc": "2026-10-28T17:41:29Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s3\\train_summary.json",
+      "source_sha256": "33791dc5a1c0d7462d63c4be4e844ee94d15de3f1d46caf77fbd4a2ce70d9642",
+      "system": "L4-readme-s3",
+      "variant": "carve",
+      "seed": 3,
+      "wall_seconds": 452.7,
+      "loop_seconds": 427.7,
+      "gpu_lock_wait_seconds": 19.5,
+      "peak_gpu_mem_mib_last_session": 2364,
+      "finished_utc": "2026-10-28T23:29:17Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\carve-s3-holdout400\\train_summary.json",
+      "source_sha256": "ddadd007df610735a6ef436a2e802a6e7b92351a1fd6cefcc72464db573bee9c",
+      "system": "L4-readme-s3",
+      "variant": "carve",
+      "seed": 3,
+      "wall_seconds": 296.4,
+      "loop_seconds": 273.5,
+      "gpu_lock_wait_seconds": 0.2,
+      "peak_gpu_mem_mib_last_session": 2377,
+      "finished_utc": "2026-10-28T17:47:49Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\full-s1\\train_summary.json",
+      "source_sha256": "0bfc64a69095f306b34a548bab328029ec08fbebb5c622ebdfce1d1a616d2d71",
+      "system": "L4-readme-full-s1",
+      "variant": "full",
+      "seed": 1,
+      "wall_seconds": 356.3,
+      "loop_seconds": 343.0,
+      "gpu_lock_wait_seconds": 0.1,
+      "peak_gpu_mem_mib_last_session": 2372,
+      "finished_utc": "2026-10-28T17:55:19Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\full-s2\\train_summary.json",
+      "source_sha256": "9fd8f14a0bebbd6fabaad54b2c58b7dacddd41aa40fad2684962aed64177e252",
+      "system": "L4-readme-full-s2",
+      "variant": "full",
+      "seed": 2,
+      "wall_seconds": 403.0,
+      "loop_seconds": 387.5,
+      "gpu_lock_wait_seconds": 0.1,
+      "peak_gpu_mem_mib_last_session": 2373,
+      "finished_utc": "2026-10-28T18:03:05Z"
+    },
+    {
+      "source": "C:\\Users\\researcher\\esci-data\\models\\L4\\full-s3\\train_summary.json",
+      "source_sha256": "b6756cf25f43aa425ebcb3a0db340e93a28e13ee20df63b9d754a24b9eba006f",
+      "system": "L4-readme-full-s3",
+      "variant": "full",
+      "seed": 3,
+      "wall_seconds": 377.9,
+      "loop_seconds": 358.7,
+      "gpu_lock_wait_seconds": 60.5,
+      "peak_gpu_mem_mib_last_session": 2378,
+      "finished_utc": "2026-10-28T18:12:31Z"
+    }
+  ],
+  "completed_l4_train_wall_seconds_sum": 3588.6,
+  "component_overlap_warning": "Training-summary operation wall times overlap ledger blocks; never add these totals together. Concurrent campaign wall times also are not disjoint host occupancy.",
+  "financial": {
+    "measured_local_dollar_cost": null,
+    "cloud_bill_usd": null,
+    "electricity_kwh": null,
+    "electricity_tariff_usd_per_kwh": null,
+    "hardware_amortization_usd": null,
+    "paid_cloud_used_by_these_benchmarks": false,
+    "explanation": "Prices and energy are unmeasured; existing local hardware is not financially free."
+  },
+  "pricing_formulas": {
+    "host_usd_per_million_successes": "H_usd_per_host_hour * reserved_host_hours_per_million_successful",
+    "gpu_usd": "G_usd_per_exclusive_GPU_hour * independently measured exclusive_GPU_wall_hours",
+    "scope": "H and G are unset. Benchmark an actual priced cloud host before transferring throughput, rejection rate, cost or SLA."
+  },
+  "limitations": [
+    "CPU deltas cover measured scenarios, excluding startup/preflight/warmup/client/evaluation and unlogged project work.",
+    "Stage timings are wall time, not attributed per-stage CPU usage.",
+    "Success-conditioned latency is reported beside rejection rates; accepted query mix can change with load.",
+    "Two sibling logical SMT threads are one physical core; affinity is eligibility, not exclusive core ownership.",
+    "Memory is process working set/commit, not exclusive physical RAM or cloud billing RAM."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "affinity": [
+    4,
+    5
+  ],
+  "base_query_parity": {
+    "package_identity": "558ef82c2982b028ed5e2a9145832d95d73373ec4b643e94251ee486cd7db118",
+    "peak_rss_kib": 640968,
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "queries": 64,
+    "seconds": 3.073908954000217,
+    "versus_windows_ort": {
+      "atol": 1e-05,
+      "claim": "numerical agreement at fixed tolerance, not bitwise identity or relevance equivalence",
+      "dimension": 384,
+      "max_absolute_error": 0.0,
+      "minimum_cosine": 0.9999999020624266,
+      "passed": true,
+      "rtol": 1e-05,
+      "vectors": 64
+    },
+    "versus_windows_st": {
+      "atol": 1e-05,
+      "claim": "numerical agreement at fixed tolerance, not bitwise identity or relevance equivalence",
+      "dimension": 384,
+      "max_absolute_error": 1.7881393432617188e-07,
+      "minimum_cosine": 0.9999999201561431,
+      "passed": true,
+      "rtol": 1e-05,
+      "vectors": 64
+    }
+  },
+  "cpu_max": "max 100000",
+  "cpu_model": "AMD Ryzen 7 9800X3D 8-Core Processor",
+  "evidence_sha256": {
+    "check-imports.py.txt": "9030af3190c339afeb01738321c55611bd707b1d23f8209d3a0d882743f7691d",
+    "check-query-parity.py.txt": "5806861558f7c3038fb738b22163a4fd1aaf9295671b844305e15fbf477a47e8",
+    "install-reviewed.py.txt": "c7f8f17c8a76344699b12f1081269d58ef472581566019b0399ae30555a8617b",
+    "install.json": "941cf042119a49e60d5c61a15b576f2a2ce7c8e341fbd5428e6b6636c24d2acf",
+    "linux-imports-private-net.json": "bf61e59922467ec65ef58f0dc628569cc631a4fb7e69836333a0f283484398a5",
+    "linux-query-parity.json": "b972e1e09a6f3f5b35d4a1a26698d36383244e9b5455bedcd715de76e120b6c6",
+    "linux-query-parity.vectors.npz": "515b4fece84ce7fb4c43d3383145064abd18dc9bba679a4503a56d33f8f00931",
+    "pip-freeze.txt": "d7d9bfd7e62d971445a87e96497b5122b3bc3cd27107fe1738ad937282b970df"
+  },
+  "format": "esci-linux-cpu-runtime-validation-v1",
+  "hf_offline": true,
+  "hf_xet_available": false,
+  "import_peak_rss_kib": 186772,
+  "install_seconds": 30.69897230999959,
+  "kernel": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "libc": [
+    "glibc",
+    "2.39"
+  ],
+  "network_interfaces": [
+    "lo"
+  ],
+  "network_socket_attempts": [],
+  "not_executed": [
+    "Docker image build or pull",
+    "container startup",
+    "full or learned bundle load",
+    "HTTP serving",
+    "load test",
+    "public deployment",
+    "cloud billing or SLA"
+  ],
+  "otel_provider_types": {
+    "meter": "NoOpMeterProvider",
+    "tracer": "NoOpTracerProvider"
+  },
+  "pip_check_passed": true,
+  "rlimit_as_bytes": 4294967296,
+  "runtime_packages": 40,
+  "scope": "existing WSL Ubuntu isolated venv with rootless private network namespace, two logical CPU affinity and thread limits; no cgroup quota enforcement",
+  "status": "isolated_linux_imports_and_base_query_vector_parity_passed",
+  "threads": 2,
+  "training_packages_absent": true,
+  "utc": "2026-10-31T06:18:06.278414+00:00"
+}

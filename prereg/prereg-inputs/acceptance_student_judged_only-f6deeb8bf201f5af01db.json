@@ -1,0 +1,89 @@
+{
+  "status": "verified",
+  "finished_utc": "2026-11-17T04:39:42.413516+00:00",
+  "wall_seconds": 1.258269799998743,
+  "argv": [
+    "ablations",
+    "--name",
+    "student-judged-only",
+    "--a",
+    "L7-distilled-s{seed}-original-judged-cuda-fp32",
+    "--b",
+    "L7-distilled-s{seed}-original-hybrid-aug-cuda-fp32",
+    "--metric",
+    "ndcg",
+    "--B",
+    "10000",
+    "--recipes-tried",
+    "2"
+  ],
+  "head": "f5b70329dce8d1d05256e977194f08d2756a895e",
+  "cap": {
+    "bytes": 2147483648,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpus": [
+    6,
+    7
+  ],
+  "threads": 2,
+  "admission": {
+    "physical": 20863111168,
+    "commit": 22859603968
+  },
+  "memory": {
+    "working_set_bytes": 239579136,
+    "peak_working_set_bytes": 250908672,
+    "private_commit_bytes": 305598464,
+    "peak_commit_bytes": 317214720
+  },
+  "test_judgments_read": false,
+  "source": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+  "inputs": {
+    "L7-distilled-s1-original-judged-cuda-fp32": {
+      "parquet": "57eb906c3090c62d1e3c18652a3bbb29ffe45923b2e055f441a199fb30a9a151",
+      "sidecar": "2ccc6a2f4c517554ef962a731517590777510ce6ad98fbc8cff4ba5ef3829351"
+    },
+    "L7-distilled-s1-original-hybrid-aug-cuda-fp32": {
+      "parquet": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+      "sidecar": "1da21c0d8bfeb9f9e70569a715e03f5ee609e63fa48ffa339badcfb9fa44123e"
+    },
+    "L7-distilled-s2-original-judged-cuda-fp32": {
+      "parquet": "8dae1aab069f69ad46e7354428714558f550b9e7da65337ce570685ca4462dd5",
+      "sidecar": "a4e387708dbdb3fdf64d0deb4483feb5fddd822bb377e9f7d2026055bd202ba5"
+    },
+    "L7-distilled-s2-original-hybrid-aug-cuda-fp32": {
+      "parquet": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+      "sidecar": "58befe67213af32498027d8918f8afb72426308664fb3ffc7225190c7400f2da"
+    },
+    "L7-distilled-s3-original-judged-cuda-fp32": {
+      "parquet": "26a657a4fc338164d3cb87919c0c818ae13a215a1cbc706548c1e06677f719de",
+      "sidecar": "d6f73f924789cdea529196ec1921355354f102ced901b29ba2999960db52a10b"
+    },
+    "L7-distilled-s3-original-hybrid-aug-cuda-fp32": {
+      "parquet": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+      "sidecar": "4c8b6389602f2acfbedf569766a6225c23751fb7bdd899a9bf7f56a4c4ed4bf1"
+    }
+  },
+  "prepared_dev_source_sha256": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+  "outputs": {
+    "results\\ablations\\student-judged-only.json": "85e32960d08d77f33bdd147bccc3ff74cc4d5ac2a738fa40fb351a61f341e762",
+    "results\\ablations\\student-judged-only.md": "6694b3df23b41b04d056bf4a397bb1ae687d7c67cfcbfe8948c72ed838bbbd7d"
+  },
+  "seed_summary": {
+    "values": {
+      "1": -0.0011891591807570293,
+      "2": 0.0009370562479010439,
+      "3": -0.0011549417714143387
+    },
+    "k": 3,
+    "mean": -0.00046901490142344134,
+    "sd": 0.0012178135183588414,
+    "se": 0.0007031049626472424,
+    "min": -0.0011891591807570293,
+    "max": 0.0009370562479010439,
+    "sign_consistent": false,
+    "claim": false
+  }
+}

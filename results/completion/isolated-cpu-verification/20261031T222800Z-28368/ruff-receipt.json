@@ -1,0 +1,36 @@
+{
+  "format": "esci-post-restart-ruff-verification-v1",
+  "generated_utc": "2026-10-31T22:28:42.342334+00:00",
+  "argv": [
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "src",
+    "scripts",
+    "tests"
+  ],
+  "exit_code": 0,
+  "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+  "source_bytes_unchanged": true,
+  "source_set_sha256": "9138ed8e24754d8598c0ea5822e1c2bbb627ea8968f8ef0ef334780e5e0b7542",
+  "resource_limits": {
+    "bytes": 1073741824,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "cpu_affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "cuda_visible_devices": "",
+  "numeric_threads": 2,
+  "memory": {
+    "working_set_bytes": 27131904,
+    "peak_working_set_bytes": 27131904,
+    "private_commit_bytes": 17518592,
+    "peak_commit_bytes": 17518592
+  }
+}

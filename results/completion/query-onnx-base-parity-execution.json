@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-10-31T06:05:52.637253+00:00",
+  "scope": "actual64uniformdevqueries, CPUvectorparity/no relevance labels",
+  "cap": {
+    "bytes": 4294967296,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "query-onnx",
+    "parity",
+    "--source",
+    "C:/Users/researcher/esci-data/models/query-encoder/bge-small-v1.5-local-fp32",
+    "--package",
+    "C:/Users/researcher/esci-data/models/query-encoder/bge-small-v1.5-onnx-fp32-v1",
+    "--out",
+    "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/query_onnx_base_parity.json",
+    "--queries",
+    "64",
+    "--threads",
+    "2"
+  ],
+  "exitcode": 0,
+  "wall_seconds": 11.658068799995817,
+  "memory": {
+    "working_set_bytes": 1004064768,
+    "peak_working_set_bytes": 1833930752,
+    "private_commit_bytes": 1510838272,
+    "peak_commit_bytes": 2352107520
+  },
+  "ended_utc": "2026-10-31T06:06:04.297645+00:00"
+}

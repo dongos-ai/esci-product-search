@@ -1,0 +1,10 @@
+{
+  "format": "esci-final-selected-linux-smoke-request-v1",
+  "bundle_id": "8b8a2e35563449f890e547da",
+  "bundle_path": "C:/Users/researcher/esci-data/bundles/8b8a2e35563449f890e547da",
+  "bundle_manifest_sha256": "d7500a815cc99a08514bb8bb1fc308c39fa940fdf9f0147b2f03be6bf8368e49",
+  "source_root": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search",
+  "source_closure_path": "C:/Users/researcher/Downloads/dong's projects/dongs-projects/esci-search/results/completion/recovery-20261031/final-deployment-v2-8b8a2e35563449f890e547da/linux-source-closure.json",
+  "source_closure_sha256": "ed7d4b12539a3ce39bb092f80141f22f85611c64d56a3e45461ee09abaa84fa7",
+  "selection_scope": "root-approved-final-selected"
+}

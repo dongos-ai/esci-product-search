@@ -1,0 +1,75 @@
+{
+  "format": "esci-selected-v1-serving-resource7-result-v2",
+  "status": "complete",
+  "exit_code": 0,
+  "pid": 30544,
+  "started_utc": "2026-11-01T22:57:29.726888+00:00",
+  "core_calls": 1,
+  "request_sha256": "562e618956c47472077d40e0ca7bce8f60b323147f1b181c8c66d698db5e9f10",
+  "helper_sha256": "fc96c6ca9535d8a5c682f2872fa861c4004a11a115683431b95587ba8b59ab82",
+  "split": "dev",
+  "system": "B-final-v1-0c0a26f9a7e8c7c3d928061f",
+  "argv": [
+    "esci_search.cli",
+    "serving-run",
+    "--bundle",
+    "C:\\Users\\researcher\\esci-data\\bundles\\0c0a26f9a7e8c7c3d928061f",
+    "--split",
+    "dev",
+    "--system",
+    "B-final-v1-0c0a26f9a7e8c7c3d928061f",
+    "--max-minutes",
+    "8"
+  ],
+  "scope": "One label-free selected-v1 engine run; resource7 capacity assessment only",
+  "parent_authority": "Interpreter/arguments/request/fresh-dir/final-receipt publication",
+  "stage": "publication",
+  "native_limit": {
+    "bytes": 7516192768,
+    "kind": "Windows Job process commit limit",
+    "enforced": true
+  },
+  "affinity": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "process_census_sha256": "e537b5e3558dec32f46eae1947be876bd584146ffbaca1a3a66dd545c6a6ca20",
+  "census_scope": "Root attestation; root maintains live exclusion until wrapper exit",
+  "last_admission": {
+    "physical_available_bytes": 16457605120,
+    "commit_total_bytes": 28723802112,
+    "commit_limit_bytes": 38425309184,
+    "commit_available_bytes": 9701507072,
+    "scope": "GetPerformanceInfo system CommitLimit minus CommitTotal, not process cap"
+  },
+  "core_exit_code": 0,
+  "markers": [
+    "DONE"
+  ],
+  "publication": {
+    "parquet": "C:\\Users\\researcher\\esci-data\\runs\\B\\dev\\B-final-v1-0c0a26f9a7e8c7c3d928061f.parquet",
+    "parquet_sha256": "e5d7d02579baef04c6fe39448c7707ee3bf9bc0d498bae2ae71918c39b23c4f7",
+    "sidecar": "C:\\Users\\researcher\\esci-data\\runs\\B\\dev\\B-final-v1-0c0a26f9a7e8c7c3d928061f.json",
+    "sidecar_sha256": "a7d2994203c6f2982257acb93aed89718995ebb590a7f0606db76c9faea8653b",
+    "query_population": 4068,
+    "nonempty_queries": 4068,
+    "empty_query_ids": [],
+    "n_rows": 81360,
+    "identity": "668f49273c50967cd36b228824f3a1d042400bbb5f57f743bce9b77b970208ed",
+    "labels_read": false
+  },
+  "integrity_scope": "Own/request/source105 and all four input references",
+  "integrity": "unchanged",
+  "process_memory": {
+    "working_set_bytes": 1202315264,
+    "peak_working_set_bytes": 5981126656,
+    "private_commit_bytes": 1441652736,
+    "peak_commit_bytes": 6123794432
+  },
+  "official_cli_sha256": "9737ae6252ee266e3ee813bea57b4052e6e03624934122a6e9717e6b10a9dde4",
+  "finished_utc": "2026-11-01T22:58:29.825080+00:00",
+  "wall_seconds": 60.098133899999084,
+  "cpu_seconds": 106.546875
+}

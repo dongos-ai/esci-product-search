@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "harness_closure_sha256": "d9f7149d72ddec619c37f8fd83a838d23e44294e8fe0727e1b59cd13cfc2a613",
+  "original_harness_closure_sha256": "ca1f9dd33f3b902d9037d94f588ba49ba00317d9de358acb04647dca875a94e7",
+  "tests_passed": 9,
+  "python_scripts_compiled": 9,
+  "tests_log_sha256": "438706c9aa0abce38839bb9e70df3b8f71747be54540a8632fb98f5c0d3d9ba8",
+  "scope": "Synthetic readiness and isolation contracts only. New regression failed without local-clock validation and passed after repair. Two original pre-load failed attempts are retained separately."
+}

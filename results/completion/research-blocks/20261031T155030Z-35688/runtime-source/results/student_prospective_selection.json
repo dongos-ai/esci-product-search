@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "phase": "selection_clarification_before_full_student_fits",
+  "declared_utc": "2026-10-31T04:14:38+00:00",
+  "scope": "Original 24-fit campaign; diagnostics and prior KL recipe excluded",
+  "planned_fits": 24,
+  "full_fits_complete_at_declaration": 0,
+  "student_source_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+  "campaign_runner_sha256": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+  "primary_checkpoint": "Original augmented distilled tbc/64 checkpoint: median development full-list nDCG among seeds 1, 2, 3; sort(value,seed), take middle",
+  "matched_test_twin": "Use the same selected primary distilled seed S for its label MarginMSE twin, preserving initialization/query/pair/order/optimizer matching. This control is not called the label arm's own median.",
+  "judged_only_control": "All 3 matched seeds reported on dev; any conditional test control uses primary distilled seed S",
+  "other_seeded_references": "Independent recipe references use their own predeclared median-dev seed, except fixed targeted-fix seed 1",
+  "compression_pair": "Served A run is exactly the selected FP32 or int8 export run. The paired export comparison shares trained weights, inference cap, per-query batch cap and scoretag.",
+  "operating_choice": "Choose and record the deployment operating point and any label fallback using development evidence only; freeze exact choices/trial counts before any final family read",
+  "procedure_effect_rule": "All 3 matched seed differences share sign and abs(mean)>2*seed SE; query intervals do not replace training-seed variation",
+  "test_claims": "Conditional on prospectively frozen checkpoints; no final test family read at declaration"
+}

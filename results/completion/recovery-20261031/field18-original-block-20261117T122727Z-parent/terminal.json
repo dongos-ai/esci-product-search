@@ -1,0 +1,10 @@
+{
+  "os_exit": 0,
+  "terminal": "2026-11-17T12:30:15.7314640+00:00",
+  "start": "2026-11-17T12:27:27.8794830+00:00",
+  "out": "results/completion/recovery-20261031/field18-original-block-20261117T122727Z",
+  "elapsed_seconds": 167.8540486,
+  "launch_sha256": "fd2190c5cf0914b25a1b3c10568a0d50eac296ef73fc20a589d13e4e084d42b8",
+  "stdout_sha256": "3fc1359a6a327bcba049029d77ea691da72e24124723c0576b6c76360e699ce0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

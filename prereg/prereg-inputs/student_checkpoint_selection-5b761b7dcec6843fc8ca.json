@@ -1,0 +1,921 @@
+{
+  "format": "esci-student-checkpoint-selection-v1",
+  "status": "complete",
+  "split": "dev",
+  "scope": "primary augmented MarginMSE and matched label checkpoint choice only; no24-fit/grid/final-family completion claim",
+  "gain_table": "linear_corrected",
+  "n_queries": 4068,
+  "canonical_backend": "torch-cuda-fp32",
+  "canonical_score_tag": "cuda-fp32",
+  "policy_sha256": {
+    "results/student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "results/operating_point_prospective_policy.json": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+    "results/student_scoring_prospective_policy.json": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282"
+  },
+  "seed_means": {
+    "distilled": {
+      "1": 0.8634159696949795,
+      "2": 0.8624335660235318,
+      "3": 0.8629287196287186
+    },
+    "label": {
+      "1": 0.8458738647480281,
+      "2": 0.8445873017387463,
+      "3": 0.8449482696319268
+    }
+  },
+  "choice": {
+    "primary_seed": 3,
+    "matched_control_seed": 3,
+    "label_median_seed": 3,
+    "serving_variant": "distilled",
+    "serving_seed": 3,
+    "primary_teacher_ni_passed": false,
+    "label_median_minus_primary_ndcg": -0.017980449996791825,
+    "fallback_reason": null
+  },
+  "primary_teacher_ni": {
+    "test": "noninferiority",
+    "passed": false,
+    "diff": -0.01775345970677855,
+    "ci_low": -0.02057613990733257,
+    "ci_high": -0.01501625098236249,
+    "ci_level": 0.9,
+    "p_value": 1.0,
+    "margin": 0.0036633224043082424,
+    "alpha": 0.05,
+    "higher_is_better": true,
+    "skewness": -0.5131925433930614,
+    "n": 4068,
+    "n_clusters": 4068
+  },
+  "selection_rule": "sort unrounded full-list dev nDCG then seed, take middle; label fallback needs failed primary NI and strictly higher own label median",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 0,
+  "margins": {
+    "units": "corrected-linear full-list nDCG",
+    "delta_total": 0.00488442987241099,
+    "delta_distill": 0.0036633224043082424,
+    "delta_int8": 0.0012211074681027475,
+    "rule": "delta_total = 0.1*(teacher - tuned BM25)_dev; 75% distillation,25% quantization"
+  },
+  "anchors": {
+    "teacher": {
+      "run_sha256": "432f790f21ba3ce6600673937f372fe154a287a965f02b6598c9a611165c978d",
+      "sidecar_sha256": "456a9269c61769cc7ab49969ed4c59e086e96590571a1c80918fd7b7c111ab06"
+    },
+    "bm25": {
+      "run_sha256": "18cb10f8f30b3b6f3c0f299fcf200b3a02cd34ef131dc5d1703a8ccd87fc8126",
+      "sidecar_sha256": "1f5d3500c4d67184a8a3253bee1ceea812ee333b7b9e0516da70ef62704a6192"
+    }
+  },
+  "sources": {
+    "L7-label-twin-s1-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+      "sidecar_sha256": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa",
+      "test_run_sha256": "8d66ed005ef24153262d5c425360cdc66575c0b804029e37f27b5f747f109e67",
+      "test_sidecar_sha256": "28b4d7e46ac50e70d556f3bd733a19ab7856c7cbd35541c764cea63d2099a035",
+      "training_summary_sha256": "f6884bf769975b5f5ff7f05cc947352d9286d13863bdab77e83136712ad10cc0",
+      "training_fingerprint": "01f0a475ed521600ca6f3fddb8cfe9f9b2e1a51a63d7162c8024c8aaa74dbafd",
+      "checkpoint_sha256": "de587982b76dc7b038a504670181fb33fd1e815f68b6875c900f9e0a144e3b4f",
+      "recipe": {
+        "alpha": 0,
+        "batch_order_sha256": "5506b901e618e1472ba3714f945558d6f5b77a4740f5e61fa3e92b994e42bb02",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 1,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": null,
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "label",
+        "weight_decay": 0.01
+      }
+    },
+    "L7-label-twin-s2-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+      "sidecar_sha256": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b",
+      "test_run_sha256": "dd5a0cbfe546d9118d6377ee955b88332624e2cf4d8297188dff5ea39be3839e",
+      "test_sidecar_sha256": "0e1ddfc89962cbd842a80dd18017122fb3a10cee2116642689d8a294e7904077",
+      "training_summary_sha256": "15fd4333c2d9d364039e65377228db81449f7483f750890682e03f5a3242deef",
+      "training_fingerprint": "4f3b350628c258bd15c5d68a46e5076b99a03fcc5308419b28a12ceed2a893c0",
+      "checkpoint_sha256": "5e1aa7a3f3e7feea447f62ff36b230405af3dffd52291a27b6f37908e7518b97",
+      "recipe": {
+        "alpha": 0,
+        "batch_order_sha256": "ba6c37331801f408c26d5e50459375adb59c9212a0c363787292c3d6a8fd71ff",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 2,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": null,
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "label",
+        "weight_decay": 0.01
+      }
+    },
+    "L7-label-twin-s3-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+      "sidecar_sha256": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a",
+      "test_run_sha256": "dea4ca059805aa3431e0ff5ac2418ddd0f522fd2bf0781c0dfeb4512cbd5fc92",
+      "test_sidecar_sha256": "b2435e8de72125a9cecc1dc3dae16347ff338e554df8936f216652484db261a1",
+      "training_summary_sha256": "41c2126ff50788a859e6515218bf840ad4ca4a3e8196bac67ac1d16a4b41179c",
+      "training_fingerprint": "05fd3023f41954ad54ae6386c3283d1a0f73d02f9b669f3ef590f146a4a4a236",
+      "checkpoint_sha256": "872761ea03ad2708eed9e068cf9f65e9c38ebc4f52a2b0231706d5340751e26c",
+      "recipe": {
+        "alpha": 0,
+        "batch_order_sha256": "2a6a1f824256531b9d9faa1e55cc53c5465abc557230d15d62c3f695545690a0",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 3,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": null,
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "label",
+        "weight_decay": 0.01
+      }
+    },
+    "L7-distilled-s1-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+      "sidecar_sha256": "1da21c0d8bfeb9f9e70569a715e03f5ee609e63fa48ffa339badcfb9fa44123e",
+      "test_run_sha256": "f0d30841dae84592456ddd42a518d08fdb2bab65a8268ab71535cbcf8a38199e",
+      "test_sidecar_sha256": "fd0cdd6f4a336535087f6ec2673c75066b6746edd0a8de7a2b72bbef10b81abb",
+      "training_summary_sha256": "45feb1458cd058c38b892e6f36da4f30dd18bd756f537edc32c1b565cccd02ef",
+      "training_fingerprint": "0aaec7cd4a470fd2235ca6d8df7d2854a90d42e55884bde3ba844c21c61a8168",
+      "checkpoint_sha256": "c439321a9ed45689c70f53bba407140fc29b2f12ec67d192ffd727737a9e0a96",
+      "recipe": {
+        "alpha": 0.7,
+        "batch_order_sha256": "5506b901e618e1472ba3714f945558d6f5b77a4740f5e61fa3e92b994e42bb02",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 1,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": {
+          "contract": {
+            "checkpoints": {
+              "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+              "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+            },
+            "epochs": 1,
+            "float32_matmul_precision": "highest",
+            "max_lengths": {
+              "f0": 320,
+              "f1": 320
+            },
+            "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "score": "fp32 four-class logits, float64 expected gain",
+            "shard_size": 8192,
+            "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher_code_sha256": {
+              "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+              "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+            },
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "execution_profiles": {
+            "f0": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 308.57212926151385,
+              "n_distinct_inputs": 1773336,
+              "n_pairs": 1775010,
+              "pairs_per_second": 308.86341627332877,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21191486245147914,
+              "wall_seconds": 5746.9091724000245
+            },
+            "f1": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 310.99721646749106,
+              "n_distinct_inputs": 1752116,
+              "n_pairs": 1753794,
+              "pairs_per_second": 311.2950582366619,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21393675654039185,
+              "wall_seconds": 5633.863929399995
+            }
+          },
+          "format": "esci-student-pseudo-labels-v1",
+          "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+          "proof": {
+            "halves": {
+              "f0": {
+                "scored": 8463,
+                "shared": 0,
+                "trained": 8357
+              },
+              "f1": {
+                "scored": 8357,
+                "shared": 0,
+                "trained": 8463
+              }
+            },
+            "pairs": 3528804,
+            "shared": 0
+          },
+          "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+          "teacher_fingerprints": {
+            "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+            "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+          }
+        },
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "distilled",
+        "weight_decay": 0.01
+      }
+    },
+    "L7-distilled-s2-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+      "sidecar_sha256": "58befe67213af32498027d8918f8afb72426308664fb3ffc7225190c7400f2da",
+      "test_run_sha256": "28943ec788c941c9a6ea941f7e36a4685da068fbdcec50cfa2dfe92a56af8f80",
+      "test_sidecar_sha256": "3ac76587d84477230af78314102575c0b8b7a65b0cbd0c494e46acb1d09c5425",
+      "training_summary_sha256": "8bca13d79a55b648943dd933e33328525692ffb72029a4c11ec88a76d1f113ae",
+      "training_fingerprint": "7a7cd791b49f7ca6b8ab280cb7bb3198d0dbd44962908943248ca16ecf68db5a",
+      "checkpoint_sha256": "2ed0d79fa624f594703ea7226d1a4375611e8c7619616f53c295702134ad5566",
+      "recipe": {
+        "alpha": 0.7,
+        "batch_order_sha256": "ba6c37331801f408c26d5e50459375adb59c9212a0c363787292c3d6a8fd71ff",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 2,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": {
+          "contract": {
+            "checkpoints": {
+              "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+              "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+            },
+            "epochs": 1,
+            "float32_matmul_precision": "highest",
+            "max_lengths": {
+              "f0": 320,
+              "f1": 320
+            },
+            "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "score": "fp32 four-class logits, float64 expected gain",
+            "shard_size": 8192,
+            "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher_code_sha256": {
+              "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+              "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+            },
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "execution_profiles": {
+            "f0": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 308.57212926151385,
+              "n_distinct_inputs": 1773336,
+              "n_pairs": 1775010,
+              "pairs_per_second": 308.86341627332877,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21191486245147914,
+              "wall_seconds": 5746.9091724000245
+            },
+            "f1": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 310.99721646749106,
+              "n_distinct_inputs": 1752116,
+              "n_pairs": 1753794,
+              "pairs_per_second": 311.2950582366619,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21393675654039185,
+              "wall_seconds": 5633.863929399995
+            }
+          },
+          "format": "esci-student-pseudo-labels-v1",
+          "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+          "proof": {
+            "halves": {
+              "f0": {
+                "scored": 8463,
+                "shared": 0,
+                "trained": 8357
+              },
+              "f1": {
+                "scored": 8357,
+                "shared": 0,
+                "trained": 8463
+              }
+            },
+            "pairs": 3528804,
+            "shared": 0
+          },
+          "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+          "teacher_fingerprints": {
+            "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+            "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+          }
+        },
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "distilled",
+        "weight_decay": 0.01
+      }
+    },
+    "L7-distilled-s3-original-hybrid-aug-cuda-fp32": {
+      "run_sha256": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+      "sidecar_sha256": "4c8b6389602f2acfbedf569766a6225c23751fb7bdd899a9bf7f56a4c4ed4bf1",
+      "test_run_sha256": "e81a91c22a6420b946f44f82db3bc6cb0b7363db5bd535f97bdebc2c3014851b",
+      "test_sidecar_sha256": "2560f3325abfbb7fe279cee4b824671881d84ecc931b5ebec13255d519de5576",
+      "training_summary_sha256": "1f877bead1c4d60465d1d1d721d7ee1ab7d93385701278ae26aed27cf5c41dd4",
+      "training_fingerprint": "6e7ae9d904efb4aaf93dd92d2c718c86a770b84587fef589cee83bf3660af7f2",
+      "checkpoint_sha256": "4c32c6379c0d625cdd77c58ce4a636e7ee8cc7252fc64c4beca198f557e7ead5",
+      "recipe": {
+        "alpha": 0.7,
+        "batch_order_sha256": "2a6a1f824256531b9d9faa1e55cc53c5465abc557230d15d62c3f695545690a0",
+        "batch_size_soft_cap": 32,
+        "candidate_pool": {
+          "contract": {
+            "definition": "all judged train pairs UNION frozen retrieved top-K per train query",
+            "query_sha256": "c4c6ec8b5a99412737478f3ab428aeffdd48fa250e9ecf2ed52d13661a198b0b",
+            "rows_sha256": "952177e468d10d6ca731a68bddf03cbfd0c7f544c8687f4f261fc163c1a711e0",
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "texts_sha256": "2d9725b4444d1d224f634b4223f077ce084f23b0a18505f590f62c168e4818d2",
+            "top_k": 200,
+            "unjudged_label_assumption": {
+              "gain": 0.0,
+              "origin": "assumed_irrelevant; not a human judgment",
+              "weight": 0.1
+            }
+          },
+          "format": "esci-student-pool-v1",
+          "identity": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+          "n_pairs": 3528804,
+          "n_queries": 16820,
+          "n_queries_without_retrieved_candidates": 0,
+          "n_unjudged_assumed": 3191511,
+          "pairs_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+          "preparation": {
+            "builder_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "catalog_key": {
+              "cleaning_sha256": "9119d1358b5d938134916bcdfa0755cf99fb2c4a18cae6ef0b631a2e72083cf3",
+              "source_sha256": "89ed486aeb4b349c0df81fd0d9323930520a0d51b7d1507f0ea499071780f39a"
+            },
+            "catalog_sha256": "46e9eaa244fc9427b99e63b028da52a922c5fc65dbdef287b0dec382467de206",
+            "judged_sha256": "122dd6a4a7e0c45cb60017feb7d490763d7a9f143666324762668cdb3b3b509c",
+            "query_shard_size": 100,
+            "source_sha256": "46c5e606b4a9a0086886b67929a9be9774cec0e7be7ece5fe834ab78d3ba557a",
+            "system": "B-hybrid-rrf",
+            "top_k": 200,
+            "unjudged_weight": 0.1
+          },
+          "preparation_identity": "6118ef2bdfaa8eba2bf5052dc3a149cbd4febbab31e148730098f7472b30a41d",
+          "split": "train"
+        },
+        "classifier_initialization": "same pretrained scalar head for matched arms",
+        "code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+        "epochs": 1,
+        "experiment": "original-hybrid-aug",
+        "loss": "margin-mse",
+        "lr": 2e-05,
+        "max_length": 64,
+        "pairs_sha256": "b31fd5039df3adcc98fc059ad52d8036526294554750b756c224072fd0b18ef1",
+        "seed": 3,
+        "smoke": false,
+        "source": {
+          "files": {
+            "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+            "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+            "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "sha256": "45b99fae7923f66aa860851447290fdfcc72e3ca62ebb5726f4540d33baa7569"
+        },
+        "stop_at": 16820,
+        "teacher": {
+          "contract": {
+            "checkpoints": {
+              "f0": "a27be7d898a2890c1a1ba5dc32da83d14642f46483120474650a833bed6dd94c",
+              "f1": "2019267952a37fd2bf53ab8f0980cb47d992faf1a310268e93f8300baa50b32e"
+            },
+            "epochs": 1,
+            "float32_matmul_precision": "highest",
+            "max_lengths": {
+              "f0": 320,
+              "f1": 320
+            },
+            "pool": "9e2ed0791bb9400a2e36c81dad62f4cec4433913931e1f0e7c15a245b2f47f14",
+            "pool_sha256": "637fa0a3652a76136c223f2f7a0c64b29857becb86125b33a198eb2ff63dd4c2",
+            "score": "fp32 four-class logits, float64 expected gain",
+            "shard_size": 8192,
+            "student_scoring_code_sha256": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+            "teacher_code_sha256": {
+              "src/esci_search/commands/teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+              "src/esci_search/teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f"
+            },
+            "teacher_fingerprints": {
+              "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+              "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+            }
+          },
+          "execution_profiles": {
+            "f0": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 308.57212926151385,
+              "n_distinct_inputs": 1773336,
+              "n_pairs": 1775010,
+              "pairs_per_second": 308.86341627332877,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21191486245147914,
+              "wall_seconds": 5746.9091724000245
+            },
+            "f1": {
+              "distinct_count_scope": "sum of within-shard distinct inputs; cross-shard duplicates may recur",
+              "distinct_inputs_per_second": 310.99721646749106,
+              "n_distinct_inputs": 1752116,
+              "n_pairs": 1753794,
+              "pairs_per_second": 311.2950582366619,
+              "scope": "teacher.score_pairs warm call including encoding, deduplication, collation, transfers and forward; excludes model load and shard serialization",
+              "truncation_fraction": 0.21393675654039185,
+              "wall_seconds": 5633.863929399995
+            }
+          },
+          "format": "esci-student-pseudo-labels-v1",
+          "identity": "c2a28515710632ad92ab9d9765425ff02c5df9848c429af68452a636c09cebee",
+          "proof": {
+            "halves": {
+              "f0": {
+                "scored": 8463,
+                "shared": 0,
+                "trained": 8357
+              },
+              "f1": {
+                "scored": 8357,
+                "shared": 0,
+                "trained": 8463
+              }
+            },
+            "pairs": 3528804,
+            "shared": 0
+          },
+          "target_sha256": "107847eeec998808ea665dc1b9f8898614ae51cb20cb48e5cc212e7f3194bc6e",
+          "teacher_fingerprints": {
+            "f0": "b81e3f53c211ac855516d27ec1ec5d7ea39cd1058c70048e0500497c6c9e3eb1",
+            "f1": "000cc7ec5754efa8af818cc536baa7f6c5db92992e28d0634ae1636a2dd8f1c8"
+          }
+        },
+        "temperature": 2.0,
+        "template": "tbc",
+        "texts_sha256": "8daa72d555c6b1a71f527b91dc4e49d06126f160d43b9e57ac30ff90c6b2a9f2",
+        "variant": "distilled",
+        "weight_decay": 0.01
+      }
+    }
+  },
+  "source_hashes": {
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\compression_budget_dev.json": "14242fe8647a90ac940defa891fcfd79e3f9aa0cd23127446d8fa0e269c066a8",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\operating_point_prospective_policy.json": "3611c8f5a665dc4dbf8103229494d304bc841d60132a8e415dd8fa5eaa7a6e03",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\retriever_prospective_selection.json": "ea3c235cae2793971fdb2203101017b61bea60c064e59d2d5ed5d13aa941b618",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_prospective_selection.json": "90606f7e6cab3869b37ecf5c99ad8c128b935601d55935f04663cf6fbb0289a0",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\results\\student_scoring_prospective_policy.json": "3f79a303a6960021e5f934c6e5584ce8237107a0200465d85630087676846282",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\audit_student_tokens.py": "f0ec8807b1e588a4306bb1761ab1a07d0c059044100e6c54a8f36debe9d28018",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\baseline_quality.py": "dc0705a44bdc24a8ca81fad19e384e46d76c0757afe293ed44538c738e6d4b76",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\build_results_page.py": "4da90365abee07730cc26b1c5052bc87abb24058fbecea0fd6f3177aa0a36cfa",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\check_negation_fix.py": "2213db5ae6a605890973b8c3ae560f5d5aa42ca1590dd2cdfbf9274a1c6be5f0",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\cost_attribution.py": "47ca6aee8b8a1cd042e6ec507bdced9d00d555e9cdd1d3efd3c0d9bf95333dbe",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\precache_teacher_tokens.py": "5e05be144ae6c143db741b624179b88d09f210b9aeeab6d9d2cfb44ea49d47ed",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\prepare_preregistration.py": "efa765b9e909ac573a19a7a98591f589ba5abc3d68cc2af7dc144a01fcc2e5b9",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\profile_teacher_precision.py": "42b503794de0c3e8f8b61f7c38afa45e1d35a73d0715a66c1c5ce5f99383daf4",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\report_campaign_status.py": "ef6f57b5163061eca3134681b161653d0d36926dc4b1f2d153643a5197130772",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_gpu_profiles.py": "69222ebbc213884e1b098956046e00487b7d74ffc9c4d7c1b443f090bca110a5",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_research_block.py": "71a2c6e02d110e9374a19a5a70f0aa28939e77d2fc464cd73df97fc582e062b3",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_retriever_cpu_block.py": "1b9a9c0937499300973f74f97e23c38bf8c13bd49fbe239620434d50f7165924",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_student_campaign.py": "d76274aa4dcbf7712e60c896196c6fac3bb14cf2faf37cb8cfe123dbb416295d",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\run_teacher_block.py": "e3c5369bf1c20c3961afc6acd0ccab513a7898bf77211d859747b5b9cc04db4f",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\select_student_checkpoint.py": "19c701aadc1214b2d2d25e88c550d4adbf56160b96c7cc79fb68684b4a645dcc",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\scripts\\write_random_reference.py": "c94567b95f7deebc7d45c38c582af703f117545dfa768a75bfff7e075fb9d598",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\__init__.py": "30f9753e094d44f349e0c64fa841f102deb8fd80ac5a68f25e1a29afee9f1d54",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\ablation_report.py": "8e8617c7303a5ec44f4c60fa5c16ccf533a8b614060b47a7b5c35aa7480bad6c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\audit.py": "607bcdf67c96da7bed7968c68a1e43bbe11b4f059dbda7b1eae247e60bd1ba5b",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\augmented_ltr.py": "44a3c133022e0edbe53ae337049f046a210ec19ad3d7927f13164b2dcd4e3094",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\bm25.py": "dc9ca196a6d12747aac388a32eae7b66a5b279594a65bed7a87f2045eeb81f55",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\catalog_rerank.py": "3b21c056de51a2040202e89f43ef40e94ed1d539489e86b948ef4c907e67eb85",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\cli.py": "2415c703d8b10662e90e27b6658b846af9b6f00779d470d96f5702b7ba4a44d2",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\__init__.py": "b33c88f961847473afe0499807290047d095df8cdf8c6da285122cc7c0929400",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\ablations.py": "c518302158ece180bec2824e111e51c1f60fedcc02cda5f90e55cda80ecdb3dc",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\anchor.py": "8a7e2e81784338af435e85cde820c0469a99b849198e6375d2c600e409b12792",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\anchor_read.py": "0f40d6f5eb08ddacec3af36fef1820f4327caf78f49552a6ed4fd75826c43774",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\audit.py": "e8708e687495ed7e14f9fab4963ca8b4d219fe6416967f7642212fa66243b84a",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\bm25.py": "b2ef8362f963f4d9bf28788a9e4885e41a85997dfc044df76145957dde20fee6",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\catalog_rerank.py": "6bf0fb30e8c2ce28546e710da94a00e5b8a38a8382b5acaf27dc0b9329fceccf",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\confirmatory.py": "b89b3a8d4a16d5aeb0d1b086aee6379c024699ebbc0bfb20f1b81989c9aa1077",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\crossencoders.py": "6e3d20f814a9edc92d174aa2575ca081021fcca494a47073079ba77698e66da3",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\errors.py": "00b4a9592f95e75ba7e75db832dc98887fc93e6f4b1c8c2e1d0b121152782385",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\evaluate.py": "23db4ba96f5b8c17ab9f3d5fd2e1f9289826698b32a4c912a1a6939d66be71fe",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\figures.py": "1ffcaf0f079deb0993c712441e16f6783fa69581275a4f9b71bce49638f16961",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\funnel.py": "87d73b826a2bf06d168cc78533a6fde24e4d4635a747bf15d48a49760c062c07",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\fused_ltr.py": "62ba52dbcc7ee445198be3c8f23694c5e856ae7205d1594492627ae4c4389c1d",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\hybrid.py": "1d00cc79b4e21300c4dc21a09c66a0814509aa63351ca686fbe97687cabd91cb",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\l4.py": "8d3b90892bb8928ebd22cd39c12b8d77000be52aa4edb0f1b4e168a78b3c0263",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\ladder.py": "3400c215df4178e218407e5c640e1d85bf712ef8bb872023f8106c1f48713195",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\launch.py": "82c8d79d3114cb9b7a4c3a16c82ea9d582d420f4a696fd4110298eb8d7f8e501",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\legacy_ltr_score.py": "83f257699b10374d62bc56aec0b31fea8ced0ddda80888bda21ea85052b5f2e2",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\lexical.py": "a96facf4c0b72f7c45bf8eb65f2d2c499f6013112d8a333672e994e9b00b83ce",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\loadtest.py": "c82433a516fbd1eff3c4c450a684cd3cf1dd71a28349d9858ff835e70ceeef41",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\ltr.py": "a3a3ba8c2bee7f7d7287664acbc6b47a109706d1c0ffcf42022b8aa486b06e99",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\operating_grid.py": "68f39b0a7e63365e61686da4850d0b6000541a38169d7be17c1d1a49aaf93cb7",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\power.py": "0da3cb7d7ea5d38b85b508fdafa90bf39b54c3c6b9edef68f71533d7e1852efe",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\query_onnx.py": "88f64e8a0304e9e10296a4924d5c56f0f8b64678df1b02ed390226e4513703c3",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\reproduce.py": "54aae27c571db0e20ab33ce869ec768996fa368e789984d56159bc3bb30a92a6",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\retriever.py": "925dc6c3a2ffcdeb93665c90db031d2d7d9c24132ead234d5f85d994dfa78486",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\retriever_eval.py": "7b1e4c275ac25f60d400aaaa7b758a7f465018833c28a41a3cb7160fcdce8c86",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\runs_cmd.py": "c74c6b2326b152f029a4a8ec197d10b7769d5741fe8372ed402c46a548724c96",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\serve.py": "c787a18048799416cc4ae3a1192f0a4859fb29150a4bacc5f70e7a8d413c9880",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\serving_runs.py": "dd579dd0bf73187b67361f92fbe4167ada804afd8a0037d40485452018b075f5",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\serving_trace_prefix.py": "785bd2ca827660e0aaad4bc40b73201b804e80fbe0b7d277ab9cf02fe17553c2",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\student.py": "3d4ba8b4e0560916ce0c86f2174953b5308279dc3ae539b36e458fdc9944407a",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\student_gpu_scores.py": "2823bea0b5a9e470f12759d3ae31b85c73840b81bba8509a98bc027d141d856b",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\teacher.py": "d82654f71a5684ab945f4d08f3edf892c080c8c4068b6a51bf7bd16dd1830693",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\text_cmd.py": "2b35a72ac02bf44d6c7ac3d56ee74af0f54a379a9e2d6040e3ca920853616c94",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\train_b_ltr.py": "5949b4d05be0c5b0e9dcd0ca0f25bfc2f4a7e2c5918d753269ec756880c24175",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\commands\\zeroshot.py": "0718fcc59b9a0891ba6988075776c402dccd8c02a6a3ad5d434b247fee48d770",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\config.py": "b2b9749b55fdd55fb55e0d1cde7048ac382bf8023b976535d18a6aab9dec61c6",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\confirmatory.py": "ce5e12cc84337b367e9831f60b3c329f1d3bea43f1e2fc708c3e3a3e1f5b0d59",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\crossencoders.py": "c0aa0f6f5489f34264c686852959c8aa0da362f91e62b66d0e2a4d6ae631fb60",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\data.py": "19931ef96dc032f224faeef38ff516e88a31329ed360ed9235143aba974ab31f",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\dense_query.py": "48df673806a966782c0793edc11309bb030d5acbf8a8c3b270de83b81475005f",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\error_analysis.py": "71ba0137112066498a93d90146051cbff076c9beafb2e65c5b77314210ccdb21",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\evaluation.py": "2c720806574592e8701cfacdeed22c5f346ec11b7a371c51d3c159df0f5b7ccb",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\evaluator.py": "14ce2fdf16af2bf7103686972fff174879c6b69e72b2354cee1f2ae2e339a48b",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\figures.py": "9565a3c826a732f12afde69198268abe0efc50b257bb5e51d3e3c8d25383225c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\finetune_l4.py": "4df3392361939a7dc12aef807107c12dfeea7273ebc4279748b6fbba1cebcd61",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\funnel.py": "f27b6060b1af761cb1674e78606fe4147ad0a928cd977b78cb8cfb3041b7d1e5",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\gpu.py": "54c92c9f4242a224e7c4fd8ac7d623c7a6005cb16b786275dc3b50a531a3443b",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\jobs.py": "34e53c9e25a2bede7e2bf771be07f08aa1badb1c484d761daad4cdaec43bed56",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\launch_design.py": "f3abcd1d66aafd18c7eecd1b053045b98683382f28bde07f444b6bc0313a84f3",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\leakage.py": "1b6d2b4ebc4c02e52cb04897505c7acac5ff330f82b5b94f2f4313a77c601c1c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\legacy_ltr_score.py": "4ea4e18c12acf7ccad0a6f1e138f65c3c94a96c93e10946f417939df26dc818c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\loadtest.py": "f0c3965e18471686716b8f55235b1f5d54121e4ebc70949403e28a5694f06110",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\ltr.py": "4a53fd90d002668ae4fd894233bfffc5401e58c6ff80ac70834e12b0780ec7f2",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\operating_grid.py": "4550dc02e8bc0e94e70053f27a1daa6829e705bd086d218b2a49e3aba5a76dd9",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\operating_grid_evidence.py": "eaaf6e2536a227969028f599fd8ca5e1e54cc2178b104e690507c74361c23fe6",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\pipeline.py": "83ecf43fdaaf0c6c0a69e3551dec23cd2b9e73209bde5420b319a6f6ddcc8041",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\query_onnx.py": "9a635ad99f290b60825f2dc2756075ad90bd22eda3cb48ad0a353d737fd04f70",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\reporting.py": "3492300f344ee088bf2c249bb787e0749c72acfec91262ceda537c35dcb1e020",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\retrieval_dense.py": "f8c8995009e4802c8c4d6e57fe844ffa64e4d84bc078dc55d9db662f85a4b100",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\retrieval_lexical.py": "e84c130dc23d9b36622df5f6baeea5a8838bcec13d699a1721a33ccf3d2ac310",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\retriever_evaluation.py": "babb4d9fbf86ed9c6da0ff276094b13d54b2ebfbfc018290ece3a0c04088faea",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\retriever_finetune.py": "e1e1570182a0bcabdaddc599a4810bcaaccb1f279ef76fae4a7d66ea02a0ddee",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\runs.py": "c540574673bdde45d65c1d2416b2d60c979a93282cef2faf4c8d13b8493c14f2",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\sealing.py": "e0550aa1ddab8719103d43d1f699e623d010f1e3abe213df7d4fabaaaa03b551",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\serving.py": "5a05bbd436a693e98e983d1b2e80564e530ea6b7be1520de8ce44d28b6c4b750",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\serving_runs.py": "44b6820725e4dd781a62e8d0f97bc7b75ce3843524199292723021c9667ef016",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\serving_trace_prefix.py": "8b3acbc96a92b2fc9549eb50443186c303f35efcb0c8851b52105f2a1f43aa8f",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\smoke.py": "7c2f6983f2061d3557ace691184b2e135011dbf64a40f4c9140c5f6b7853c8b0",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\stats.py": "6ae355f68fcc4c8bfb0fcfd877b696d04955ad8f33f2dabb7a7ceceeb33de5bc",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\student.py": "7fd04221d2b6128b4811703f87e78c586c1da8d3c64fd6cd2abdc4d29b54350c",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\student_gpu_scores.py": "24583771622cf1220d36348d603e34ab094dc0cf9bc77f9e17541d487e3b6f1a",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\teacher.py": "61f56be172c98a37613b4404ee16cc9728dc245ebe20bb290fc57dadd61a5c5f",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\text.py": "b449ea8cb6fc784cd43466ea0653183b77e4b820cdb66cc27ba67e57b2bad280",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\train_b_ltr.py": "ac3f3e9c9ce59afe546f94e94d41e0681483ea1ad3de757ecd0324036c9e8b53",
+    "C:\\Users\\researcher\\Downloads\\dong's projects\\dongs-projects\\esci-search\\src\\esci_search\\zeroshot.py": "054eaf531c4cc72ee5caa6375d11ac3e27d05bdeac8018a7125860fe78fb0bea",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s1-original-hybrid-aug\\train_summary.json": "45feb1458cd058c38b892e6f36da4f30dd18bd756f537edc32c1b565cccd02ef",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s2-original-hybrid-aug\\train_summary.json": "8bca13d79a55b648943dd933e33328525692ffb72029a4c11ec88a76d1f113ae",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\distilled-s3-original-hybrid-aug\\train_summary.json": "1f877bead1c4d60465d1d1d721d7ee1ab7d93385701278ae26aed27cf5c41dd4",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s1-original-hybrid-aug\\train_summary.json": "f6884bf769975b5f5ff7f05cc947352d9286d13863bdab77e83136712ad10cc0",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s2-original-hybrid-aug\\train_summary.json": "15fd4333c2d9d364039e65377228db81449f7483f750890682e03f5a3242deef",
+    "C:\\Users\\researcher\\esci-data\\models\\L7\\label-s3-original-hybrid-aug\\train_summary.json": "41c2126ff50788a859e6515218bf840ad4ca4a3e8196bac67ac1d16a4b41179c",
+    "C:\\Users\\researcher\\esci-data\\prepared\\us_train_dev.parquet": "d8fab08e56a754c72bbfe0cf476a6da53df6ceb09de2ac625b8c2169adeec569",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L1-bm25-tuned.json": "1f5d3500c4d67184a8a3253bee1ceea812ee333b7b9e0516da70ef62704a6192",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L1-bm25-tuned.parquet": "18cb10f8f30b3b6f3c0f299fcf200b3a02cd34ef131dc5d1703a8ccd87fc8126",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L6-teacher.json": "456a9269c61769cc7ab49969ed4c59e086e96590571a1c80918fd7b7c111ab06",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L6-teacher.parquet": "432f790f21ba3ce6600673937f372fe154a287a965f02b6598c9a611165c978d",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.json": "1da21c0d8bfeb9f9e70569a715e03f5ee609e63fa48ffa339badcfb9fa44123e",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet": "5c83e701fee006c8609730a6e630dc62bba581ec91ca5d2dd441992c8430f5f6",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.json": "58befe67213af32498027d8918f8afb72426308664fb3ffc7225190c7400f2da",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet": "17aa0ad3bfde6a29906c3e4be6e2038c39c684bd92a4536d5b09c421dfb9f18f",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.json": "4c8b6389602f2acfbedf569766a6225c23751fb7bdd899a9bf7f56a4c4ed4bf1",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet": "672efa280e4e53c2d0b9ce202d1dc270ceebc9fc00f3203556ab8434b30d3d29",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json": "5191404aacfd2ec5387ad3d30393ee5ef08998f3c8ee4cfb738c3e9b0c9533fa",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet": "9863d4cd04a00d01aaf2a7131c200d2eb2ac67398b2505ceecb4bacf086fc37b",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json": "8589aed38ab0b3d4f75cbe1b002c5445bb9fcdaf9e09b1ae2e0ccedbe281af2b",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet": "ca64d6f77244fbc1b878deee2c40b0d83d7a6a33e165d6c1f3b79194e21d9452",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json": "558ffb8ac8fe1ae8c385681827b6cb4a283e200cefffc450ec945db144271b8a",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\dev\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet": "8fbc27bf1dcf7ac632d24d6fe4b2d965367ce8c9976dcc41272364f8dcf8774c",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.json": "fd0cdd6f4a336535087f6ec2673c75066b6746edd0a8de7a2b72bbef10b81abb",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s1-original-hybrid-aug-cuda-fp32.parquet": "f0d30841dae84592456ddd42a518d08fdb2bab65a8268ab71535cbcf8a38199e",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.json": "3ac76587d84477230af78314102575c0b8b7a65b0cbd0c494e46acb1d09c5425",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s2-original-hybrid-aug-cuda-fp32.parquet": "28943ec788c941c9a6ea941f7e36a4685da068fbdcec50cfa2dfe92a56af8f80",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.json": "2560f3325abfbb7fe279cee4b824671881d84ecc931b5ebec13255d519de5576",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-distilled-s3-original-hybrid-aug-cuda-fp32.parquet": "e81a91c22a6420b946f44f82db3bc6cb0b7363db5bd535f97bdebc2c3014851b",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.json": "28b4d7e46ac50e70d556f3bd733a19ab7856c7cbd35541c764cea63d2099a035",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s1-original-hybrid-aug-cuda-fp32.parquet": "8d66ed005ef24153262d5c425360cdc66575c0b804029e37f27b5f747f109e67",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.json": "0e1ddfc89962cbd842a80dd18017122fb3a10cee2116642689d8a294e7904077",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s2-original-hybrid-aug-cuda-fp32.parquet": "dd5a0cbfe546d9118d6377ee955b88332624e2cf4d8297188dff5ea39be3839e",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.json": "b2435e8de72125a9cecc1dc3dae16347ff338e554df8936f216652484db261a1",
+    "C:\\Users\\researcher\\esci-data\\runs\\A\\test\\L7-label-twin-s3-original-hybrid-aug-cuda-fp32.parquet": "dea4ca059805aa3431e0ff5ac2418ddd0f522fd2bf0781c0dfeb4512cbd5fc92"
+  },
+  "test_labels_read": false,
+  "test_candidate_scores_validated": true,
+  "caveat": "reused development selection screen, conditional on these fitted checkpoints; no held-out or multiplicity-adjusted success claim",
+  "identity": "26654f389abd96530a94d79a1bb9d71f7ad6177c47810d2029d98ff0168c365c",
+  "generated_utc": "2026-10-31T11:29:04.849001+00:00"
+}

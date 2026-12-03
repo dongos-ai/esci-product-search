@@ -1,0 +1,31 @@
+{
+  "format": "esci-reviewed-integration-verified-v1",
+  "generated_utc": "2026-10-31T10:32:05.740133+00:00",
+  "source_git_commit": "674876e62a6b7ff26dd96c544dd336c43f713054",
+  "integration_receipt": "results/completion/reviewed-integration-applied.json",
+  "integration_receipt_sha256": "e48e2b95ab9b2569c588d8300844a770783f4c634287884f69f648ef5188f7bb",
+  "cpu_receipt": "results/completion/isolated-cpu-verification/20261031T102648Z-35176/receipt.json",
+  "cpu_receipt_sha256": "c7350153c6da7155ec10fe3dc7a2ee4ec517e1b8adc59479bb31f2995111d492",
+  "cpu_test_result": {
+    "passed": 2282,
+    "skipped": 1,
+    "deselected": 152,
+    "xfailed": 6,
+    "warnings": 24
+  },
+  "source_bytes_unchanged": true,
+  "ruff": {
+    "argv": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "src",
+      "scripts",
+      "tests"
+    ],
+    "exit_code": 0,
+    "result": "All checks passed; observed in the actual-checkout tool output before CPU completion"
+  },
+  "scope": "Actual integrated source CPU verification, not completed research or empirical GPU evidence"
+}

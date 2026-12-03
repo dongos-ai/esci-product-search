@@ -1,0 +1,23 @@
+{
+  "format": "esci-root-original-after-private-acceptance-v1",
+  "verified_utc": "2026-11-02T00:51:05.1274012Z",
+  "status": "original-protected-evidence-unchanged",
+  "source_proof": {
+    "path": "original-after-private-20261102T003647Z-evidence/result.json",
+    "sha256": "1b7520e864078b616c37881e96ef50bccfb05b726e6272fb42c2daab6ec4f0cd"
+  },
+  "parent_proof": {
+    "path": "original-after-private-20261102T003647Z-parent/parent-result.json",
+    "sha256": "a2483e0a2b15d9c53f6e4a88a98d588706bc1f19854654973c9ed75e4fd36441"
+  },
+  "files": 148400,
+  "bytes_hashed": 138026689849,
+  "core_exit_code": 0,
+  "parent_exit_code": 0,
+  "natural_parent_exit_utc": "2026-11-02T00:50:31.4949557Z",
+  "owned_pids_absent": [
+    27680,
+    37252
+  ],
+  "scope": "Full frozen original raw protection union unchanged after private cached reproduction. Final private output acceptance remains pending; not project completion."
+}

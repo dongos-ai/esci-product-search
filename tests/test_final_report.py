@@ -319,6 +319,8 @@ def test_full_page_snapshots_real_synthetic_family_output(family_report, tmp_pat
     assert "Confirmatory family 2 is pending" in page
     assert any(row["source"] == "results/confirmatory/family1.json" for row in manifest["sources"])
     assert list((output / "assets").glob("family1-*.svg"))
+    assert '<div class="plot-scroll"><img' not in page
+    assert 'class="plot-scroll" tabindex="0" role="region" aria-label="Family 1' in page
 
 
 def test_old_optional_trec_power_is_labelled_historical_without_changing_numbers():

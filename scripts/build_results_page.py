@@ -1014,6 +1014,25 @@ def _study_complete(
     )
 
 
+def _figure_markup(path: Path) -> str:
+    """Let keyboard users reach and scroll wide charts on narrow screens."""
+    names = {
+        "family1-dcg-10_lower": "Family 1 DCG at 10 lower bound",
+        "family1-irrelevant-4": "Family 1 irrelevant results in the top four",
+        "family1-ndcg": "Family 1 normalized discounted cumulative gain",
+        "family2-dcg-10_lower": "Family 2 DCG at 10 lower bound",
+        "operating-points-dev": "Development operating points",
+    }
+    title = esc(names.get(path.stem, path.stem.replace("-", " ").replace("_", " ")))
+    return (
+        '<figure class="bound-figure"><div class="plot-scroll" tabindex="0" role="region" '
+        f'aria-label="{title} chart"><img src="assets/{esc(path.name)}" '
+        f'alt="{title}. Exact values and units are in the adjacent tables."></div>'
+        f'<figcaption><a href="assets/{esc(path.name)}" download>Download {esc(path.stem)}</a>. '
+        'All plotted values come from the source-linked aggregates.</figcaption></figure>'
+    )
+
+
 def build_report(root, output, *, data_root=None):
     root, output = Path(root), Path(output)
     data_root = (
@@ -1245,11 +1264,7 @@ def build_report(root, output, *, data_root=None):
     final_figures = make_final_figures(
         [f for f in families if f], operating_points=operating, output=output / "assets"
     )
-    final_sections += "".join(
-        f'<figure class="bound-figure"><div class="plot-scroll"><img src="assets/{esc(path.name)}" alt="Aggregate evidence figure {esc(path.stem)}; exact values and units are in the adjacent tables."></div><figcaption><a href="assets/{esc(path.name)}" download>Download {esc(path.stem)}</a>. All plotted values come from the source-linked aggregates.</figcaption></figure>'
-        for path in final_figures
-        if path.suffix == ".svg"
-    )
+    final_sections += "".join(_figure_markup(path) for path in final_figures if path.suffix == ".svg")
     font_manifest = fonts(output)
     now = datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC")
     source_list = "".join(
@@ -1316,7 +1331,7 @@ def build_report(root, output, *, data_root=None):
 <section class="chapter" id="compression"><div class="section-heading"><h2>Compression evidence</h2><span class="protocol">Pretrained baseline</span></div><p>Export checks and fully judged ranking tests are recorded separately from the catalog effect under unknown relevance. These baseline comparisons use an archived lexical/LTR serving-candidate trace, with its order and query batches frozen. They do not evaluate a final learned or hybrid bundle.</p>{quant_html}<p class="note">“Not established” is a lack of equivalence evidence, not proof of a relevance loss. The coupled-unknown gate uses raw DCG units and one grade per shared product across both precisions. No completed distilled-model result is implied by a pretrained export.</p></section>
 <section class="chapter" id="final-evidence"><div class="section-heading"><h2>Frozen model comparisons</h2><span class="protocol">Aggregate evidence</span></div><p>Actual served FP32/int8 exports and original canonical KD twins are different numerical paths. Formal decisions below use the frozen family's declared runs. Protocol A success does not establish true catalog quality; plain and clustered units remain separate.</p>{final_sections}</section>
 <section class="chapter" id="campaign"><div class="section-heading"><h2>Research status</h2><span class="protocol">Evidence status</span></div><p>{esc(fit_text)} The planned student comparison includes augmented distillation, its matched label twin, a judged-only control, and target/field ablations across three seeds. Original canonical seed groups above disclose backend and recorded seed count. Their ranges are not query-cluster confidence intervals.</p>{seed_context}{stages}<p class="source-note">{source_research} · <a href="../docs/fragments/lab-student-full.md">Original student protocol and execution record</a></p><details><summary>What the labels and audit can support</summary><p>ESCI supplies human relevance grades, not clicks, purchases, prices or traffic. Exact-P@4 and Irrelevant@4 are offline proxies. {esc(audit_scope)}</p><p><a href="../results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md">Read the case audit</a> · <a href="../docs/design.md">Design and failure modes</a></p></details></section>
-<section class="chapter" id="reproduce"><div class="section-heading"><h2>Sources and reproduction</h2></div><p>This page is generated from aggregate JSON. It does not load models, relevance labels, per-query cases or raw request logs. Each linked snapshot below preserves the exact bytes and SHA-256 used for this build.</p><pre><code>uv run python scripts/build_results_page.py
+<section class="chapter" id="reproduce"><div class="section-heading"><h2>Sources and reproduction</h2></div><p>This page is generated from aggregate JSON. It does not load models, relevance labels, per-query cases or raw request logs. Each linked snapshot below preserves the exact bytes and SHA-256 used for this build.</p><pre tabindex="0" role="region" aria-label="Commands for a local report"><code>uv run python scripts/build_results_page.py
 uv run esci eval --B 10000
 uv run pytest -q -m "not data and not gpu"</code></pre><p class="note">The first command rebuilds this page. The evaluator refreshes dev aggregates. CPU reproduction and a completed baseline release do not complete the teacher/student campaign. Long jobs preserve explicit PARTIAL/DONE status.</p><p><a href="assets/evidence-index.json" download>Download the evidence index</a> · <a href="../docs/study/serving_runs.md">Actual serving-path run reproduction</a> · <a href="../docs/study/results_page.md">Page generation guide</a></p><ul class="source-list">{source_list}</ul><p class="credit">Implementation and this report generator are AI-agent written at the owner’s request. Agent-run measurements were executed by assistants. Independently reproduce and understand the work before presenting its conclusions as your own engineering judgment.</p></section></main></div><footer><span>Snapshot built {now}. Source timestamps and scopes are retained in the aggregates.</span><span><a href="assets/FONT-LICENSE.txt">DejaVu font copyright and license</a></span></footer></div></body></html>"""
     (output / "assets/report.css").write_text(CSS.strip() + "\n", encoding="utf-8")

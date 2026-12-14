@@ -687,6 +687,11 @@ def test_anchor_read_logs_one_line_and_writes_only_aggregates(sealed_world, caps
     results = sealed_world["root"] / "results"
     new = all_files(sealed_world["root"]) - before
     allowed = {sealed_world["ledger"], results / "anchors.json"}
+    # POSIX retains the empty coordination file after releasing the ledger lock.
+    ledger_lock = sealed_world["ledger"].with_suffix(".jsonl.lock")
+    if ledger_lock in new:
+        assert ledger_lock.read_bytes() == b""
+        allowed.add(ledger_lock)
     assert {p for p in new if p.name != ".anchors.lock"} == allowed
 
     saved = json.loads((results / "anchors.json").read_text(encoding="utf-8"))

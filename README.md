@@ -1,16 +1,30 @@
-# Hard-query product search on a CPU
+# ESCI Product Search
 
-> This public snapshot includes the implementation and study results. Local deployment captures and raw logs were omitted. Machine identifiers in retained evidence were anonymized. Historical checksums describe the original research artifacts.
+A shopper looking for red running shoes shouldn’t have to scroll past a red coffee mug. This project tests how often an irrelevant product appears in the first four results and how well a CPU search service can rank an entire catalog.
 
-Shopping search should put relevant products on the first screen, including hard queries with attributes or exclusions. This project implements catalog retrieval, LambdaMART, an optional int8 cross-encoder, and a corrected, tie-aware evaluation stack.
+**On 8,956 held-out queries**, the FP32 reranker reduced the share of judged lists with an irrelevant top-four result from **25.09% to 20.55%**. Full-list nDCG rose from **0.83653 to 0.86666**. The smaller model still fell short of the teacher. These are relevance judgments. The dataset contains no purchases or conversion data.
 
-**Local experiments completed November 17, 2026.** The full teacher and both fold teachers completed training and scoring. Excluded-fold FP32 targets cover **3,528,804 pairs** with checked coverage and zero teacher/scoring-query overlap. All **24 student fits**, their canonical dev/test score pairs and **seven three-seed development ablations** passed verification. [Student receipt](results/completion/final-receipts/student_evaluation.json)
+[Held-out comparisons](results/confirmatory/family1.md) · [Architecture](docs/design.md) · [Evaluator](src/esci_search/evaluator.py) · [Engineering portfolio](https://github.com/dongos-ai/engineering-portfolio)
 
-The final isolated CPU suite passed **2,286 tests**, with 152 data/GPU tests excluded and six expected failures. Ruff and desktop/mobile report checks passed. [Final verification](results/completion/final-verification.json)
+## Try the evaluator
 
-The fixed development rule selected distilled seed 3. Its teacher-retention gate failed and the label fallback stayed inactive. The v1 grid completed 27 quality tasks and 36 timing measurements. The selected K20, length-128 FP32 reference failed the quality screen. That recorded failure remains part of the completed experiment. [Student selection](results/student_checkpoint_selection.json) · [Operating grid](results/operating_point_selection.json)
+Run this from the repository root with Python 3.12. It uses only the standard library and the [project’s scoring code](scripts/ranking_demo.py). No installation, model weights or dataset download is needed.
 
-All **nine learned retrievers** embedded **1,215,854 products** per fit and completed **60 CPU follow-up stages**. The fixed rule selected mined seed 2, followed by Train-B ranker seed 3. Its ONNX query encoder passed the registered 256-query ANN probe with recall@500 **.9619** at efSearch 500. The immutable learned v2 bundle `8b8a2e35563449f890e547da` completed label-free serving runs for all 4,068 dev and 8,956 test queries, a Windows HTTP sweep and a Linux functional smoke test. [Retriever receipt](results/completion/final-receipts/retriever_evaluation.json) · [Final serving receipt](results/completion/final-receipts/final_serving_runs.json)
+```sh
+python scripts/ranking_demo.py
+```
+
+In the five-item example, moving the mug from fourth to fifth changes nDCG by just 0.00026. **Irrelevant@4** drops from 100% to 0%. If the last two products tie, each has a 50% chance of appearing on the first screen. The demo then reads the actual [published aggregates](results/confirmatory/family1.json) and checks the two reported differences.
+
+## How search works
+
+1. **Retrieve candidates.** [BM25](src/esci_search/retrieval_lexical.py) matches terms. [Dense retrieval](src/esci_search/retrieval_dense.py) finds similar products in an index of 1,215,854 items. Rank fusion combines the lists.
+2. **Rerank the shortlist.** LambdaMART scores the combined pool. The learned service sends the top 20 products to a distilled cross-encoder running on CPU.
+3. **Evaluate two questions separately.** Protocol A reranks products with known judgments. Protocol B searches the catalog, where most labels are unknown. The [catalog study](results/confirmatory/family2.md) reports bounds so unjudged products never silently count as irrelevant.
+
+[Download the project ZIP](https://github.com/dongos-ai/esci-product-search/archive/refs/heads/main.zip) and open `report/index.html` for the offline report. On GitHub, browse the [figures](results/figures/) or [reviewed query examples](results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md).
+
+**Scope and authorship.** AI agents wrote the implementation after the initial scaffold at the owner’s request and ran the experiments marked as agent-run. This public copy includes code, aggregate results and reports. It omits raw data, trained bundles, local captures and some logs. Machine paths were anonymized, so historical checksums describe the original artifacts. [Development record](docs/architecture.md)
 
 ## Held-out results
 
@@ -31,6 +45,17 @@ The FP32 operating-point student retained **66.6%** of the teacher's nDCG gain o
 The learned dense retriever improved clustered catalog DCG@10's lower endpoint by **+.05633** against base dense retrieval, with a corroborating upper-endpoint change of **+.05864**. The full v2 pipeline improved the lower endpoint by **+.15047** against BM25, with simultaneous 97.5% interval **[+.13283, +.16832]** and upper-endpoint change **+.14574**. Both formal lower-endpoint comparisons passed Holm adjustment at p=.0004. The upper endpoints provide descriptive corroboration. Incomplete catalog judgments limit the identifiable true-gain ordering. [Family 2](results/confirmatory/family2.md)
 
 The power artifact preserves frozen **development-based detectability**, registered margins and query populations. Its MDD values describe sensitivity under those assumptions. Public starting-checkpoint exposure to ESCI remains unresolved. [Power](results/power.json) · [Model provenance](docs/model-provenance.md)
+
+<details>
+<summary>Training history, development results and serving measurements</summary>
+
+**Original experiments completed November 17, 2026.** The full teacher and both fold teachers completed training and scoring. Excluded-fold FP32 targets cover **3,528,804 pairs** with checked coverage and zero teacher/scoring-query overlap. All **24 student fits**, their canonical dev/test score pairs and **seven three-seed development ablations** passed verification. [Student receipt](results/completion/final-receipts/student_evaluation.json)
+
+The original isolated CPU suite passed **2,286 tests**, with 152 data/GPU tests excluded and six expected failures. Ruff and desktop/mobile report checks passed. [Final verification](results/completion/final-verification.json)
+
+The fixed development rule selected distilled seed 3. Its teacher-retention gate failed and the label fallback stayed inactive. The v1 grid completed 27 quality tasks and 36 timing measurements. The selected K20, length-128 FP32 reference failed the quality screen. That recorded failure remains part of the completed experiment. [Student selection](results/student_checkpoint_selection.json) · [Operating grid](results/operating_point_selection.json)
+
+All **nine learned retrievers** embedded **1,215,854 products** per fit and completed **60 CPU follow-up stages**. The fixed rule selected mined seed 2, followed by Train-B ranker seed 3. Its ONNX query encoder passed the registered 256-query ANN probe with recall@500 **.9619** at efSearch 500. The immutable learned v2 bundle `8b8a2e35563449f890e547da` completed label-free serving runs for all 4,068 dev and 8,956 test queries, a Windows HTTP sweep and a Linux functional smoke test. [Retriever receipt](results/completion/final-receipts/retriever_evaluation.json) · [Final serving receipt](results/completion/final-receipts/final_serving_runs.json)
 
 ## Measured dev results
 
@@ -53,7 +78,7 @@ All candidate-reranking rows use **4,068 development queries** and corrected lin
 | Fused-pool LambdaMART, median-dev seed 2 | .8265 | .5733 | .2750 |
 | Fine-tuned four-class teacher, seed 1 | .8807 | .6721 | .1983 |
 
-The [teacher dev gate](results/teacher-gate-dev.json) passes against the strongest zero-shot reranker: full-list nDCG difference **+.0249**, paired 95% query-cluster interval **[+.0214,+.0285]**. This is conditional on the fitted teacher and development selection. [The results page](report/index.html) separates these comparisons from catalog retrieval, serving capacity and incomplete experiments.
+The [teacher dev gate](results/teacher-gate-dev.json) passes against the strongest zero-shot reranker: full-list nDCG difference **+.0249**, paired 95% query-cluster interval **[+.0214,+.0285]**. This is conditional on the fitted teacher and development selection. The [offline report source](report/index.html) separates these comparisons from catalog retrieval, serving capacity and incomplete experiments.
 
 Negation-feature dev gains are +.00474 / +.00530 / +.00441 nDCG across the three matched seeds. The registered secondary slice comparison also found a lower violation@1 rate for the fixed negation model. The raw-title cosine feature model remains a separate candidate-only experiment. BGE's training-data provenance leaves possible ESCI exposure unresolved. [Secondary slice results](results/confirmatory/family1.md)
 
@@ -77,14 +102,30 @@ The final dev funnel is an offline stage diagnostic. A parallel lexical branch a
 
 [200 reviewed dev cases](results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md) contain 150 LambdaMART losses and 50 wins against tuned BM25. Four assistants inspected the supplied product/grade evidence; this is not independent human adjudication. Counts describe the stratified sample. [Standalone figures](results/figures/) include the current dev ladder, seed spread, catalog bounds, HTTP tradeoff and a clearly synthetic 2,000-replicate A/A check.
 
+</details>
+
 ## Run it
 
-Run these commands from the repository root. Python 3.12 and [uv](https://docs.astral.sh/uv/) are used. Data/models/bundles live outside git under `ESCI_DATA`, default `~/esci-data`. The dataset download is approximately 1.16 GB; indexes/models require additional space.
+The full environment uses Python 3.12 and [uv](https://docs.astral.sh/uv/). From the repository root, install the locked dependencies and run the CPU suite.
 
-```powershell
+```sh
 uv python install 3.12
 uv sync --all-extras --frozen
-uv run esci reproduce --max-minutes 8
+uv run --no-sync python -m pytest -q -m "not data and not gpu"
+```
+
+**Apple Silicon.** If LightGBM cannot load `libomp.dylib`, or importing FAISS and PyTorch together stops the process, point this command at one OpenMP runtime from the synced environment.
+
+```sh
+DYLD_LIBRARY_PATH="$PWD/.venv/lib/python3.12/site-packages/torch/lib" .venv/bin/python -m pytest -q -m "not data and not gpu"
+```
+
+### Rebuild the CPU baseline
+
+The following step downloads approximately 1.16 GB of ESCI data and builds local indexes. Free space is also needed for models and intermediate files. Set `ESCI_DATA` to choose the working directory. It defaults to `~/esci-data`.
+
+```sh
+uv run --no-sync esci reproduce --max-minutes 8
 ```
 
 Repeat the same command after `PARTIAL`. It checkpoints completed stages and resumes unfinished indexing/tuning. `DONE` means the **CPU baseline + LambdaMART release**, not the separate GPU research campaign. First-time data preparation and one training stage can exceed the soft budget.
@@ -92,26 +133,19 @@ Repeat the same command after `PARTIAL`. It checkpoints completed stages and res
 For an existing installation:
 
 ```powershell
-uv run esci eval --B 10000
-uv run pytest -q -m "not data and not gpu"
-uv run esci bundle --ltr "$HOME/esci-data/models/L5/lexical-s1.txt"
+uv run --no-sync esci eval --B 10000
+uv run --no-sync esci bundle --ltr "$HOME/esci-data/models/L5/lexical-s1.txt"
 ```
 
 The bundle command prints an absolute directory. Seed 1 is the median-dev lexical seed after the controlled-vocabulary fix. Use the printed directory here:
 
 ```powershell
-uv run esci search --bundle "ABSOLUTE_BUNDLE_DIRECTORY" "red running shoes" --k 5
-uv run esci serve --bundle "ABSOLUTE_BUNDLE_DIRECTORY" --port 8000
-uv run esci benchmark --bundle "ABSOLUTE_BUNDLE_DIRECTORY" --queries 100
+uv run --no-sync esci search --bundle "ABSOLUTE_BUNDLE_DIRECTORY" "red running shoes" --k 5
+uv run --no-sync esci serve --bundle "ABSOLUTE_BUNDLE_DIRECTORY" --port 8000
+uv run --no-sync esci benchmark --bundle "ABSOLUTE_BUNDLE_DIRECTORY" --queries 100
 ```
 
-To serve the completed learned bundle on this checkout, read its verified path from the final status record.
-
-```powershell
-$finalBundle = (Get-Content results/completion/status.json -Raw | ConvertFrom-Json).final_bundle.path
-uv run esci search --bundle $finalBundle "red running shoes" --k 5
-uv run esci serve --bundle $finalBundle --port 8000
-```
+The [original serving record](results/completion/status.json) lists anonymized paths on the research machine. Supply a bundle you built locally. The released baseline runs lexical retrieval and LambdaMART. The learned v2 bundle and weights are outside this snapshot.
 
 Open [the local API demo](http://127.0.0.1:8000/docs), or POST `{"query":"red running shoes","k":5}` to `/search`. `/health` identifies the bundle; `/metrics` exposes aggregate counts without query text. The server binds to loopback, accepts one active search and returns 429 at capacity.
 
@@ -149,14 +183,14 @@ Long model/index jobs use `--max-minutes` and report `PARTIAL` or `DONE`. Every 
 
 ## Reproduction and follow-ups
 
-The cached CPU reproduction completed all 16 stages in a byte-identical private source tree with physical input copies. Verification covered 91 cached numeric runs and preserved the original 148,400-file protected union. The receipt scopes this result to cached lexical/LTR reproduction and copied neural numeric evidence. [Reproduction receipt](results/completion/final-receipts/source_reproduction.json)
+The original cached CPU reproduction completed all 16 stages in a byte-identical private source tree with physical input copies. Verification covered 91 cached numeric runs and preserved the original 148,400-file protected union. The receipt scopes this result to cached lexical/LTR reproduction and copied neural numeric evidence. [Reproduction receipt](results/completion/final-receipts/source_reproduction.json)
 
-Docker image builds, paid cloud deployment and Hugging Face Hub publication remain unrun and require separate authorization. Optional TREC and paid-judge studies remain outside this local campaign. Independent human adjudication and shopper-impact experiments are follow-ups. [Local completion and optional work](docs/remaining-experiments.md)
+The measurements cover local serving. Cloud deployment, public model hosting, independent human adjudication and shopping experiments remain outside this study. [Experiment scope](docs/remaining-experiments.md)
 
-## Design and authorship
+## Design notes
 
-[Design and failure modes](docs/design.md), [interview guide](docs/interview.md), [architecture](docs/architecture.md), and [study guides](docs/study/) explain the decisions and limitations.
+[Failure modes](docs/design.md) · [Architecture and provenance](docs/architecture.md) · [Study guides](docs/study/) · [Evaluation record](results/completion/evaluation.md)
 
-Implementation after scaffold commit `a1dbb6f`, including this continuation, is **AI-agent written at the owner's request**. Measurements marked agent-run were executed by an assistant. The stale hand-written-by-you claims were removed. Understand and independently reproduce the work before representing it as your own engineering judgment.
+The anonymized [retriever selection plan](results/retriever_prospective_selection.json) retains the original digest. The production loader rejects this modified copy, as it should. Tests check that refusal separately from the positive path using a locally pinned test fixture. Rebuilding the baseline does not authorize another read of sealed research labels.
 
 Sources: [Amazon ESCI](https://github.com/amazon-science/esci-data) (Apache-2.0; consult current data-use terms), [LightGBM parameters](https://lightgbm.readthedocs.io/en/latest/Parameters.html), [FAISS](https://github.com/facebookresearch/faiss), [ONNX Runtime quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html), [Sentence Transformers](https://www.sbert.net/).

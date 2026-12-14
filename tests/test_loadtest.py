@@ -17,6 +17,22 @@ def module():
     return importlib.import_module("esci_search.loadtest")
 
 
+def test_process_memory_counters_match_the_host(monkeypatch):
+    import sys
+
+    if sys.platform == "win32":
+        counters = module().memory_usage()
+        assert counters["peak_working_set_bytes"] >= counters["working_set_bytes"] > 0
+        return
+
+    import resource
+    from types import SimpleNamespace
+
+    monkeypatch.setattr(resource, "getrusage", lambda who: SimpleNamespace(ru_maxrss=1234))
+    expected = 1234 if sys.platform == "darwin" else 1234 * 1024
+    assert module().memory_usage() == {"peak_rss_bytes": expected}
+
+
 def test_topology_uses_verified_siblings_and_fails_when_pair_unavailable():
     load = module()
     records = []

@@ -25,6 +25,8 @@ uv run --no-sync python -m http.server 8001 --bind 127.0.0.1
 Open `http://127.0.0.1:8001/report-local/`. Serving from the repository root keeps the source and
 method links usable. No JavaScript, tracking, external fonts or network data fetch is needed.
 
+With `report/SHA256SUMS` present, the generator defaults to `report-local/` so that a rebuild keeps the published evidence intact. In a research checkout without that manifest the default remains `report/`. An explicit `--out` overrides the default.
+
 The generator accepts `--root`, `--out` and `--data-root`. ESCI_DATA supplies the default data
 root, otherwise `~/esci-data`. Optional compression reports come from
 `artifacts/student/baseline-quality/len{32,64,128}/`; absence produces an explicit missing state.

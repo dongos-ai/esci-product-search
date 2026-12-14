@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -125,6 +126,34 @@ def test_external_data_is_escaped_and_cannot_create_script_or_unsafe_link(eviden
     html = (target / "index.html").read_text(encoding="utf-8")
     assert "<script" not in html.lower() and 'href="javascript:' not in html
     assert "&lt;script&gt;" in html
+
+
+@pytest.mark.parametrize(
+    ("published", "override", "directory"),
+    [(True, None, "report-local"), (False, None, "report"), (True, "preview", "preview")],
+)
+def test_cli_keeps_published_evidence_separate(
+    evidence, tmp_path, monkeypatch, capsys, published, override, directory
+):
+    published_dir = evidence / "report"
+    if published:
+        published_dir.mkdir()
+        (published_dir / "SHA256SUMS").write_text("manifest", encoding="utf-8")
+        (published_dir / "index.html").write_bytes(b"archived evidence")
+    argv = ["build_results_page.py", "--root", str(evidence), "--data-root", str(tmp_path / "absent")]
+    if override:
+        argv.extend(["--out", str(evidence / override)])
+    monkeypatch.setattr(sys, "argv", argv)
+    module().main()
+    output = Path(json.loads(capsys.readouterr().out)["output"])
+    assert output == evidence / directory
+    page = (output / "index.html").read_text(encoding="utf-8")
+    assert "--out report-local" in page
+    assert 'as="font"' not in page  # File URLs reject cross-origin font preloads.
+    assert 'href="assets/report.css"' in page
+    if published:
+        assert (published_dir / "index.html").read_bytes() == b"archived evidence"
+        assert {entry.name for entry in published_dir.iterdir()} == {"index.html", "SHA256SUMS"}
 
 
 def test_fonts_are_self_hosted_and_preserve_entire_embedded_license(evidence, tmp_path):

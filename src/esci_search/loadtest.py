@@ -209,6 +209,14 @@ def cap_memory(gib: int = 16) -> dict:
 
 
 def memory_usage() -> dict:
+    """Report only counters the host can measure. The capped HTTP trial still requires Windows."""
+    if sys.platform != "win32":
+        import resource
+
+        # getrusage reports bytes on macOS and KiB on Linux.
+        peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        return {"peak_rss_bytes": peak if sys.platform == "darwin" else peak * 1024}
+
     from ctypes import wintypes as w
 
     class Counters(ctypes.Structure):

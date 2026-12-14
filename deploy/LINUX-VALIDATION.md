@@ -75,7 +75,7 @@ harness repair binds a fresh guest nonce through the exact readiness digest and 
 ten-second freshness with each platform's monotonic clock. Nine synthetic tests passed
 before the successful rerun. Windows answered readiness in 16 ms, and the guest reached
 the load check in 1.599 s. Frozen runtime, dependency and bundle hashes stayed unchanged.
-[Harness and required evidence](validation/final-selected-linux-smoke/README.md).
+The public snapshot includes the [final smoke-test receipt](../results/completion/final-linux-smoke-v2-8b8a2e35563449f890e547da.json). The local harness is private.
 
 The same final bundle completed a separate local Windows HTTP load test. WSL evidence
 covers functionality and enforced resource/isolation checks. Docker build/pull, container

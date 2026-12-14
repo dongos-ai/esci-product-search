@@ -161,11 +161,34 @@ def test_namespaced_dense_writer_batches_actual_ann_queries_and_resumes_without_
         module().write_dense_run(**{**kwargs, "system": "B-dense"})
 
 
-def test_prospective_loader_rejects_even_consistently_rehashed_procedure_changes(tmp_path):
+def test_anonymized_plan_cannot_authorize_a_frozen_run():
     from esci_search import config
     from esci_search import retrieval_dense as dense
 
     path = config.REPO_ROOT / "results/retriever_prospective_selection.json"
+    plan = dense._read(path)
+    assert plan.pop("identity") == module().PROSPECTIVE_ID
+    assert dense._identity(plan) == PUBLIC_PLAN_DIGEST
+    with pytest.raises(ValueError, match="frozen prospective procedure identity changed"):
+        module().load_prospective(path)
+
+
+# Machine paths in the published copy changed its digest. Keep the historical identity
+# in production and use a separate pin only inside the positive loader test below.
+PUBLIC_PLAN_DIGEST = "bf5249c0c1a7a10d0fb2b2f2f89f7d5ae96bd58bba435b210a5c69f01e9783d8"
+
+
+def test_prospective_loader_rejects_even_consistently_rehashed_procedure_changes(
+    tmp_path, monkeypatch
+):
+    from esci_search import config
+    from esci_search import retrieval_dense as dense
+
+    plan = dense._read(config.REPO_ROOT / "results/retriever_prospective_selection.json")
+    path = tmp_path / "fixture.json"
+    plan["identity"] = PUBLIC_PLAN_DIGEST
+    path.write_text(json.dumps(plan))
+    monkeypatch.setattr(module(), "PROSPECTIVE_ID", PUBLIC_PLAN_DIGEST)
     loaded = module().load_prospective(path)
     assert loaded["quality_fit_count"] == 9
     assert loaded["identity"] == module().PROSPECTIVE_ID

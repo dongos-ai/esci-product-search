@@ -121,7 +121,7 @@ disagreed. Both failure receipts remain preserved. The supplemental harness now 
 the exact readiness nonce to the Windows memory response and enforces ten-second
 freshness with local monotonic clocks. Nine synthetic harness tests passed before the
 successful rerun. The frozen runtime, dependencies and model bundle retained their hashes.
-[Harness](validation/final-selected-linux-smoke/README.md).
+The public snapshot omits the local harness. The [Linux validation notes](LINUX-VALIDATION.md) describe the checks.
 
 The same bundle completed the Windows HTTP load test at 1/2/5 offered QPS and closed
 concurrency 1/2/5, with rejection counts and success-conditional latency in the report.

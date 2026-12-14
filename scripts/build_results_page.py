@@ -1127,7 +1127,7 @@ def build_report(root, output, *, data_root=None):
     students, teachers = research.get("student_fits", {}), research.get("teacher_fits", {})
     fit_text = f"Teacher fits: {teachers.get('complete', 'Not recorded')} of {teachers.get('planned', 'Not recorded')}. Student fits: {students.get('complete', 'Not recorded')} of {students.get('planned', 'Not recorded')} complete; {students.get('partial', 'Not recorded')} partial."
     if any(families):
-        held = "Recorded held-out family aggregates appear below. Decisions remain conditional on the frozen checkpoints, registered populations and development trial counts."
+        held = "The held-out comparisons use fixed model checkpoints and prespecified query groups. Interpret the results in light of how many configurations were tried during development."
     elif research.get("confirmatory_families_read"):
         held = (
             "Recorded confirmatory families: "
@@ -1317,12 +1317,12 @@ def build_report(root, output, *, data_root=None):
     if ledger is not None:
         cost_text += f" The ledger snapshot records {number(ledger, 2)} closed-job GPU wall hours as of {esc(cost.get('as_of_utc', 'its recorded timestamp'))}; overlapping training summaries must not be added to that total."
     standfirst = (
-        "Development and frozen-family evidence from Amazon ESCI: judged-candidate reranking, catalog bounds and local CPU serving."
+        "How often does an irrelevant product reach the top four? This Amazon ESCI study tests ranking on judged lists, retrieval across the catalog and response times on a local CPU."
         if any(families)
-        else "Development evidence from Amazon ESCI: judged-candidate reranking, catalog retrieval and a CPU serving baseline."
+        else "This development study uses Amazon ESCI to test product ranking, catalog retrieval and a local CPU baseline."
     )
     document = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="description" content="Source-linked aggregate research evidence for Amazon ESCI search: judged reranking, catalog bounds, frozen comparisons and CPU capacity."><title>Hard-query product search — evidence report</title><link rel="stylesheet" href="assets/report.css"><link rel="preload" href="assets/DejaVuSans.woff" as="font" type="font/woff" crossorigin></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="description" content="Source-linked aggregate research evidence for Amazon ESCI search: judged reranking, catalog bounds, frozen comparisons and CPU capacity."><title>Hard-query product search — evidence report</title><link rel="stylesheet" href="assets/report.css"></head>
 <body><a class="skip" href="#main">Skip to evidence</a><div class="frame"><header class="masthead"><a class="wordmark" href="#overview">ESCI search<small>Local research evidence</small></a><a href="../README.md">Repository guide</a></header><div class="layout"><aside class="contents"><nav aria-label="Report contents"><a href="#overview">Evidence snapshot</a><a href="#protocol-a">Judged reranking</a><a href="#protocol-b">Catalog retrieval</a><a href="#capacity">CPU capacity</a><a href="#compression">Compression</a><a href="#final-evidence">Frozen comparisons</a><a href="#campaign">Research status</a><a href="#reproduce">Sources &amp; reproduction</a></nav><p class="reading-note">Protocol A fixes the judged candidates.<br>Protocol B searches the catalog.</p></aside>
 <main id="main"><section class="opening" id="overview"><h1>Hard-query product search</h1><p class="standfirst">{esc(standfirst)}</p><div class="status-line"><strong>{campaign_heading}</strong>{esc(held)}<span class="fit-counts">{esc(fit_text)}</span></div><p class="note">This is a static research report. {esc(catalog_scope)} Development data selected configurations; the tables below do not establish conversion lift, production traffic performance or a cloud SLA.</p></section>
 <section class="chapter" id="protocol-a"><div class="section-heading"><h2>Judged-candidate reranking</h2><span class="protocol">Protocol A</span></div><p>Every system reranks the same judged candidate lists. Full-list nDCG measures ordering inside that pool; it does not measure whether catalog retrieval finds those products.</p><p class="note">{esc(evaluation.get("n_queries", "Not recorded"))} development queries. Query-cluster uncertainty and training-seed variation are distinct; all dev comparisons are selection-affected.</p>{table_a(a_data)}<p class="source-note">{source_a} · {sources.link("results/l3_dev_full.json", "Additional zero-shot runs")} · {source_aug} · {source_teacher}</p>{teacher_finding}{a_negative}<p class="note">Public BGE weights have unresolved ESCI pretraining exposure. The cosine-feature LTR is a candidate-only experiment and cannot be substituted for a different catalog encoder without a compatibility check.</p></section>
@@ -1331,9 +1331,8 @@ def build_report(root, output, *, data_root=None):
 <section class="chapter" id="compression"><div class="section-heading"><h2>Compression evidence</h2><span class="protocol">Pretrained baseline</span></div><p>Export checks and fully judged ranking tests are recorded separately from the catalog effect under unknown relevance. These baseline comparisons use an archived lexical/LTR serving-candidate trace, with its order and query batches frozen. They do not evaluate a final learned or hybrid bundle.</p>{quant_html}<p class="note">“Not established” is a lack of equivalence evidence, not proof of a relevance loss. The coupled-unknown gate uses raw DCG units and one grade per shared product across both precisions. No completed distilled-model result is implied by a pretrained export.</p></section>
 <section class="chapter" id="final-evidence"><div class="section-heading"><h2>Frozen model comparisons</h2><span class="protocol">Aggregate evidence</span></div><p>Actual served FP32/int8 exports and original canonical KD twins are different numerical paths. Formal decisions below use the frozen family's declared runs. Protocol A success does not establish true catalog quality; plain and clustered units remain separate.</p>{final_sections}</section>
 <section class="chapter" id="campaign"><div class="section-heading"><h2>Research status</h2><span class="protocol">Evidence status</span></div><p>{esc(fit_text)} The planned student comparison includes augmented distillation, its matched label twin, a judged-only control, and target/field ablations across three seeds. Original canonical seed groups above disclose backend and recorded seed count. Their ranges are not query-cluster confidence intervals.</p>{seed_context}{stages}<p class="source-note">{source_research} · <a href="../docs/fragments/lab-student-full.md">Original student protocol and execution record</a></p><details><summary>What the labels and audit can support</summary><p>ESCI supplies human relevance grades, not clicks, purchases, prices or traffic. Exact-P@4 and Irrelevant@4 are offline proxies. {esc(audit_scope)}</p><p><a href="../results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md">Read the case audit</a> · <a href="../docs/design.md">Design and failure modes</a></p></details></section>
-<section class="chapter" id="reproduce"><div class="section-heading"><h2>Sources and reproduction</h2></div><p>This page is generated from aggregate JSON. It does not load models, relevance labels, per-query cases or raw request logs. Each linked snapshot below preserves the exact bytes and SHA-256 used for this build.</p><pre tabindex="0" role="region" aria-label="Commands for a local report"><code>uv run python scripts/build_results_page.py
-uv run esci eval --B 10000
-uv run pytest -q -m "not data and not gpu"</code></pre><p class="note">The first command rebuilds this page. The evaluator refreshes dev aggregates. CPU reproduction and a completed baseline release do not complete the teacher/student campaign. Long jobs preserve explicit PARTIAL/DONE status.</p><p><a href="assets/evidence-index.json" download>Download the evidence index</a> · <a href="../docs/study/serving_runs.md">Actual serving-path run reproduction</a> · <a href="../docs/study/results_page.md">Page generation guide</a></p><ul class="source-list">{source_list}</ul><p class="credit">Implementation and this report generator are AI-agent written at the owner’s request. Agent-run measurements were executed by assistants. Independently reproduce and understand the work before presenting its conclusions as your own engineering judgment.</p></section></main></div><footer><span>Snapshot built {now}. Source timestamps and scopes are retained in the aggregates.</span><span><a href="assets/FONT-LICENSE.txt">DejaVu font copyright and license</a></span></footer></div></body></html>"""
+<section class="chapter" id="reproduce"><div class="section-heading"><h2>Sources and reproduction</h2></div><p>This page is generated from aggregate JSON. It does not load models, relevance labels, per-query cases or raw request logs. Each linked snapshot below preserves the exact bytes and SHA-256 used for this build.</p><pre tabindex="0" role="region" aria-label="Commands for a local report"><code>uv sync --all-extras --frozen
+uv run --no-sync python scripts/build_results_page.py --out report-local</code></pre><p class="note">These commands write a separate report using the aggregates in this checkout. Missing inputs can change the source count or research status. Building a report does not run model training or evaluation.</p><p><a href="assets/evidence-index.json" download>Download the evidence index</a> · <a href="../docs/study/serving_runs.md">Actual serving-path run reproduction</a> · <a href="../docs/study/results_page.md">Page generation guide</a></p><ul class="source-list">{source_list}</ul><p class="credit">Implementation and this report generator are AI-agent written at the owner’s request. Agent-run measurements were executed by assistants. Independently reproduce and understand the work before presenting its conclusions as your own engineering judgment.</p></section></main></div><footer><span>Snapshot built {now}. Source timestamps and scopes are retained in the aggregates.</span><span><a href="assets/FONT-LICENSE.txt">DejaVu font copyright and license</a></span></footer></div></body></html>"""
     (output / "assets/report.css").write_text(CSS.strip() + "\n", encoding="utf-8")
     temporary = output / "index.html.part"
     temporary.write_bytes(document.encode("utf-8"))
@@ -1380,14 +1379,23 @@ uv run pytest -q -m "not data and not gpu"</code></pre><p class="note">The first
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--out", type=Path)
+    parser.add_argument(
+        "--out",
+        type=Path,
+        help="Output directory. Defaults to report-local beside a published report, otherwise report.",
+    )
     parser.add_argument("--data-root", type=Path)
     args = parser.parse_args()
-    result = build_report(args.root, args.out or args.root / "report", data_root=args.data_root)
+    output = args.out
+    if output is None:
+        # The anonymized distribution cannot regenerate all original research receipts.
+        published = (args.root / "report" / "SHA256SUMS").is_file()
+        output = args.root / ("report-local" if published else "report")
+    result = build_report(args.root, output, data_root=args.data_root)
     print(
         json.dumps(
             {
-                "output": str(args.out or args.root / "report"),
+                "output": str(output),
                 "sources": len(result["sources"]),
                 "fonts": len(result["fonts"]),
             },

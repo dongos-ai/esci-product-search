@@ -7,6 +7,7 @@ __pycache__/
 # ONNX external-data files: ORT's quant_pre_process writes a UUID-named one into the cwd.
 *.data
 runs/
+/report-local/
 
 # Data lives outside the repo (ESCI_DATA, default ~/esci-data). Never commit it.
 data/

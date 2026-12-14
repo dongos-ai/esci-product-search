@@ -31,6 +31,13 @@ def test_static_charts_have_unique_accessible_names_and_keyboard_focus():
         names.add(label)
 
 
+def test_downloaded_report_can_open_offline_and_rebuild_separately():
+    page = (REPORT / "index.html").read_text(encoding="utf-8")
+    assert 'as="font"' not in page  # File URLs reject cross-origin font preloads.
+    assert 'href="assets/report.css"' in page
+    assert "--out report-local" in page
+
+
 def test_public_snapshot_matches_distributed_checksums():
     manifest = REPORT / "SHA256SUMS"
     indexed = {}

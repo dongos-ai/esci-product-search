@@ -22,7 +22,7 @@ In the five-item example, moving the mug from fourth to fifth changes nDCG by ju
 2. **Rerank the shortlist.** LambdaMART scores the combined pool. The learned service sends the top 20 products to a distilled cross-encoder running on CPU.
 3. **Evaluate two questions separately.** Protocol A reranks products with known judgments. Protocol B searches the catalog, where most labels are unknown. The [catalog study](results/confirmatory/family2.md) reports bounds so unjudged products never silently count as irrelevant.
 
-[Download the project ZIP](https://github.com/dongos-ai/esci-product-search/archive/refs/heads/main.zip) and open `report/index.html` for the offline report. On GitHub, browse the [figures](results/figures/) or [reviewed query examples](results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md).
+[Download the project ZIP](https://github.com/dongos-ai/esci-product-search/archive/refs/heads/main.zip) and open `report/index.html` for the offline report. You can [verify the public files](docs/study/results_page.md#inspect-the-public-snapshot) separately from the archived research receipts. On GitHub, browse the [figures](results/figures/) or [reviewed query examples](results/error_analysis/L5-lambdamart-s1-vs-L1-bm25-tuned-v2.md).
 
 **Scope and authorship.** AI agents wrote the implementation after the initial scaffold at the owner’s request and ran the experiments marked as agent-run. This public copy includes code, aggregate results and reports. It omits raw data, trained bundles, local captures and some logs. Machine paths were anonymized, so historical checksums describe the original artifacts. [Development record](docs/architecture.md)
 

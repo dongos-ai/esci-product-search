@@ -1,16 +1,28 @@
 # Build the local evidence report
 
+## Inspect the public snapshot
+
+Open [the offline report](../../report/index.html) in a local browser. On a narrow screen, press Tab until a chart receives focus, then use the horizontal arrow keys to scroll. A visible outline marks the focused chart.
+
+The [historical evidence index](../../report/assets/evidence-index.json) describes the original research build. This repository contains anonymized artifacts. Of its 54 evidence snapshots, 27 have different bytes from their historical digests. The chart markup and report generator also changed for keyboard accessibility. The original index and study measurements are preserved. The historical source hashes should not be used to authenticate the edited files.
+
+The [public checksums](../../report/SHA256SUMS) cover the distributed report, its assets and the current generator. From the repository root on Linux, run `sha256sum -c report/SHA256SUMS`. On macOS, run `shasum -a 256 -c report/SHA256SUMS`. This verifies the local files against the public manifest. It cannot reproduce the private training run.
+
+## Generate a new report
+
+Install the full project extras using the [repository setup instructions](../../README.md) first. The commands below write to a separate directory. A fresh build reflects the inputs available in this checkout. It can include fewer sources and show different verification statuses because the public snapshot omits local artifacts. Keep the distributed report to inspect the original study results.
+
 Agent-written. The static page is a research report, not a live search demo. It reads only
 small aggregate JSON: the dev ladder, hybrid/fused-pool results, campaign status, the selected
 HTTP aggregate, cost snapshot, catalog audit and optional pretrained compression aggregates.
 It never loads models, raw query/label rows or request logs.
 
 ```powershell
-uv run python scripts/build_results_page.py
-uv run python -m http.server 8001 --bind 127.0.0.1
+uv run --no-sync python scripts/build_results_page.py --out report-local
+uv run --no-sync python -m http.server 8001 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8001/report/`. Serving from the repository root keeps the source and
+Open `http://127.0.0.1:8001/report-local/`. Serving from the repository root keeps the source and
 method links usable. No JavaScript, tracking, external fonts or network data fetch is needed.
 
 The generator accepts `--root`, `--out` and `--data-root`. ESCI_DATA supplies the default data
@@ -35,8 +47,8 @@ embedded copyright (nameID0) and license (nameID13) for both faces. No font down
 Focused checks:
 
 ```powershell
-uv run pytest tests/test_results_page.py -q
-uv run ruff check scripts/build_results_page.py tests/test_results_page.py
+uv run --no-sync pytest tests/test_results_page.py -q
+uv run --no-sync ruff check scripts/build_results_page.py tests/test_results_page.py
 ```
 
 Browser review should check desktop/mobile reading order, keyboard navigation, table scrolling,

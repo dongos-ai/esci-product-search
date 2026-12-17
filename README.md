@@ -2,7 +2,7 @@
 
 A shopper looking for red running shoes shouldn’t have to scroll past a red coffee mug. This project tests how often an irrelevant product appears in the first four results and how well a CPU search service can rank an entire catalog.
 
-**On 8,956 held-out queries**, the FP32 reranker reduced the share of judged lists with an irrelevant top-four result from **25.09% to 20.55%**. Full-list nDCG rose from **0.83653 to 0.86666**. The smaller model still fell short of the teacher. These are relevance judgments. The dataset contains no purchases or conversion data.
+**On 8,956 held-out queries**, the FP32 reranker reduced the share of judged lists with an irrelevant top-four result from **25.09% to 20.55%**. Full-list nDCG rose from **0.83653 to 0.86666**. The student kept **66.6% of the teacher’s nDCG gain** over tuned BM25. These are relevance judgments. The dataset contains no purchases or conversion data.
 
 [Held-out comparisons](results/confirmatory/family1.md) · [Architecture](docs/design.md) · [Evaluator](src/esci_search/evaluator.py) · [Engineering portfolio](https://github.com/dongos-ai/engineering-portfolio)
 
@@ -14,7 +14,17 @@ Run this from the repository root with Python 3.12. It uses only the standard li
 python scripts/ranking_demo.py
 ```
 
-In the five-item example, moving the mug from fourth to fifth changes nDCG by just 0.00026. **Irrelevant@4** drops from 100% to 0%. If the last two products tie, each has a 50% chance of appearing on the first screen. The demo then reads the actual [published aggregates](results/confirmatory/family1.json) and checks the two reported differences.
+In the five-item example, moving the mug from fourth to fifth changes nDCG by just 0.00026. **Irrelevant@4** drops from 100% to 0%. If the last two products tie, each has a 50% chance of appearing on the first screen. The demo then compares the [registered results](results/confirmatory/family1.json) with the per-system scores.
+
+### How much quality survived distillation?
+
+| Judged candidates | Full-list nDCG ↑ | Gain over tuned BM25 |
+|---|---:|---:|
+| Tuned BM25 | 0.83653 | — |
+| FP32 student | 0.86666 | +0.03013 |
+| Teacher | 0.88179 | +0.04526 |
+
+Divide the student’s gain by the teacher’s gain using unrounded scores. That gives **66.6%**. The student trailed the teacher by 0.01512, more than the allowed 0.004884, so it failed the [noninferiority test](results/confirmatory/family1.md) (F1.4). The separate [catalog evaluation](results/confirmatory/family2.md) accounts for missing labels.
 
 ## How search works
 

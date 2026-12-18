@@ -10,10 +10,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from esci_search.evaluator import evaluate
+from esci_search.evaluator import GAINS, dcg, evaluate
 
 
-def example() -> None:
+def mug_examples():
+    """Return scores from the same evaluator used in the study."""
     query = "red running shoes"
     labels = {
         "red trainers": "E",
@@ -22,7 +23,6 @@ def example() -> None:
         "red running shoes": "E",
         "red coffee mug": "I",
     }
-    print(f'Synthetic query: "{query}"')
     for name, mug_score in (("Mug in fourth", 2.5), ("Tie for fourth", 2), ("Mug in fifth", 1)):
         scores = {
             "red trainers": 5,
@@ -32,7 +32,13 @@ def example() -> None:
             "red coffee mug": mug_score,
         }
         row = evaluate({query: scores}, {query: labels})[query]
-        print(f"{name:16} nDCG {row['ndcg']:.5f}   Irrelevant@4 {row['irrelevant@4']:.0%}")
+        yield name, row["ndcg"], row["irrelevant@4"]
+
+
+def example() -> None:
+    print('Synthetic query: "red running shoes"')
+    for name, ndcg, irrelevant in mug_examples():
+        print(f"{name:16} nDCG {ndcg:.5f}   Irrelevant@4 {irrelevant:.0%}")
 
 
 def check_comparisons(report: dict) -> tuple[dict, dict, dict, float]:
@@ -79,6 +85,74 @@ def check_comparisons(report: dict) -> tuple[dict, dict, dict, float]:
     return top, ranking, gap, ratio
 
 
+def unjudged_pair(label_a: str, label_b: str) -> tuple[float, float]:
+    """Two results per system, with a different unknown product in each list."""
+    gain = GAINS["linear_corrected"]
+    return dcg([gain["E"], gain[label_a]]), dcg([gain[label_b], gain["S"]])
+
+
+def check_catalog(report: dict) -> tuple[dict, dict]:
+    """Verify both F2.2 endpoints against the catalog system aggregates."""
+    matches = [row for row in report["comparisons"] if row["id"] == "F2.2"]
+    if len(matches) != 1 or report["gain_table"] != "linear_corrected":
+        raise ValueError("Expected a single corrected-gain F2.2 comparison")
+    row = matches[0]
+    if (
+        not row["a"].startswith("B/B-final-v2-")
+        or row["b"] != "B/B-bm25"
+        or row["metric"] != "dcg@10_lower"
+    ):
+        raise ValueError("Expected catalog v2 versus BM25")
+    systems = report["aggregates_primary"]
+    a, b = systems[row["a"]], systems[row["b"]]
+    n = report["n_primary_queries"]
+    for system in (a, b):
+        if (
+            n <= 0
+            or system["n"] != n
+            or not 0 <= system["judged@10"] <= 1
+            or not 0 <= system["dcg@10_lower"] <= system["dcg@10_upper"] < math.inf
+            or not 0 <= system["n_no_results"] <= n
+        ):
+            raise ValueError("Invalid catalog aggregate")
+    for key, endpoint in (
+        ("dcg@10_lower", row),
+        ("dcg@10_upper", row["corroborating_results"]["dcg@10_upper"]),
+    ):
+        expected = (a[key], b[key], a[key] - b[key])
+        observed = (endpoint["mean_a"], endpoint["mean_b"], endpoint["diff"])
+        if endpoint["n"] != n or not all(
+            math.isclose(x, y, rel_tol=0, abs_tol=1e-12)
+            for x, y in zip(expected, observed, strict=True)
+        ):
+            raise ValueError(f"Inconsistent F2.2 {key}")
+    return a, b
+
+
+def show_catalog() -> None:
+    print("\nSynthetic catalogs: A = [exact, unknown A], B = [unknown B, substitute]")
+    print("Unknown labels                    DCG@2 A   DCG@2 B")
+    for name, x, y in (
+        ("Both irrelevant", "I", "I"),
+        ("Both exact", "E", "E"),
+        ("A irrelevant, B exact", "I", "E"),
+    ):
+        a, b = unjudged_pair(x, y)
+        print(f"{name:32}  {a:7.5f}   {b:7.5f}")
+    print("A leads under both shared assumptions. B leads under the mixed labels.")
+
+    report = json.loads((ROOT / "results/confirmatory/family2.json").read_bytes())
+    v2, bm25 = check_catalog(report)
+    print(f"\nFull catalog: {v2['n']:,} queries, content clusters credited once")
+    print("System   Judged@10   DCG@10 low   DCG@10 high   Empty lists")
+    for name, system in (("BM25", bm25), ("v2", v2)):
+        print(
+            f"{name:6}   {system['judged@10']:9.2%}   {system['dcg@10_lower']:10.5f}   "
+            f"{system['dcg@10_upper']:11.5f}   {system['n_no_results']:11}"
+        )
+    print("Missing judgments leave the true ordering unresolved.")
+
+
 def show_results() -> None:
     report = json.loads((ROOT / "results/confirmatory/family1.json").read_text(encoding="utf-8"))
     top, ranking, gap, ratio = check_comparisons(report)
@@ -105,3 +179,4 @@ def show_results() -> None:
 if __name__ == "__main__":
     example()
     show_results()
+    show_catalog()

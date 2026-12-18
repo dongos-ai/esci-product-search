@@ -4,7 +4,7 @@ A shopper looking for red running shoes shouldn’t have to scroll past a red co
 
 **On 8,956 held-out queries**, the FP32 reranker reduced the share of judged lists with an irrelevant top-four result from **25.09% to 20.55%**. Full-list nDCG rose from **0.83653 to 0.86666**. The student kept **66.6% of the teacher’s nDCG gain** over tuned BM25. These are relevance judgments. The dataset contains no purchases or conversion data.
 
-[Held-out comparisons](results/confirmatory/family1.md) · [Architecture](docs/design.md) · [Evaluator](src/esci_search/evaluator.py) · [Engineering portfolio](https://github.com/dongos-ai/engineering-portfolio)
+[Move the mug in the browser](https://dongos-ai.github.io/engineering-portfolio/#esci) · [Held-out comparisons](results/confirmatory/family1.md) · [Architecture](docs/design.md) · [Evaluator](src/esci_search/evaluator.py) · [Engineering portfolio](https://github.com/dongos-ai/engineering-portfolio)
 
 ## Try the evaluator
 
@@ -25,6 +25,17 @@ In the five-item example, moving the mug from fourth to fifth changes nDCG by ju
 | Teacher | 0.88179 | +0.04526 |
 
 Divide the student’s gain by the teacher’s gain using unrounded scores. That gives **66.6%**. The student trailed the teacher by 0.01512, more than the allowed 0.004884, so it failed the [noninferiority test](results/confirmatory/family1.md) (F1.4). The separate [catalog evaluation](results/confirmatory/family2.md) accounts for missing labels.
+
+### Can the catalog results settle which system is better?
+
+The learned pipeline returned products for **all 8,956 queries**. BM25 returned an empty list 41 times. Yet only 28.55% of the learned system’s top-ten slots had judgments. The [published catalog scores](results/confirmatory/family2.json) show what happens when every unknown product receives either zero credit or full credit.
+
+| System | Judged slots | DCG@10 with zero credit | DCG@10 with full credit |
+|---|---:|---:|---:|
+| Catalog BM25 | 28.35% | 0.95851 | 4.02014 |
+| Learned v2 | 28.55% | 1.10898 | 4.16588 |
+
+Both columns favor v2. **Different products can have different missing labels.** The example script demonstrates the consequence with two invented lists. List A contains an exact match followed by an unknown item. List B contains a different unknown item followed by a substitute. A leads under either shared assumption. Give A’s unknown zero credit and B’s full credit, and B wins 1.06309 to 1.00000. The actual catalog ordering still needs more judgments.
 
 ## How search works
 
